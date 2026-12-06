@@ -1,0 +1,61 @@
+name: Importar datos de PokemonTCG-images
+
+# Copia precios/, precios_historial/ y meta/ del repositorio viejo (RodrigoGFM/PokemonTCG-images)
+# a este, con historial completo, sin pasar por ninguna computadora. Corre sola una vez, cuando se
+# sube este archivo, y se puede volver a correr a mano (pestaña Actions) para traer lo último
+# antes de dejar de publicar en el repositorio viejo.
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/importar-desde-pokemontcg-images.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Que no choque con las corridas diarias de precios y meta.
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar este repositorio
+        uses: actions/checkout@v4
+
+      - name: Descargar los datos del repositorio viejo (sin las imágenes)
+        uses: actions/checkout@v4
+        with:
+          repository: RodrigoGFM/PokemonTCG-images
+          path: viejo
+          filter: blob:none
+          sparse-checkout: |
+            precios
+            precios_historial
+            meta
+
+      - name: Copiar
+        run: |
+          for carpeta in precios precios_historial meta; do
+            rm -rf "$carpeta"
+            cp -r "viejo/$carpeta" "$carpeta"
+          done
+          rm -rf viejo
+          du -sh precios precios_historial meta
+          find precios precios_historial meta -type f | wc -l
+
+      - name: Commitear cambios (si hay)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A precios precios_historial meta
+          if git diff --cached --quiet; then
+            echo "Sin cambios, no se commitea nada."
+          else
+            git commit -m "Importar datos de PokemonTCG-images $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
