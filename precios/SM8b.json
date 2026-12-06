@@ -1,0 +1,4875 @@
+{
+  "tcgdexSetId": "SM8b",
+  "tcgplayerGroupId": 23708,
+  "actualizado": "2026-12-06T02:38:48Z",
+  "cartas": [
+    {
+      "productId": 574620,
+      "numero": "001/150",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 4.0,
+          "mid": 5.99,
+          "high": 7.99,
+          "market": 5.73,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bulbasaur"
+    },
+    {
+      "productId": 574621,
+      "numero": "002/150",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 2.0,
+          "high": 5.99,
+          "market": 1.47,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ivysaur"
+    },
+    {
+      "productId": 574622,
+      "numero": "003/150",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 1.4,
+          "mid": 1.7,
+          "high": 2.33,
+          "market": 1.79,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Venusaur"
+    },
+    {
+      "productId": 574623,
+      "numero": "004/150",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Normal": {
+          "low": 3.14,
+          "mid": 4.94,
+          "high": 9.99,
+          "market": 3.76,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Exeggcute"
+    },
+    {
+      "productId": 574624,
+      "numero": "005/150",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 0.75,
+          "mid": 1.5,
+          "high": 2.6,
+          "market": 2.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mow Rotom"
+    },
+    {
+      "productId": 574625,
+      "numero": "006/150",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 7.0,
+          "high": 9.99,
+          "market": 7.87,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574626,
+      "numero": "007/150",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.61,
+          "high": 1.0,
+          "market": 0.6,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wimpod - 007/150"
+    },
+    {
+      "productId": 574627,
+      "numero": "008/150",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.3,
+          "mid": 1.73,
+          "high": 3.15,
+          "market": 1.72,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574628,
+      "numero": "009/150",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 4.5,
+          "high": 4.51,
+          "market": 4.74,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pheromosa - 009/150"
+    },
+    {
+      "productId": 574629,
+      "numero": "010/150",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 0.65,
+          "mid": 0.71,
+          "high": 3.5,
+          "market": 0.65,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Slugma"
+    },
+    {
+      "productId": 574630,
+      "numero": "011/150",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.25,
+          "high": 3.5,
+          "market": 0.23,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magcargo"
+    },
+    {
+      "productId": 574631,
+      "numero": "012/150",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.28,
+          "high": 3.5,
+          "market": 1.19,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Torchic"
+    },
+    {
+      "productId": 574632,
+      "numero": "013/150",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 0.23,
+          "mid": 0.4,
+          "high": 1.0,
+          "market": 0.23,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Combusken"
+    },
+    {
+      "productId": 574633,
+      "numero": "014/150",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.19,
+          "high": 3.0,
+          "market": 1.18,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Blaziken"
+    },
+    {
+      "productId": 574634,
+      "numero": "015/150",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.01,
+          "high": 3.5,
+          "market": 0.79,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Heat Rotom"
+    },
+    {
+      "productId": 574635,
+      "numero": "016/150",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.85,
+          "high": 2.5,
+          "market": 0.64,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Heatmor"
+    },
+    {
+      "productId": 574636,
+      "numero": "017/150",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.99,
+          "mid": 1.15,
+          "high": 4.0,
+          "market": 1.14,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Reshiram"
+    },
+    {
+      "productId": 574637,
+      "numero": "018/150",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 2.47,
+          "high": 4.0,
+          "market": 2.47,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574638,
+      "numero": "019/150",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.5,
+          "high": 5.43,
+          "market": 4.18,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fennekin"
+    },
+    {
+      "productId": 574639,
+      "numero": "020/150",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Normal": {
+          "low": 0.65,
+          "mid": 0.66,
+          "high": 0.99,
+          "market": 0.74,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Braixen"
+    },
+    {
+      "productId": 574640,
+      "numero": "021/150",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.5,
+          "high": 2.84,
+          "market": 1.46,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Delphox"
+    },
+    {
+      "productId": 574641,
+      "numero": "022/150",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Normal": {
+          "low": 2.29,
+          "mid": 3.0,
+          "high": 5.99,
+          "market": 2.52,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Vulpix - 022/150"
+    },
+    {
+      "productId": 574642,
+      "numero": "023/150",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 3.5,
+          "mid": 4.38,
+          "high": 6.5,
+          "market": 4.34,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wooper - 023/150"
+    },
+    {
+      "productId": 574643,
+      "numero": "024/150",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Normal": {
+          "low": 3.5,
+          "mid": 3.73,
+          "high": 4.51,
+          "market": 3.47,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Quagsire - 024/150"
+    },
+    {
+      "productId": 574644,
+      "numero": "025/150",
+      "numeroNormalizado": "25",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.61,
+          "high": 1.0,
+          "market": 0.6,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Snover"
+    },
+    {
+      "productId": 574645,
+      "numero": "026/150",
+      "numeroNormalizado": "26",
+      "variantes": {
+        "Normal": {
+          "low": 0.34,
+          "mid": 0.35,
+          "high": 3.5,
+          "market": 0.35,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Abomasnow"
+    },
+    {
+      "productId": 574646,
+      "numero": "027/150",
+      "numeroNormalizado": "27",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 8.5,
+          "high": 18.77,
+          "market": 6.58,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574647,
+      "numero": "028/150",
+      "numeroNormalizado": "28",
+      "variantes": {
+        "Normal": {
+          "low": 1.19,
+          "mid": 1.22,
+          "high": 1.48,
+          "market": 1.14,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wash Rotom"
+    },
+    {
+      "productId": 574648,
+      "numero": "029/150",
+      "numeroNormalizado": "29",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 5.69,
+          "high": 8.0,
+          "market": 1.73,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Frost Rotom"
+    },
+    {
+      "productId": 574649,
+      "numero": "030/150",
+      "numeroNormalizado": "30",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.59,
+          "mid": 0.75,
+          "high": 2.0,
+          "market": 0.76,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Manaphy"
+    },
+    {
+      "productId": 574650,
+      "numero": "031/150",
+      "numeroNormalizado": "31",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.25,
+          "high": 3.5,
+          "market": 0.22,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Froakie - 031/150"
+    },
+    {
+      "productId": 574651,
+      "numero": "032/150",
+      "numeroNormalizado": "32",
+      "variantes": {
+        "Normal": {
+          "low": 0.21,
+          "mid": 0.25,
+          "high": 0.25,
+          "market": 0.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Frogadier - 032/150"
+    },
+    {
+      "productId": 574652,
+      "numero": "033/150",
+      "numeroNormalizado": "33",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.5,
+          "mid": 6.99,
+          "high": 8.39,
+          "market": 6.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574653,
+      "numero": "034/150",
+      "numeroNormalizado": "34",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.99,
+          "mid": 1.21,
+          "high": 2.0,
+          "market": 1.2,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Raikou"
+    },
+    {
+      "productId": 574654,
+      "numero": "035/150",
+      "numeroNormalizado": "35",
+      "variantes": {
+        "Normal": {
+          "low": 0.95,
+          "mid": 0.99,
+          "high": 3.5,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pachirisu"
+    },
+    {
+      "productId": 574655,
+      "numero": "036/150",
+      "numeroNormalizado": "36",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.49,
+          "high": 3.5,
+          "market": 0.46,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rotom"
+    },
+    {
+      "productId": 574656,
+      "numero": "037/150",
+      "numeroNormalizado": "37",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.9,
+          "mid": 1.09,
+          "high": 2.25,
+          "market": 1.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zekrom"
+    },
+    {
+      "productId": 574657,
+      "numero": "038/150",
+      "numeroNormalizado": "38",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.48,
+          "mid": 0.52,
+          "high": 0.83,
+          "market": 0.54,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Xurkitree - 038/150"
+    },
+    {
+      "productId": 574658,
+      "numero": "039/150",
+      "numeroNormalizado": "39",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.75,
+          "mid": 3.18,
+          "high": 5.0,
+          "market": 2.91,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574659,
+      "numero": "040/150",
+      "numeroNormalizado": "40",
+      "variantes": {
+        "Normal": {
+          "low": 2.19,
+          "mid": 6.99,
+          "high": 10.0,
+          "market": 2.31,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Marowak"
+    },
+    {
+      "productId": 574660,
+      "numero": "041/150",
+      "numeroNormalizado": "41",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 1.0,
+          "high": 3.5,
+          "market": 0.94,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Seviper - 041/150"
+    },
+    {
+      "productId": 574661,
+      "numero": "042/150",
+      "numeroNormalizado": "42",
+      "variantes": {
+        "Normal": {
+          "low": 0.75,
+          "mid": 0.97,
+          "high": 1.25,
+          "market": 0.96,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Inkay - 042/150"
+    },
+    {
+      "productId": 574662,
+      "numero": "043/150",
+      "numeroNormalizado": "43",
+      "variantes": {
+        "Normal": {
+          "low": 1.15,
+          "mid": 2.44,
+          "high": 6.0,
+          "market": 2.44,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Malamar - 043/150"
+    },
+    {
+      "productId": 574663,
+      "numero": "044/150",
+      "numeroNormalizado": "44",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.51,
+          "mid": 2.0,
+          "high": 4.0,
+          "market": 1.81,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574664,
+      "numero": "045/150",
+      "numeroNormalizado": "45",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.98,
+          "high": 3.0,
+          "market": 1.8,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cosmog"
+    },
+    {
+      "productId": 574665,
+      "numero": "046/150",
+      "numeroNormalizado": "46",
+      "variantes": {
+        "Normal": {
+          "low": 1.99,
+          "mid": 2.39,
+          "high": 3.11,
+          "market": 2.39,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cosmoem"
+    },
+    {
+      "productId": 574666,
+      "numero": "047/150",
+      "numeroNormalizado": "47",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.99,
+          "mid": 5.5,
+          "high": 7.99,
+          "market": 3.8,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574667,
+      "numero": "048/150",
+      "numeroNormalizado": "48",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 2.0,
+          "high": 4.99,
+          "market": 0.72,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dawn Wings Necrozma"
+    },
+    {
+      "productId": 574668,
+      "numero": "049/150",
+      "numeroNormalizado": "49",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.2,
+          "mid": 3.64,
+          "high": 10.0,
+          "market": 3.66,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574669,
+      "numero": "050/150",
+      "numeroNormalizado": "50",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.25,
+          "mid": 1.38,
+          "high": 2.0,
+          "market": 1.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Marshadow"
+    },
+    {
+      "productId": 574670,
+      "numero": "051/150",
+      "numeroNormalizado": "51",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.93,
+          "high": 1.2,
+          "market": 0.92,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Poipole - 051/150"
+    },
+    {
+      "productId": 574671,
+      "numero": "052/150",
+      "numeroNormalizado": "52",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.5,
+          "mid": 1.75,
+          "high": 9.99,
+          "market": 1.71,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574672,
+      "numero": "053/150",
+      "numeroNormalizado": "53",
+      "variantes": {
+        "Normal": {
+          "low": 5.0,
+          "mid": 11.99,
+          "high": 13.49,
+          "market": 7.77,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cubone"
+    },
+    {
+      "productId": 574673,
+      "numero": "054/150",
+      "numeroNormalizado": "54",
+      "variantes": {
+        "Normal": {
+          "low": 0.8,
+          "mid": 0.98,
+          "high": 3.5,
+          "market": 0.97,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sudowoodo - 054/150"
+    },
+    {
+      "productId": 574674,
+      "numero": "055/150",
+      "numeroNormalizado": "55",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 0.78,
+          "high": 3.99,
+          "market": 0.84,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Riolu - 055/150"
+    },
+    {
+      "productId": 574675,
+      "numero": "056/150",
+      "numeroNormalizado": "56",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.1,
+          "mid": 2.3,
+          "high": 4.0,
+          "market": 2.22,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lucario - 056/150"
+    },
+    {
+      "productId": 574676,
+      "numero": "057/150",
+      "numeroNormalizado": "57",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 1.0,
+          "high": 2.0,
+          "market": 0.97,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zygarde - 057/150"
+    },
+    {
+      "productId": 574677,
+      "numero": "058/150",
+      "numeroNormalizado": "58",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 6.39,
+          "high": 7.0,
+          "market": 6.2,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574678,
+      "numero": "059/150",
+      "numeroNormalizado": "59",
+      "variantes": {
+        "Normal": {
+          "low": 1.5,
+          "mid": 2.8,
+          "high": 3.99,
+          "market": 2.83,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rockruff - 059/150"
+    },
+    {
+      "productId": 574679,
+      "numero": "060/150",
+      "numeroNormalizado": "60",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.61,
+          "high": 5.0,
+          "market": 1.57,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574680,
+      "numero": "061/150",
+      "numeroNormalizado": "61",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.49,
+          "high": 5.0,
+          "market": 1.4,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574681,
+      "numero": "062/150",
+      "numeroNormalizado": "62",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 1.41,
+          "high": 3.0,
+          "market": 1.24,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Buzzwole - 062/150"
+    },
+    {
+      "productId": 574682,
+      "numero": "063/150",
+      "numeroNormalizado": "63",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.45,
+          "mid": 3.54,
+          "high": 5.0,
+          "market": 3.08,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574683,
+      "numero": "064/150",
+      "numeroNormalizado": "64",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.4,
+          "mid": 2.0,
+          "high": 5.0,
+          "market": 1.75,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574684,
+      "numero": "065/150",
+      "numeroNormalizado": "65",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 4.37,
+          "high": 5.63,
+          "market": 4.33,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sneasel"
+    },
+    {
+      "productId": 574685,
+      "numero": "066/150",
+      "numeroNormalizado": "66",
+      "variantes": {
+        "Normal": {
+          "low": 0.35,
+          "mid": 0.68,
+          "high": 4.99,
+          "market": 0.63,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Weavile"
+    },
+    {
+      "productId": 574686,
+      "numero": "067/150",
+      "numeroNormalizado": "67",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.43,
+          "high": 3.0,
+          "market": 1.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sableye"
+    },
+    {
+      "productId": 574687,
+      "numero": "068/150",
+      "numeroNormalizado": "68",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.23,
+          "high": 4.95,
+          "market": 1.23,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Darkrai"
+    },
+    {
+      "productId": 574688,
+      "numero": "069/150",
+      "numeroNormalizado": "69",
+      "variantes": {
+        "Normal": {
+          "low": 0.75,
+          "mid": 3.25,
+          "high": 4.59,
+          "market": 3.53,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zorua - 069/150"
+    },
+    {
+      "productId": 574689,
+      "numero": "070/150",
+      "numeroNormalizado": "70",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.35,
+          "mid": 3.38,
+          "high": 10.0,
+          "market": 3.1,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574690,
+      "numero": "071/150",
+      "numeroNormalizado": "71",
+      "variantes": {
+        "Normal": {
+          "low": 0.89,
+          "mid": 1.2,
+          "high": 3.5,
+          "market": 1.1,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Deino"
+    },
+    {
+      "productId": 574691,
+      "numero": "072/150",
+      "numeroNormalizado": "72",
+      "variantes": {
+        "Normal": {
+          "low": 0.55,
+          "mid": 0.77,
+          "high": 3.5,
+          "market": 0.65,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zweilous"
+    },
+    {
+      "productId": 574692,
+      "numero": "073/150",
+      "numeroNormalizado": "73",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 1.05,
+          "high": 2.0,
+          "market": 1.02,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Hydreigon"
+    },
+    {
+      "productId": 574693,
+      "numero": "074/150",
+      "numeroNormalizado": "74",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.5,
+          "mid": 1.04,
+          "high": 3.5,
+          "market": 1.03,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Hoopa"
+    },
+    {
+      "productId": 574694,
+      "numero": "075/150",
+      "numeroNormalizado": "75",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.4,
+          "high": 1.69,
+          "market": 1.49,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Guzzlord - 075/150"
+    },
+    {
+      "productId": 574695,
+      "numero": "076/150",
+      "numeroNormalizado": "76",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.73,
+          "high": 3.0,
+          "market": 0.73,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Diglett"
+    },
+    {
+      "productId": 574696,
+      "numero": "077/150",
+      "numeroNormalizado": "77",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 2.1,
+          "high": 3.0,
+          "market": 2.24,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Dugtrio"
+    },
+    {
+      "productId": 574697,
+      "numero": "078/150",
+      "numeroNormalizado": "78",
+      "variantes": {
+        "Normal": {
+          "low": 0.4,
+          "mid": 0.61,
+          "high": 3.5,
+          "market": 0.6,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magnemite - 078/150"
+    },
+    {
+      "productId": 574698,
+      "numero": "079/150",
+      "numeroNormalizado": "79",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 0.65,
+          "high": 5.0,
+          "market": 0.61,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magneton - 079/150"
+    },
+    {
+      "productId": 574699,
+      "numero": "080/150",
+      "numeroNormalizado": "80",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.24,
+          "mid": 0.54,
+          "high": 1.5,
+          "market": 0.44,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magnezone - 080/150"
+    },
+    {
+      "productId": 574700,
+      "numero": "081/150",
+      "numeroNormalizado": "81",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.25,
+          "mid": 0.43,
+          "high": 1.29,
+          "market": 0.35,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Heatran"
+    },
+    {
+      "productId": 574701,
+      "numero": "082/150",
+      "numeroNormalizado": "82",
+      "variantes": {
+        "Holofoil": {
+          "low": 11.99,
+          "mid": 11.99,
+          "high": 11.99,
+          "market": 3.4,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574702,
+      "numero": "083/150",
+      "numeroNormalizado": "83",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.27,
+          "mid": 3.49,
+          "high": 4.0,
+          "market": 2.27,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Celesteela - 083/150"
+    },
+    {
+      "productId": 574703,
+      "numero": "084/150",
+      "numeroNormalizado": "84",
+      "variantes": {
+        "Normal": {
+          "low": 0.86,
+          "mid": 0.94,
+          "high": 1.23,
+          "market": 0.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Kartana - 084/150"
+    },
+    {
+      "productId": 574704,
+      "numero": "085/150",
+      "numeroNormalizado": "85",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.7,
+          "mid": 1.11,
+          "high": 2.0,
+          "market": 0.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dusk Mane Necrozma"
+    },
+    {
+      "productId": 574705,
+      "numero": "086/150",
+      "numeroNormalizado": "86",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 2.95,
+          "high": 5.0,
+          "market": 2.79,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574706,
+      "numero": "087/150",
+      "numeroNormalizado": "87",
+      "variantes": {
+        "Normal": {
+          "low": 1.25,
+          "mid": 2.01,
+          "high": 5.0,
+          "market": 1.55,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magearna"
+    },
+    {
+      "productId": 574707,
+      "numero": "088/150",
+      "numeroNormalizado": "88",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.42,
+          "mid": 2.4,
+          "high": 4.99,
+          "market": 2.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574708,
+      "numero": "089/150",
+      "numeroNormalizado": "89",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.08,
+          "mid": 8.99,
+          "high": 9.99,
+          "market": 5.91,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Ninetales"
+    },
+    {
+      "productId": 574709,
+      "numero": "090/150",
+      "numeroNormalizado": "90",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.45,
+          "high": 0.78,
+          "market": 0.45,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ralts - 090/150"
+    },
+    {
+      "productId": 574710,
+      "numero": "091/150",
+      "numeroNormalizado": "91",
+      "variantes": {
+        "Normal": {
+          "low": 0.95,
+          "mid": 0.98,
+          "high": 1.0,
+          "market": 0.97,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Kirlia - 091/150"
+    },
+    {
+      "productId": 574711,
+      "numero": "092/150",
+      "numeroNormalizado": "92",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 5.85,
+          "high": 9.0,
+          "market": 4.95,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574712,
+      "numero": "093/150",
+      "numeroNormalizado": "93",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.9,
+          "mid": 1.66,
+          "high": 2.29,
+          "market": 1.66,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Xerneas"
+    },
+    {
+      "productId": 574713,
+      "numero": "094/150",
+      "numeroNormalizado": "94",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.59,
+          "mid": 0.87,
+          "high": 4.75,
+          "market": 0.67,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Diancie - 094/150"
+    },
+    {
+      "productId": 574714,
+      "numero": "095/150",
+      "numeroNormalizado": "95",
+      "variantes": {
+        "Normal": {
+          "low": 9.0,
+          "mid": 14.99,
+          "high": 22.99,
+          "market": 15.2,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mimikyu"
+    },
+    {
+      "productId": 574715,
+      "numero": "096/150",
+      "numeroNormalizado": "96",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 0.68,
+          "high": 3.5,
+          "market": 0.58,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Exeggutor"
+    },
+    {
+      "productId": 574716,
+      "numero": "097/150",
+      "numeroNormalizado": "97",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.17,
+          "mid": 1.2,
+          "high": 2.49,
+          "market": 1.2,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Altaria - 097/150"
+    },
+    {
+      "productId": 574717,
+      "numero": "098/150",
+      "numeroNormalizado": "98",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.94,
+          "mid": 12.99,
+          "high": 25.0,
+          "market": 12.35,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574718,
+      "numero": "099/150",
+      "numeroNormalizado": "99",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 0.61,
+          "high": 4.2,
+          "market": 0.57,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gible - 099/150"
+    },
+    {
+      "productId": 574719,
+      "numero": "100/150",
+      "numeroNormalizado": "100",
+      "variantes": {
+        "Normal": {
+          "low": 0.21,
+          "mid": 0.24,
+          "high": 1.02,
+          "market": 0.24,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gabite - 100/150"
+    },
+    {
+      "productId": 574720,
+      "numero": "101/150",
+      "numeroNormalizado": "101",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.78,
+          "mid": 1.0,
+          "high": 7.0,
+          "market": 1.02,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Garchomp - 101/150"
+    },
+    {
+      "productId": 574721,
+      "numero": "102/150",
+      "numeroNormalizado": "102",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.39,
+          "mid": 0.55,
+          "high": 1.4,
+          "market": 0.42,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zygarde - 102/150"
+    },
+    {
+      "productId": 574722,
+      "numero": "103/150",
+      "numeroNormalizado": "103",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.75,
+          "high": 1.74,
+          "market": 0.75,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Turtonator"
+    },
+    {
+      "productId": 574723,
+      "numero": "104/150",
+      "numeroNormalizado": "104",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.49,
+          "mid": 3.62,
+          "high": 14.99,
+          "market": 3.62,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574724,
+      "numero": "105/150",
+      "numeroNormalizado": "105",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 3.21,
+          "high": 4.17,
+          "market": 3.21,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Eevee - 105/150"
+    },
+    {
+      "productId": 574725,
+      "numero": "106/150",
+      "numeroNormalizado": "106",
+      "variantes": {
+        "Normal": {
+          "low": 0.4,
+          "mid": 0.75,
+          "high": 0.99,
+          "market": 0.75,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dunsparce"
+    },
+    {
+      "productId": 574726,
+      "numero": "107/150",
+      "numeroNormalizado": "107",
+      "variantes": {
+        "Normal": {
+          "low": 0.35,
+          "mid": 1.0,
+          "high": 1.75,
+          "market": 1.09,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Swablu - 107/150"
+    },
+    {
+      "productId": 574727,
+      "numero": "108/150",
+      "numeroNormalizado": "108",
+      "variantes": {
+        "Normal": {
+          "low": 1.13,
+          "mid": 1.63,
+          "high": 2.63,
+          "market": 1.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fan Rotom"
+    },
+    {
+      "productId": 574728,
+      "numero": "109/150",
+      "numeroNormalizado": "109",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.24,
+          "mid": 0.35,
+          "high": 2.0,
+          "market": 0.29,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Oranguru - 109/150"
+    },
+    {
+      "productId": 574729,
+      "numero": "110/150",
+      "numeroNormalizado": "110",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.9,
+          "mid": 1.0,
+          "high": 1.2,
+          "market": 0.89,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Type: Null - 110/150"
+    },
+    {
+      "productId": 574730,
+      "numero": "111/150",
+      "numeroNormalizado": "111",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.4,
+          "mid": 1.98,
+          "high": 5.0,
+          "market": 1.89,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574731,
+      "numero": "112/150",
+      "numeroNormalizado": "112",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.25,
+          "high": 1.76,
+          "market": 0.2,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Loto"
+    },
+    {
+      "productId": 574732,
+      "numero": "113/150",
+      "numeroNormalizado": "113",
+      "variantes": {
+        "Normal": {
+          "low": 0.68,
+          "mid": 0.7,
+          "high": 3.5,
+          "market": 0.69,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Recycler"
+    },
+    {
+      "productId": 574733,
+      "numero": "114/150",
+      "numeroNormalizado": "114",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.25,
+          "high": 0.88,
+          "market": 0.2,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Counter Catcher"
+    },
+    {
+      "productId": 574734,
+      "numero": "115/150",
+      "numeroNormalizado": "115",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.93,
+          "high": 0.98,
+          "market": 0.9,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Beast Ring"
+    },
+    {
+      "productId": 574735,
+      "numero": "116/150",
+      "numeroNormalizado": "116",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.98,
+          "high": 1.76,
+          "market": 0.9,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fiery Flint"
+    },
+    {
+      "productId": 574736,
+      "numero": "117/150",
+      "numeroNormalizado": "117",
+      "variantes": {
+        "Normal": {
+          "low": 0.93,
+          "mid": 1.5,
+          "high": 2.04,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Field Blower"
+    },
+    {
+      "productId": 574737,
+      "numero": "118/150",
+      "numeroNormalizado": "118",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.45,
+          "high": 1.0,
+          "market": 0.45,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Max Potion"
+    },
+    {
+      "productId": 574738,
+      "numero": "119/150",
+      "numeroNormalizado": "119",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.94,
+          "high": 1.0,
+          "market": 0.94,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mysterious Treasure"
+    },
+    {
+      "productId": 574739,
+      "numero": "120/150",
+      "numeroNormalizado": "120",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.45,
+          "high": 1.0,
+          "market": 0.37,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rescue Stretcher"
+    },
+    {
+      "productId": 574740,
+      "numero": "121/150",
+      "numeroNormalizado": "121",
+      "variantes": {
+        "Normal": {
+          "low": 0.99,
+          "mid": 0.99,
+          "high": 1.0,
+          "market": 0.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Memory"
+    },
+    {
+      "productId": 574741,
+      "numero": "122/150",
+      "numeroNormalizado": "122",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.69,
+          "high": 1.01,
+          "market": 1.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Escape Board"
+    },
+    {
+      "productId": 574742,
+      "numero": "123/150",
+      "numeroNormalizado": "123",
+      "variantes": {
+        "Normal": {
+          "low": 0.38,
+          "mid": 0.44,
+          "high": 0.5,
+          "market": 0.38,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Grass Memory"
+    },
+    {
+      "productId": 574743,
+      "numero": "124/150",
+      "numeroNormalizado": "124",
+      "variantes": {
+        "Normal": {
+          "low": 0.78,
+          "mid": 0.95,
+          "high": 1.0,
+          "market": 0.87,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Metal Frying Pan"
+    },
+    {
+      "productId": 574744,
+      "numero": "125/150",
+      "numeroNormalizado": "125",
+      "variantes": {
+        "Normal": {
+          "low": 0.68,
+          "mid": 0.68,
+          "high": 0.83,
+          "market": 0.68,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wishful Baton"
+    },
+    {
+      "productId": 574745,
+      "numero": "126/150",
+      "numeroNormalizado": "126",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.92,
+          "high": 1.76,
+          "market": 0.91,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fairy Charm UB"
+    },
+    {
+      "productId": 574746,
+      "numero": "127/150",
+      "numeroNormalizado": "127",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.35,
+          "high": 1.12,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bodybuilding Dumbbells"
+    },
+    {
+      "productId": 574747,
+      "numero": "129/150",
+      "numeroNormalizado": "129",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.22,
+          "high": 0.75,
+          "market": 0.18,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Diantha"
+    },
+    {
+      "productId": 574748,
+      "numero": "130/150",
+      "numeroNormalizado": "130",
+      "variantes": {
+        "Normal": {
+          "low": 1.5,
+          "mid": 1.71,
+          "high": 2.21,
+          "market": 1.7,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Guzma - 130/150"
+    },
+    {
+      "productId": 574749,
+      "numero": "131/150",
+      "numeroNormalizado": "131",
+      "variantes": {
+        "Normal": {
+          "low": 1.2,
+          "mid": 1.59,
+          "high": 2.36,
+          "market": 1.77,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gladion"
+    },
+    {
+      "productId": 574750,
+      "numero": "132/150",
+      "numeroNormalizado": "132",
+      "variantes": {
+        "Normal": {
+          "low": 1.99,
+          "mid": 2.98,
+          "high": 3.99,
+          "market": 2.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cynthia - 132/150"
+    },
+    {
+      "productId": 574751,
+      "numero": "133/150",
+      "numeroNormalizado": "133",
+      "variantes": {
+        "Normal": {
+          "low": 0.38,
+          "mid": 0.65,
+          "high": 0.83,
+          "market": 0.68,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Volkner"
+    },
+    {
+      "productId": 574752,
+      "numero": "134/150",
+      "numeroNormalizado": "134",
+      "variantes": {
+        "Normal": {
+          "low": 0.4,
+          "mid": 0.65,
+          "high": 1.78,
+          "market": 0.43,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ingo & Emmet - 134/150"
+    },
+    {
+      "productId": 574753,
+      "numero": "135/150",
+      "numeroNormalizado": "135",
+      "variantes": {
+        "Normal": {
+          "low": 0.37,
+          "mid": 0.4,
+          "high": 0.5,
+          "market": 0.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Copycat"
+    },
+    {
+      "productId": 574754,
+      "numero": "136/150",
+      "numeroNormalizado": "136",
+      "variantes": {
+        "Normal": {
+          "low": 1.39,
+          "mid": 1.5,
+          "high": 2.38,
+          "market": 1.42,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lusamine"
+    },
+    {
+      "productId": 574755,
+      "numero": "137/150",
+      "numeroNormalizado": "137",
+      "variantes": {
+        "Normal": {
+          "low": 0.79,
+          "mid": 0.98,
+          "high": 1.0,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Morgan - 137/150"
+    },
+    {
+      "productId": 574756,
+      "numero": "138/150",
+      "numeroNormalizado": "138",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 1.45,
+          "high": 2.03,
+          "market": 1.38,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dana - 138/150"
+    },
+    {
+      "productId": 574757,
+      "numero": "139/150",
+      "numeroNormalizado": "139",
+      "variantes": {
+        "Normal": {
+          "low": 0.94,
+          "mid": 1.21,
+          "high": 1.61,
+          "market": 1.24,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Evelyn - 139/150"
+    },
+    {
+      "productId": 574758,
+      "numero": "140/150",
+      "numeroNormalizado": "140",
+      "variantes": {
+        "Normal": {
+          "low": 0.59,
+          "mid": 0.65,
+          "high": 0.69,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Nita - 140/150"
+    },
+    {
+      "productId": 574759,
+      "numero": "141/150",
+      "numeroNormalizado": "141",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 0.99,
+          "market": 0.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Shrine of Punishment"
+    },
+    {
+      "productId": 574760,
+      "numero": "142/150",
+      "numeroNormalizado": "142",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.98,
+          "high": 1.76,
+          "market": 0.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wela Volcano Park"
+    },
+    {
+      "productId": 574761,
+      "numero": "143/150",
+      "numeroNormalizado": "143",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.96,
+          "high": 1.76,
+          "market": 0.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ultra Space"
+    },
+    {
+      "productId": 574762,
+      "numero": "144/150",
+      "numeroNormalizado": "144",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.69,
+          "high": 1.0,
+          "market": 0.69,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mt. Coronet"
+    },
+    {
+      "productId": 574763,
+      "numero": "145/150",
+      "numeroNormalizado": "145",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.99,
+          "high": 3.29,
+          "market": 1.95,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574764,
+      "numero": "146/150",
+      "numeroNormalizado": "146",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.25,
+          "high": 0.5,
+          "market": 0.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Counter Energy"
+    },
+    {
+      "productId": 574765,
+      "numero": "147/150",
+      "numeroNormalizado": "147",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.25,
+          "mid": 1.47,
+          "high": 2.0,
+          "market": 1.47,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574766,
+      "numero": "148/150",
+      "numeroNormalizado": "148",
+      "variantes": {
+        "Normal": {
+          "low": 0.7,
+          "mid": 0.8,
+          "high": 1.42,
+          "market": 0.79,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy GRW"
+    },
+    {
+      "productId": 574767,
+      "numero": "149/150",
+      "numeroNormalizado": "149",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 1.49,
+          "high": 1.99,
+          "market": 1.47,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy LPM"
+    },
+    {
+      "productId": 574768,
+      "numero": "150/150",
+      "numeroNormalizado": "150",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.99,
+          "high": 1.0,
+          "market": 0.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy FDY"
+    },
+    {
+      "productId": 574769,
+      "numero": "151/150",
+      "numeroNormalizado": "151",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.99,
+          "mid": 20.0,
+          "high": 23.0,
+          "market": 15.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574770,
+      "numero": "152/150",
+      "numeroNormalizado": "152",
+      "variantes": {
+        "Holofoil": {
+          "low": 34.33,
+          "mid": 34.33,
+          "high": 34.33,
+          "market": 33.83,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574771,
+      "numero": "153/150",
+      "numeroNormalizado": "153",
+      "variantes": {
+        "Holofoil": {
+          "low": 250.0,
+          "mid": 250.0,
+          "high": 250.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574772,
+      "numero": "154/150",
+      "numeroNormalizado": "154",
+      "variantes": {
+        "Holofoil": {
+          "low": 7.0,
+          "mid": 8.31,
+          "high": 8.73,
+          "market": 8.31,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574774,
+      "numero": "156/150",
+      "numeroNormalizado": "156",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.01,
+          "mid": 6.98,
+          "high": 8.0,
+          "market": 6.9,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574775,
+      "numero": "157/150",
+      "numeroNormalizado": "157",
+      "variantes": {
+        "Holofoil": {
+          "low": 29.9,
+          "mid": 29.9,
+          "high": 30.5,
+          "market": 29.96,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574776,
+      "numero": "158/150",
+      "numeroNormalizado": "158",
+      "variantes": {
+        "Holofoil": {
+          "low": 30.0,
+          "mid": 48.0,
+          "high": 49.44,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574777,
+      "numero": "159/150",
+      "numeroNormalizado": "159",
+      "variantes": {
+        "Holofoil": {
+          "low": 52.75,
+          "mid": 54.24,
+          "high": 59.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574778,
+      "numero": "160/150",
+      "numeroNormalizado": "160",
+      "variantes": {
+        "Holofoil": {
+          "low": 63.27,
+          "mid": 63.79,
+          "high": 80.07,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574780,
+      "numero": "162/150",
+      "numeroNormalizado": "162",
+      "variantes": {
+        "Holofoil": {
+          "low": 50.0,
+          "mid": 50.0,
+          "high": 50.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574781,
+      "numero": "163/150",
+      "numeroNormalizado": "163",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.75,
+          "mid": 4.89,
+          "high": 6.49,
+          "market": 4.89,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574782,
+      "numero": "164/150",
+      "numeroNormalizado": "164",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.99,
+          "mid": 6.24,
+          "high": 6.49,
+          "market": 5.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574783,
+      "numero": "165/150",
+      "numeroNormalizado": "165",
+      "variantes": {
+        "Holofoil": {
+          "low": 800.09,
+          "mid": 800.09,
+          "high": 800.09,
+          "market": 13.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574784,
+      "numero": "166/150",
+      "numeroNormalizado": "166",
+      "variantes": {
+        "Holofoil": {
+          "low": 49.0,
+          "mid": 49.0,
+          "high": 49.0,
+          "market": 40.9,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574785,
+      "numero": "167/150",
+      "numeroNormalizado": "167",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.99,
+          "mid": 26.0,
+          "high": 28.88,
+          "market": 10.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574786,
+      "numero": "168/150",
+      "numeroNormalizado": "168",
+      "variantes": {
+        "Holofoil": {
+          "low": 32.0,
+          "mid": 32.98,
+          "high": 38.0,
+          "market": 30.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574790,
+      "numero": "172/150",
+      "numeroNormalizado": "172",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.33,
+          "mid": 14.67,
+          "high": 15.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574793,
+      "numero": "175/150",
+      "numeroNormalizado": "175",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.18,
+          "mid": 5.18,
+          "high": 5.18,
+          "market": 4.93,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574795,
+      "numero": "177/150",
+      "numeroNormalizado": "177",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.5,
+          "mid": 6.75,
+          "high": 7.99,
+          "market": 5.48,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574797,
+      "numero": "178/150",
+      "numeroNormalizado": "178",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 25.0,
+          "high": 25.0,
+          "market": 3.15,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574798,
+      "numero": "179/150",
+      "numeroNormalizado": "179",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 8.49,
+          "high": 10.99,
+          "market": 7.04,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574799,
+      "numero": "180/150",
+      "numeroNormalizado": "180",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 12.0,
+          "high": 12.0,
+          "market": 8.37,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574800,
+      "numero": "181/150",
+      "numeroNormalizado": "181",
+      "variantes": {
+        "Holofoil": {
+          "low": 16.0,
+          "mid": 30.5,
+          "high": 45.0,
+          "market": 15.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574805,
+      "numero": "186/150",
+      "numeroNormalizado": "186",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.99,
+          "mid": 9.99,
+          "high": 9.99,
+          "market": 6.86,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574807,
+      "numero": "188/150",
+      "numeroNormalizado": "188",
+      "variantes": {
+        "Holofoil": {
+          "low": 7.99,
+          "mid": 16.0,
+          "high": 24.0,
+          "market": 6.49,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574808,
+      "numero": "189/150",
+      "numeroNormalizado": "189",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.5,
+          "mid": 6.5,
+          "high": 6.5,
+          "market": 8.48,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574810,
+      "numero": "191/150",
+      "numeroNormalizado": "191",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.45,
+          "mid": 6.45,
+          "high": 6.49,
+          "market": 6.58,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574811,
+      "numero": "192/150",
+      "numeroNormalizado": "192",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.43,
+          "mid": 6.21,
+          "high": 7.99,
+          "market": 4.39,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574812,
+      "numero": "193/150",
+      "numeroNormalizado": "193",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.99,
+          "mid": 22.49,
+          "high": 24.99,
+          "market": 4.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574813,
+      "numero": "194/150",
+      "numeroNormalizado": "194",
+      "variantes": {
+        "Holofoil": {
+          "low": 17.58,
+          "mid": 18.04,
+          "high": 18.49,
+          "market": 16.98,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574815,
+      "numero": "196/150",
+      "numeroNormalizado": "196",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.99,
+          "mid": 9.5,
+          "high": 10.0,
+          "market": 6.32,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574817,
+      "numero": "198/150",
+      "numeroNormalizado": "198",
+      "variantes": {
+        "Holofoil": {
+          "low": 16.0,
+          "mid": 18.5,
+          "high": 21.0,
+          "market": 16.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574818,
+      "numero": "199/150",
+      "numeroNormalizado": "199",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 13.5,
+          "high": 15.0,
+          "market": 8.65,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574821,
+      "numero": "202/150",
+      "numeroNormalizado": "202",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.99,
+          "mid": 19.99,
+          "high": 19.99,
+          "market": 15.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574822,
+      "numero": "203/150",
+      "numeroNormalizado": "203",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.99,
+          "mid": 5.99,
+          "high": 5.99,
+          "market": 5.59,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574824,
+      "numero": "205/150",
+      "numeroNormalizado": "205",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.99,
+          "mid": 29.0,
+          "high": 45.0,
+          "market": 11.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574825,
+      "numero": "206/150",
+      "numeroNormalizado": "206",
+      "variantes": {
+        "Holofoil": {
+          "low": 63.75,
+          "mid": 70.99,
+          "high": 85.0,
+          "market": 70.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574826,
+      "numero": "207/150",
+      "numeroNormalizado": "207",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.99,
+          "mid": 21.0,
+          "high": 29.99,
+          "market": 24.98,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574827,
+      "numero": "208/150",
+      "numeroNormalizado": "208",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.81,
+          "mid": 10.99,
+          "high": 12.0,
+          "market": 10.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574829,
+      "numero": "210/150",
+      "numeroNormalizado": "210",
+      "variantes": {
+        "Holofoil": {
+          "low": 37.27,
+          "mid": 48.33,
+          "high": 59.39,
+          "market": 34.54,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574830,
+      "numero": "211/150",
+      "numeroNormalizado": "211",
+      "variantes": {
+        "Holofoil": {
+          "low": 69.99,
+          "mid": 76.5,
+          "high": 89.99,
+          "market": 51.66,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574831,
+      "numero": "212/150",
+      "numeroNormalizado": "212",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 10.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574832,
+      "numero": "213/150",
+      "numeroNormalizado": "213",
+      "variantes": {
+        "Holofoil": {
+          "low": 45.0,
+          "mid": 45.6,
+          "high": 46.2,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574833,
+      "numero": "214/150",
+      "numeroNormalizado": "214",
+      "variantes": {
+        "Holofoil": {
+          "low": 44.49,
+          "mid": 47.05,
+          "high": 64.0,
+          "market": 40.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574834,
+      "numero": "215/150",
+      "numeroNormalizado": "215",
+      "variantes": {
+        "Holofoil": {
+          "low": 129.98,
+          "mid": 129.98,
+          "high": 129.98,
+          "market": 69.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574836,
+      "numero": "217/150",
+      "numeroNormalizado": "217",
+      "variantes": {
+        "Holofoil": {
+          "low": 27.5,
+          "mid": 28.99,
+          "high": 29.99,
+          "market": 20.35,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574837,
+      "numero": "218/150",
+      "numeroNormalizado": "218",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 20.0,
+          "high": 25.0,
+          "market": 17.25,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574838,
+      "numero": "219/150",
+      "numeroNormalizado": "219",
+      "variantes": {
+        "Holofoil": {
+          "low": 200.0,
+          "mid": 200.0,
+          "high": 200.0,
+          "market": 74.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574841,
+      "numero": "222/150",
+      "numeroNormalizado": "222",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 20.0,
+          "market": 15.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574842,
+      "numero": "223/150",
+      "numeroNormalizado": "223",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.0,
+          "mid": 11.28,
+          "high": 12.59,
+          "market": 11.19,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574843,
+      "numero": "224/150",
+      "numeroNormalizado": "224",
+      "variantes": {
+        "Holofoil": {
+          "low": 85.0,
+          "mid": 85.0,
+          "high": 85.0,
+          "market": 74.93,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574844,
+      "numero": "225/150",
+      "numeroNormalizado": "225",
+      "variantes": {
+        "Holofoil": {
+          "low": 64.99,
+          "mid": 68.25,
+          "high": 71.5,
+          "market": 71.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574845,
+      "numero": "226/150",
+      "numeroNormalizado": "226",
+      "variantes": {
+        "Holofoil": {
+          "low": 16.59,
+          "mid": 16.59,
+          "high": 16.59,
+          "market": 17.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574846,
+      "numero": "227/150",
+      "numeroNormalizado": "227",
+      "variantes": {
+        "Holofoil": {
+          "low": 28.51,
+          "mid": 29.99,
+          "high": 31.99,
+          "market": 29.41,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574847,
+      "numero": "228/150",
+      "numeroNormalizado": "228",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.61,
+          "mid": 17.3,
+          "high": 19.99,
+          "market": 11.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574850,
+      "numero": "231/150",
+      "numeroNormalizado": "231",
+      "variantes": {
+        "Holofoil": {
+          "low": 31.65,
+          "mid": 32.0,
+          "high": 32.29,
+          "market": 31.72,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574851,
+      "numero": "232/150",
+      "numeroNormalizado": "232",
+      "variantes": {
+        "Holofoil": {
+          "low": 75.0,
+          "mid": 87.5,
+          "high": 100.0,
+          "market": 20.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574853,
+      "numero": "234/150",
+      "numeroNormalizado": "234",
+      "variantes": {
+        "Holofoil": {
+          "low": 22.0,
+          "mid": 33.75,
+          "high": 37.79,
+          "market": 32.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574854,
+      "numero": "235/150",
+      "numeroNormalizado": "235",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.01,
+          "mid": 11.67,
+          "high": 19.7,
+          "market": 11.62,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574855,
+      "numero": "236/150",
+      "numeroNormalizado": "236",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 12.0,
+          "high": 12.99,
+          "market": 10.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574856,
+      "numero": "237/150",
+      "numeroNormalizado": "237",
+      "variantes": {
+        "Holofoil": {
+          "low": 99.99,
+          "mid": 99.99,
+          "high": 99.99,
+          "market": 36.71,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574857,
+      "numero": "238/150",
+      "numeroNormalizado": "238",
+      "variantes": {
+        "Holofoil": {
+          "low": 200.0,
+          "mid": 225.0,
+          "high": 227.0,
+          "market": 199.85,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574858,
+      "numero": "239/150",
+      "numeroNormalizado": "239",
+      "variantes": {
+        "Holofoil": {
+          "low": 35.0,
+          "mid": 35.0,
+          "high": 35.0,
+          "market": 23.49,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574860,
+      "numero": "241/150",
+      "numeroNormalizado": "241",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.0,
+          "mid": 21.88,
+          "high": 24.99,
+          "market": 17.34,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574861,
+      "numero": "242/150",
+      "numeroNormalizado": "242",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.0,
+          "mid": 20.0,
+          "high": 21.85,
+          "market": 19.98,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574862,
+      "numero": "243/150",
+      "numeroNormalizado": "243",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.99,
+          "mid": 14.99,
+          "high": 14.99,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574863,
+      "numero": "244/150",
+      "numeroNormalizado": "244",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.99,
+          "mid": 24.0,
+          "high": 40.0,
+          "market": 11.46,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574864,
+      "numero": "245/150",
+      "numeroNormalizado": "245",
+      "variantes": {
+        "Holofoil": {
+          "low": 60.0,
+          "mid": 62.24,
+          "high": 100.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574865,
+      "numero": "246/150",
+      "numeroNormalizado": "246",
+      "variantes": {
+        "Holofoil": {
+          "low": 29.04,
+          "mid": 29.04,
+          "high": 29.04,
+          "market": 29.51,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574866,
+      "numero": "247/150",
+      "numeroNormalizado": "247",
+      "variantes": {
+        "Holofoil": {
+          "low": 35.0,
+          "mid": 47.5,
+          "high": 60.0,
+          "market": 39.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574867,
+      "numero": "248/150",
+      "numeroNormalizado": "248",
+      "variantes": {
+        "Holofoil": {
+          "low": 70.0,
+          "mid": 74.0,
+          "high": 75.0,
+          "market": 31.72,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 574869,
+      "numero": "250/150",
+      "numeroNormalizado": "250",
+      "variantes": {
+        "Holofoil": {
+          "low": 95.0,
+          "mid": 95.0,
+          "high": 95.0,
+          "market": 33.32,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 577557,
+      "numero": "128/150",
+      "numeroNormalizado": "128",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 1.85,
+          "high": 2.44,
+          "market": 1.88,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Acerola"
+    },
+    {
+      "productId": 578237,
+      "numero": "001/150",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Holofoil": {
+          "low": 33.25,
+          "mid": 39.25,
+          "high": 69.99,
+          "market": 38.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bulbasaur (Mirror Holofoil)"
+    },
+    {
+      "productId": 578238,
+      "numero": "002/150",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 12.5,
+          "high": 12.99,
+          "market": 5.66,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ivysaur (Mirror Holofoil)"
+    },
+    {
+      "productId": 578239,
+      "numero": "003/150",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 16.0,
+          "high": 17.0,
+          "market": 16.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Venusaur (Mirror Holofoil)"
+    },
+    {
+      "productId": 578240,
+      "numero": "004/150",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Holofoil": {
+          "low": 7.0,
+          "mid": 7.0,
+          "high": 7.0,
+          "market": 7.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Exeggcute (Mirror Holofoil)"
+    },
+    {
+      "productId": 578241,
+      "numero": "005/150",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 6.83,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mow Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578243,
+      "numero": "010/150",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.22,
+          "mid": 3.22,
+          "high": 3.22,
+          "market": 3.22,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Slugma (Mirror Holofoil)"
+    },
+    {
+      "productId": 578244,
+      "numero": "011/150",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 10.0,
+          "high": 11.0,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magcargo (Mirror Holofoil)"
+    },
+    {
+      "productId": 578245,
+      "numero": "012/150",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.22,
+          "mid": 9.22,
+          "high": 9.22,
+          "market": 10.78,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Torchic (Mirror Holofoil)"
+    },
+    {
+      "productId": 578246,
+      "numero": "013/150",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 3.29,
+          "high": 7.0,
+          "market": 3.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Combusken (Mirror Holofoil)"
+    },
+    {
+      "productId": 578247,
+      "numero": "015/150",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.0,
+          "mid": 9.99,
+          "high": 10.98,
+          "market": 9.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Heat Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578248,
+      "numero": "016/150",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.25,
+          "mid": 3.25,
+          "high": 3.25,
+          "market": 3.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Heatmor (Mirror Holofoil)"
+    },
+    {
+      "productId": 578249,
+      "numero": "019/150",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.84,
+          "mid": 7.17,
+          "high": 8.5,
+          "market": 5.84,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fennekin (Mirror Holofoil)"
+    },
+    {
+      "productId": 578250,
+      "numero": "020/150",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.95,
+          "mid": 3.1,
+          "high": 3.39,
+          "market": 2.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Braixen (Mirror Holofoil)"
+    },
+    {
+      "productId": 578251,
+      "numero": "022/150",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Holofoil": {
+          "low": 59.99,
+          "mid": 59.99,
+          "high": 59.99,
+          "market": 14.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Vulpix - 022/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578254,
+      "numero": "025/150",
+      "numeroNormalizado": "25",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.89,
+          "mid": 5.0,
+          "high": 10.0,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Snover (Mirror Holofoil)"
+    },
+    {
+      "productId": 578255,
+      "numero": "026/150",
+      "numeroNormalizado": "26",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 7.0,
+          "high": 10.0,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Abomasnow (Mirror Holofoil)"
+    },
+    {
+      "productId": 578256,
+      "numero": "028/150",
+      "numeroNormalizado": "28",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 10.54,
+          "high": 11.3,
+          "market": 10.54,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wash Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578257,
+      "numero": "029/150",
+      "numeroNormalizado": "29",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.7,
+          "mid": 8.7,
+          "high": 8.7,
+          "market": 8.7,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Frost Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578258,
+      "numero": "031/150",
+      "numeroNormalizado": "31",
+      "variantes": {
+        "Holofoil": {
+          "low": 11.89,
+          "mid": 18.45,
+          "high": 25.0,
+          "market": 13.85,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Froakie - 031/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578259,
+      "numero": "032/150",
+      "numeroNormalizado": "32",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 18.0,
+          "high": 19.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Frogadier - 032/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578260,
+      "numero": "035/150",
+      "numeroNormalizado": "35",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.89,
+          "mid": 27.45,
+          "high": 35.0,
+          "market": 13.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pachirisu (Mirror Holofoil)"
+    },
+    {
+      "productId": 578261,
+      "numero": "036/150",
+      "numeroNormalizado": "36",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": 10.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578262,
+      "numero": "040/150",
+      "numeroNormalizado": "40",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 25.0,
+          "high": 25.0,
+          "market": 25.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Marowak (Mirror Holofoil)"
+    },
+    {
+      "productId": 578263,
+      "numero": "041/150",
+      "numeroNormalizado": "41",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 5.0,
+          "high": 5.5,
+          "market": 3.75,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Seviper - 041/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578264,
+      "numero": "042/150",
+      "numeroNormalizado": "42",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.99,
+          "mid": 7.0,
+          "high": 9.0,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Inkay - 042/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578265,
+      "numero": "043/150",
+      "numeroNormalizado": "43",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.99,
+          "mid": 2.99,
+          "high": 2.99,
+          "market": 2.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Malamar - 043/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578267,
+      "numero": "046/150",
+      "numeroNormalizado": "46",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.97,
+          "mid": 5.0,
+          "high": 7.0,
+          "market": 4.97,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cosmoem (Mirror Holofoil)"
+    },
+    {
+      "productId": 578268,
+      "numero": "051/150",
+      "numeroNormalizado": "51",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 7.99,
+          "high": 10.0,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Poipole - 051/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578270,
+      "numero": "054/150",
+      "numeroNormalizado": "54",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sudowoodo - 054/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578271,
+      "numero": "055/150",
+      "numeroNormalizado": "55",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": 15.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Riolu - 055/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578272,
+      "numero": "059/150",
+      "numeroNormalizado": "59",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 25.0,
+          "high": 25.0,
+          "market": 7.15,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rockruff - 059/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578273,
+      "numero": "065/150",
+      "numeroNormalizado": "65",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.97,
+          "mid": 3.49,
+          "high": 4.0,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sneasel (Mirror Holofoil)"
+    },
+    {
+      "productId": 578274,
+      "numero": "066/150",
+      "numeroNormalizado": "66",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.99,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": 3.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Weavile (Mirror Holofoil)"
+    },
+    {
+      "productId": 578275,
+      "numero": "067/150",
+      "numeroNormalizado": "67",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.3,
+          "mid": 10.37,
+          "high": 10.43,
+          "market": 10.43,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Sableye (Mirror Holofoil)"
+    },
+    {
+      "productId": 578277,
+      "numero": "071/150",
+      "numeroNormalizado": "71",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 2.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Deino (Mirror Holofoil)"
+    },
+    {
+      "productId": 578278,
+      "numero": "072/150",
+      "numeroNormalizado": "72",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 4.0,
+          "high": 6.0,
+          "market": 3.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zweilous (Mirror Holofoil)"
+    },
+    {
+      "productId": 578279,
+      "numero": "076/150",
+      "numeroNormalizado": "76",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 10.75,
+          "high": 11.49,
+          "market": 10.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Diglett (Mirror Holofoil)"
+    },
+    {
+      "productId": 578281,
+      "numero": "078/150",
+      "numeroNormalizado": "78",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 2.75,
+          "high": 5.0,
+          "market": 2.75,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magnemite - 078/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578282,
+      "numero": "079/150",
+      "numeroNormalizado": "79",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 9.0,
+          "high": 12.99,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magneton - 079/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578283,
+      "numero": "084/150",
+      "numeroNormalizado": "84",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 1.0,
+          "high": 1.0,
+          "market": 3.12,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Kartana - 084/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578284,
+      "numero": "087/150",
+      "numeroNormalizado": "87",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 6.29,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magearna (Mirror Holofoil)"
+    },
+    {
+      "productId": 578285,
+      "numero": "090/150",
+      "numeroNormalizado": "90",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 25.0,
+          "high": 25.0,
+          "market": 25.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ralts - 090/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578286,
+      "numero": "091/150",
+      "numeroNormalizado": "91",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Kirlia - 091/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578287,
+      "numero": "095/150",
+      "numeroNormalizado": "95",
+      "variantes": {
+        "Holofoil": {
+          "low": 60.0,
+          "mid": 60.74,
+          "high": 61.48,
+          "market": 40.76,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mimikyu (Mirror Holofoil)"
+    },
+    {
+      "productId": 578288,
+      "numero": "096/150",
+      "numeroNormalizado": "96",
+      "variantes": {
+        "Holofoil": {
+          "low": 16.99,
+          "mid": 16.99,
+          "high": 16.99,
+          "market": 3.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Exeggutor (Mirror Holofoil)"
+    },
+    {
+      "productId": 578289,
+      "numero": "099/150",
+      "numeroNormalizado": "99",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.5,
+          "mid": 8.45,
+          "high": 9.3,
+          "market": 6.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gible - 099/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578290,
+      "numero": "100/150",
+      "numeroNormalizado": "100",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 4.0,
+          "high": 10.0,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gabite - 100/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578291,
+      "numero": "103/150",
+      "numeroNormalizado": "103",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.95,
+          "mid": 4.25,
+          "high": 5.2,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Turtonator (Mirror Holofoil)"
+    },
+    {
+      "productId": 578293,
+      "numero": "106/150",
+      "numeroNormalizado": "106",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 8.53,
+          "high": 10.0,
+          "market": 8.81,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dunsparce (Mirror Holofoil)"
+    },
+    {
+      "productId": 578294,
+      "numero": "107/150",
+      "numeroNormalizado": "107",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Swablu - 107/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578295,
+      "numero": "108/150",
+      "numeroNormalizado": "108",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 4.0,
+          "high": 4.0,
+          "market": 4.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fan Rotom (Mirror Holofoil)"
+    },
+    {
+      "productId": 578296,
+      "numero": "112/150",
+      "numeroNormalizado": "112",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.49,
+          "mid": 4.0,
+          "high": 6.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Loto (Mirror Holofoil)"
+    },
+    {
+      "productId": 578297,
+      "numero": "113/150",
+      "numeroNormalizado": "113",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.49,
+          "mid": 1.5,
+          "high": 2.1,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Recycler (Mirror Holofoil)"
+    },
+    {
+      "productId": 578298,
+      "numero": "114/150",
+      "numeroNormalizado": "114",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.0,
+          "mid": 10.5,
+          "high": 15.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Counter Catcher (Mirror Holofoil)"
+    },
+    {
+      "productId": 578300,
+      "numero": "116/150",
+      "numeroNormalizado": "116",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 21.0,
+          "high": 24.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fiery Flint (Mirror Holofoil)"
+    },
+    {
+      "productId": 578301,
+      "numero": "117/150",
+      "numeroNormalizado": "117",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 6.5,
+          "high": 10.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Field Blower (Mirror Holofoil)"
+    },
+    {
+      "productId": 578302,
+      "numero": "118/150",
+      "numeroNormalizado": "118",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 3.28,
+          "high": 8.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Max Potion (Mirror Holofoil)"
+    },
+    {
+      "productId": 578303,
+      "numero": "119/150",
+      "numeroNormalizado": "119",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.99,
+          "mid": 3.15,
+          "high": 4.5,
+          "market": 3.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mysterious Treasure (Mirror Holofoil)"
+    },
+    {
+      "productId": 578304,
+      "numero": "120/150",
+      "numeroNormalizado": "120",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.89,
+          "mid": 4.0,
+          "high": 8.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Rescue Stretcher (Mirror Holofoil)"
+    },
+    {
+      "productId": 578305,
+      "numero": "121/150",
+      "numeroNormalizado": "121",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.94,
+          "mid": 2.99,
+          "high": 2.99,
+          "market": 2.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Memory (Mirror Holofoil)"
+    },
+    {
+      "productId": 578306,
+      "numero": "122/150",
+      "numeroNormalizado": "122",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.99,
+          "mid": 3.02,
+          "high": 5.0,
+          "market": 3.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Escape Board (Mirror Holofoil)"
+    },
+    {
+      "productId": 578307,
+      "numero": "123/150",
+      "numeroNormalizado": "123",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 4.75,
+          "high": 6.5,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Grass Memory (Mirror Holofoil)"
+    },
+    {
+      "productId": 578308,
+      "numero": "124/150",
+      "numeroNormalizado": "124",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.99,
+          "mid": 3.0,
+          "high": 5.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Metal Frying Pan (Mirror Holofoil)"
+    },
+    {
+      "productId": 578309,
+      "numero": "125/150",
+      "numeroNormalizado": "125",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.4,
+          "mid": 2.99,
+          "high": 3.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wishful Baton (Mirror Holofoil)"
+    },
+    {
+      "productId": 578310,
+      "numero": "126/150",
+      "numeroNormalizado": "126",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 4.0,
+          "high": 5.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Fairy Charm UB (Mirror Holofoil)"
+    },
+    {
+      "productId": 578311,
+      "numero": "127/150",
+      "numeroNormalizado": "127",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 2.27,
+          "high": 5.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bodybuilding Dumbbells (Mirror Holofoil)"
+    },
+    {
+      "productId": 578312,
+      "numero": "128/150",
+      "numeroNormalizado": "128",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Acerola (Mirror Holofoil)"
+    },
+    {
+      "productId": 578313,
+      "numero": "129/150",
+      "numeroNormalizado": "129",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.0,
+          "mid": 8.48,
+          "high": 8.95,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Diantha (Mirror Holofoil)"
+    },
+    {
+      "productId": 578314,
+      "numero": "130/150",
+      "numeroNormalizado": "130",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.0,
+          "mid": 9.35,
+          "high": 10.69,
+          "market": 10.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Guzma - 130/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578315,
+      "numero": "131/150",
+      "numeroNormalizado": "131",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 6.0,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gladion (Mirror Holofoil)"
+    },
+    {
+      "productId": 578316,
+      "numero": "132/150",
+      "numeroNormalizado": "132",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.99,
+          "mid": 7.49,
+          "high": 9.99,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Cynthia - 132/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578317,
+      "numero": "133/150",
+      "numeroNormalizado": "133",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 2.99,
+          "high": 9.0,
+          "market": 2.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Volkner (Mirror Holofoil)"
+    },
+    {
+      "productId": 578319,
+      "numero": "135/150",
+      "numeroNormalizado": "135",
+      "variantes": {
+        "Holofoil": {
+          "low": 7.0,
+          "mid": 7.07,
+          "high": 7.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Copycat (Mirror Holofoil)"
+    },
+    {
+      "productId": 578320,
+      "numero": "136/150",
+      "numeroNormalizado": "136",
+      "variantes": {
+        "Holofoil": {
+          "low": 13.0,
+          "mid": 14.5,
+          "high": 16.0,
+          "market": 7.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lusamine (Mirror Holofoil)"
+    },
+    {
+      "productId": 578321,
+      "numero": "137/150",
+      "numeroNormalizado": "137",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Morgan - 137/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578322,
+      "numero": "138/150",
+      "numeroNormalizado": "138",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.35,
+          "mid": 2.99,
+          "high": 3.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dana - 138/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578323,
+      "numero": "139/150",
+      "numeroNormalizado": "139",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Evelyn - 139/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578324,
+      "numero": "140/150",
+      "numeroNormalizado": "140",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 6.0,
+          "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Nita - 140/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 578325,
+      "numero": "141/150",
+      "numeroNormalizado": "141",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.35,
+          "mid": 4.49,
+          "high": 12.98,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Shrine of Punishment (Mirror Holofoil)"
+    },
+    {
+      "productId": 578326,
+      "numero": "142/150",
+      "numeroNormalizado": "142",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.95,
+          "mid": 5.5,
+          "high": 6.99,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Wela Volcano Park (Mirror Holofoil)"
+    },
+    {
+      "productId": 578328,
+      "numero": "144/150",
+      "numeroNormalizado": "144",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.35,
+          "mid": 2.99,
+          "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mt. Coronet (Mirror Holofoil)"
+    },
+    {
+      "productId": 578329,
+      "numero": "146/150",
+      "numeroNormalizado": "146",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.99,
+          "mid": 14.99,
+          "high": 14.99,
+          "market": 5.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Counter Energy (Mirror Holofoil)"
+    },
+    {
+      "productId": 578330,
+      "numero": "148/150",
+      "numeroNormalizado": "148",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.0,
+          "mid": 6.0,
+          "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy GRW (Mirror Holofoil)"
+    },
+    {
+      "productId": 578331,
+      "numero": "149/150",
+      "numeroNormalizado": "149",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.5,
+          "mid": 2.75,
+          "high": 3.5,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy LPM (Mirror Holofoil)"
+    },
+    {
+      "productId": 578332,
+      "numero": "150/150",
+      "numeroNormalizado": "150",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.35,
+          "mid": 4.92,
+          "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Unit Energy FDY (Mirror Holofoil)"
+    },
+    {
+      "productId": 586538,
+      "numero": "075/150",
+      "numeroNormalizado": "75",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.49,
+          "mid": 9.49,
+          "high": 10.0,
+          "market": 2.49,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Guzzlord - 075/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 586540,
+      "numero": "074/150",
+      "numeroNormalizado": "74",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 6.0,
+          "high": 30.0,
+          "market": 6.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Hoopa (Mirror Holofoil)"
+    },
+    {
+      "productId": 705023,
+      "numero": "097/150",
+      "numeroNormalizado": "97",
+      "variantes": {
+        "Holofoil": {
+          "low": 18.0,
+          "mid": 18.0,
+          "high": 18.0,
+          "market": 18.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Altaria - 097/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705024,
+      "numero": "089/150",
+      "numeroNormalizado": "89",
+      "variantes": {
+        "Holofoil": {
+          "low": 38.95,
+          "mid": 38.99,
+          "high": 40.0,
+          "market": 38.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Alolan Ninetales (Mirror Holofoil)"
+    },
+    {
+      "productId": 705025,
+      "numero": "014/150",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Holofoil": {
+          "low": 37.5,
+          "mid": 37.5,
+          "high": 37.5,
+          "market": 37.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Blaziken (Mirror Holofoil)"
+    },
+    {
+      "productId": 705026,
+      "numero": "062/150",
+      "numeroNormalizado": "62",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Buzzwole - 062/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705027,
+      "numero": "083/150",
+      "numeroNormalizado": "83",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 12.0,
+          "high": 19.99,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Celesteela - 083/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705028,
+      "numero": "068/150",
+      "numeroNormalizado": "68",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 36.25,
+          "high": 40.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Darkrai (Mirror Holofoil)"
+    },
+    {
+      "productId": 705029,
+      "numero": "048/150",
+      "numeroNormalizado": "48",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 18.0,
+          "high": 39.8,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dawn Wings Necrozma (Mirror Holofoil)"
+    },
+    {
+      "productId": 705030,
+      "numero": "021/150",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.0,
+          "mid": 19.5,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Delphox (Mirror Holofoil)"
+    },
+    {
+      "productId": 705031,
+      "numero": "094/150",
+      "numeroNormalizado": "94",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.75,
+          "mid": 10.0,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Diancie - 094/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705032,
+      "numero": "085/150",
+      "numeroNormalizado": "85",
+      "variantes": {
+        "Holofoil": {
+          "low": 13.5,
+          "mid": 14.25,
+          "high": 15.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Dusk Mane Necrozma (Mirror Holofoil)"
+    },
+    {
+      "productId": 705037,
+      "numero": "073/150",
+      "numeroNormalizado": "73",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.99,
+          "mid": 5.0,
+          "high": 10.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Hydreigon (Mirror Holofoil)"
+    },
+    {
+      "productId": 705046,
+      "numero": "080/150",
+      "numeroNormalizado": "80",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 15.0,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magnezone - 080/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705047,
+      "numero": "030/150",
+      "numeroNormalizado": "30",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 29.95,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Manaphy (Mirror Holofoil)"
+    },
+    {
+      "productId": 705048,
+      "numero": "050/150",
+      "numeroNormalizado": "50",
+      "variantes": {
+        "Holofoil": {
+          "low": 29.99,
+          "mid": 29.99,
+          "high": 29.99,
+          "market": 23.38,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Marshadow (Mirror Holofoil)"
+    },
+    {
+      "productId": 705051,
+      "numero": "109/150",
+      "numeroNormalizado": "109",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 8.0,
+          "high": 8.0,
+          "market": 8.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Oranguru - 109/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705054,
+      "numero": "009/150",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.25,
+          "mid": 7.5,
+          "high": 29.99,
+          "market": 5.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pheromosa - 009/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705055,
+      "numero": "034/150",
+      "numeroNormalizado": "34",
+      "variantes": {
+        "Holofoil": {
+          "low": 28.79,
+          "mid": 29.99,
+          "high": 40.0,
+          "market": 40.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Raikou (Mirror Holofoil)"
+    },
+    {
+      "productId": 705059,
+      "numero": "017/150",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Holofoil": {
+          "low": 25.0,
+          "mid": 27.5,
+          "high": 30.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Reshiram (Mirror Holofoil)"
+    },
+    {
+      "productId": 705063,
+      "numero": "093/150",
+      "numeroNormalizado": "93",
+      "variantes": {
+        "Holofoil": {
+          "low": 13.99,
+          "mid": 30.0,
+          "high": 34.4,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Xerneas (Mirror Holofoil)"
+    },
+    {
+      "productId": 705064,
+      "numero": "038/150",
+      "numeroNormalizado": "38",
+      "variantes": {
+        "Holofoil": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Xurkitree - 038/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705066,
+      "numero": "057/150",
+      "numeroNormalizado": "57",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.0,
+          "mid": 9.75,
+          "high": 10.23,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zygarde - 057/150 (Mirror Holofoil)"
+    },
+    {
+      "productId": 705067,
+      "numero": "102/150",
+      "numeroNormalizado": "102",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Zygarde - 102/150 (Mirror Holofoil)"
+    }
+  ]
+}

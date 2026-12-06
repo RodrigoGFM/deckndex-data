@@ -1,0 +1,1418 @@
+{
+  "tcgdexSetId": "aap",
+  "esCatalogoCompleto": true,
+  "nombre": "Alternate Art Promos",
+  "tcgplayerGroupId": 1938,
+  "actualizado": "2026-12-06T02:37:34Z",
+  "cartas": [
+    {
+      "productId": 179380,
+      "nombre": "Eevee - 101a/149",
+      "numero": "101a/149",
+      "numeroNormalizado": "101a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/179380_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Colorless",
+      "atributos": {
+        "HP": "60",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Energy Evolution</strong>\r\n<br>When you attach a basic Energy card from your hand to this Pokémon during your turn, you may search your deck for a card that evolves from this Pokémon that is the same type as that Energy card and put it onto this Pokémon to evolve it. Then, shuffle your deck.",
+        "Attack 1": "[1] Quick Draw\r\n<br>Flip a coin. If heads, draw a card.",
+        "Weakness": "Fx2",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 21.55,
+          "mid": 39.74,
+          "high": 199.99,
+          "market": 30.79,
+          "directLow": 74.95
+        }
+      }
+    },
+    {
+      "productId": 148347,
+      "nombre": "N (Supporter) - 105a/124",
+      "numero": "105a/124",
+      "numeroNormalizado": "105a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148347_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Each player shuffles his or her hand into his or her deck. Then, each player draws a card for each of his or her remaining Prize cards.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 108.39,
+          "mid": 140.47,
+          "high": 1430.34,
+          "market": 143.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 161362,
+      "nombre": "Porygon-Z - 105a/147",
+      "numero": "105a/147",
+      "numeroNormalizado": "105a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/161362_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Colorless",
+      "atributos": {
+        "HP": "130",
+        "Stage": "Stage 2",
+        "CardText": "<strong>Ability — Initialize</strong>\r\n<br>When you play this Pokémon from your hand to evolve 1 of your Pokémon during your turn, you may devolve each of your opponent's evolved Pokémon by putting the highest Stage Evolution card on it into your opponent's hand.",
+        "Attack 1": "[3] Zap Cannon (80)\r\n<br>This Pokémon can't use Zap Cannon during your next turn.",
+        "Weakness": "Fx2",
+        "Resistance": "None",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 0.59,
+          "mid": 3.5,
+          "high": 21.6,
+          "market": 1.52,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 133813,
+      "nombre": "Professor Sycamore - 107a/122 (Holofoil)",
+      "numero": "107a/122",
+      "numeroNormalizado": "107a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/133813_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Discard your hand and draw 7 cards.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 0.75,
+          "mid": 1.71,
+          "high": 20.37,
+          "market": 1.71,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 133814,
+      "nombre": "Professor Sycamore - 107a/122 (Non-Holo)",
+      "numero": "107a/122",
+      "numeroNormalizado": "107a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/133814_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Discard your hand and draw 7 cards.\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 0.58,
+          "mid": 0.9,
+          "high": 20.37,
+          "market": 0.9,
+          "directLow": 0.97
+        }
+      }
+    },
+    {
+      "productId": 164234,
+      "nombre": "Entei GX - 10a/73",
+      "numero": "010a/073",
+      "numeroNormalizado": "10a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/164234_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fire",
+      "atributos": {
+        "HP": "180",
+        "Stage": "Basic",
+        "Attack 1": "[1R] Combustion (50)",
+        "Attack 2": "[1RR] Fire Fang (100)\r\n<br>Your opponent's Active Pokémon is now Burned.",
+        "Attack 3": "<span style=\"color:Teal\"><strong>[1RR] Brave Burn GX</strong>\r\n<br>This attack does 150 damage to 1 of your opponent's Benched Pokémon. <em>(Don't apply Weakness and Resistance for Benched Pokémon.) (You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Wx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 3.98,
+          "mid": 6.0,
+          "high": 96.95,
+          "market": 7.14,
+          "directLow": 4.49
+        }
+      }
+    },
+    {
+      "productId": 189786,
+      "nombre": "Sceptile - 10a/168",
+      "numero": "010a/168",
+      "numeroNormalizado": "10a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/189786_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Grass",
+      "atributos": {
+        "HP": "140",
+        "Stage": "Stage 2",
+        "CardText": "<strong>Ability — Power of Nature</strong>\r\n<br>Prevent all damage done to your Pokémon that have any Grass Energy attached to them by attacks from your opponent's Ultra Beasts.",
+        "Attack 1": "[G] Powerful Storm (20x)\r\n<br>This attack does 20 damage times the amount of Energy attached to all of your Pokémon.",
+        "Weakness": "Rx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 5.22,
+          "high": 1000.0,
+          "market": 5.16,
+          "directLow": 2.77
+        }
+      }
+    },
+    {
+      "productId": 148349,
+      "nombre": "Shauna - 111a/124",
+      "numero": "111a/124",
+      "numeroNormalizado": "111a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148349_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Shuffle your hand into your deck. Then, draw 5 cards.\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 32.0,
+          "mid": 47.49,
+          "high": 399.83,
+          "market": 47.49,
+          "directLow": 47.49
+        }
+      }
+    },
+    {
+      "productId": 226129,
+      "nombre": "Togepi & Cleffa & Igglybuff GX - 143a/236",
+      "numero": "143a/236",
+      "numeroNormalizado": "143a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/226129_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fairy",
+      "atributos": {
+        "HP": "240",
+        "Stage": "Basic",
+        "CardText": "<em>TAG TEAM rule — When your TAG TEAM is Knocked Out, your opponent takes 3 Prize cards.</em>",
+        "Attack 1": "[1YY] Rolling Panic (120+)\r\n<br>Flip a coin until you get tails. This attack does 30 more damage for each heads.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[YY+] Supreme Puff GX</strong>\r\n<br>Take another turn after this one. <em>(Skip the between-turns step.)</em> If this Pokémon has at least 14 extra Fairy Energy attached to it <em>(in addition to this attack’s cost)</em>, your opponent shuffles all of their Benched Pokémon and all cards attached to them into their deck.<em> (You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Mx2",
+        "Resistance": "D-20",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 240.0,
+          "mid": 322.0,
+          "high": 721.99,
+          "market": 292.73,
+          "directLow": 321.95
+        }
+      }
+    },
+    {
+      "productId": 177166,
+      "nombre": "Professor's Letter - 146a/162",
+      "numero": "146a/162",
+      "numeroNormalizado": "146a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/177166_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Search your deck for up to 2 basic Energy cards, reveal them, and put them into your hand. Shuffle your deck afterward.\r\n<br><br>\r\nYou may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 8.0,
+          "mid": 9.5,
+          "high": 91.56,
+          "market": 9.97,
+          "directLow": null
+        },
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 19.91,
+          "high": 94.53,
+          "market": 19.56,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 200203,
+      "nombre": "Tate & Liza - 148a/168",
+      "numero": "148a/168",
+      "numeroNormalizado": "148a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/200203_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Choose one: \r\n<br>• Shuffle your hand into your deck, then draw 5 cards.\r\n<br>• Switch your Active Pokémon with 1 of your Benched Pokémon\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 7.0,
+          "mid": 12.48,
+          "high": 108.71,
+          "market": 13.18,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 216702,
+      "nombre": "Pokemon Communication - 152b/181",
+      "numero": "152b/181",
+      "numeroNormalizado": "152b",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/216702_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Reveal a Pokémon from your hand and put it into your deck. if you do, search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.\r\n<br><br> You may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.49,
+          "high": 25.37,
+          "market": 0.46,
+          "directLow": 2.99
+        }
+      }
+    },
+    {
+      "productId": 198530,
+      "nombre": "Metagross GX - 157a/145",
+      "numero": "157a/145",
+      "numeroNormalizado": "157a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/198530_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Metal",
+      "atributos": {
+        "HP": "250",
+        "Stage": "Stage 2",
+        "CardText": "<strong>Ability — Geotech System</strong>\r\n<br>Once during your turn <em>(before your attack)</em>, you may attach a Psychic or Metal Energy card from your discard pile to your Active Pokémon.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1MM] Giga Hammer (150)\r\n<br>This Pokémon can't use Giga Hammer during your next turn.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[1] Algorithm GX</strong>\r\n<br>Search your deck for up to 5 cards and put them into your hand. Then, shuffle your deck. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Rx2",
+        "Resistance": "P-20",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 26.58,
+          "mid": 34.33,
+          "high": 224.75,
+          "market": 30.3,
+          "directLow": 30.0
+        }
+      }
+    },
+    {
+      "productId": 202638,
+      "nombre": "Rayquaza GX - 177a/168",
+      "numero": "177a/168",
+      "numeroNormalizado": "177a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/202638_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Dragon",
+      "atributos": {
+        "HP": "180",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Stormy Winds</strong>\r\n<br>When you play this Pokemon from your hand onto your Bench during your turn, you may discard the top 3 cards of your deck. If you do, attach a basic Energy card from your discard pile to this Pokémon.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1GL] Dragon Break (30x)\r\n<br>This attack does 30 damage times the amount of basic Grass and basic Lightning Energy attached to your Pokémon.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[G] Tempest GX</strong>\r\n<br>Discard your hand and draw 10 cards. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Yx2",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 174.4,
+          "mid": 194.24,
+          "high": 1263.74,
+          "market": 183.58,
+          "directLow": 189.26
+        }
+      }
+    },
+    {
+      "productId": 216705,
+      "nombre": "Pokegear 3.0 - 182b/214",
+      "numero": "182b/214",
+      "numeroNormalizado": "182b",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/216705_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Look at the top 7 cards of your deck. You may reveal a Supporter card you find there and put it into your hand. Shuffle the other cards back into your deck.\r\n<br><br> You may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 1.8,
+          "mid": 2.43,
+          "high": 35.32,
+          "market": 2.25,
+          "directLow": 2.75
+        }
+      }
+    },
+    {
+      "productId": 200204,
+      "nombre": "Sightseer - 189a/214",
+      "numero": "189a/214",
+      "numeroNormalizado": "189a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/200204_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "You may discard any number of cards from your hand. Then, draw cards until you have 5 cards in your hand. If you can't draw any cards this way, you can't play this card.\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 5.86,
+          "mid": 9.37,
+          "high": 96.95,
+          "market": 9.41,
+          "directLow": 7.08
+        }
+      }
+    },
+    {
+      "productId": 186106,
+      "nombre": "Charmander - 18a/147",
+      "numero": "018a/147",
+      "numeroNormalizado": "18a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/186106_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fire",
+      "atributos": {
+        "HP": "70",
+        "Stage": "Basic",
+        "Attack 1": "[1] Scratch (10)",
+        "Attack 2": "[1R] Flame Tail (20)",
+        "Weakness": "Wx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 10.7,
+          "high": 101.38,
+          "market": 10.67,
+          "directLow": 96.0
+        }
+      }
+    },
+    {
+      "productId": 216699,
+      "nombre": "Dedenne GX - 195a/214",
+      "numero": "195a/214",
+      "numeroNormalizado": "195a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/216699_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Lightning",
+      "atributos": {
+        "HP": "160",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Dedechange</strong>\r\n<br>When you play this Pokémon from your hand onto your Bench during your turn, you may discard your hand and draw 6 cards. You can't use more than 1 Dedechange Ability each turn.",
+        "Attack 1": "[1L] Static Shock (50)",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[1L] Tingly Return GX (50)</strong>\r\n<br>Your opponent's Active Pokémon is now Paralyzed. Put this Pokémon and all cards attached to it into your hand. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Fx2",
+        "Resistance": "M-20",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 18.71,
+          "mid": 25.0,
+          "high": 300.0,
+          "market": 20.96,
+          "directLow": 17.0
+        }
+      }
+    },
+    {
+      "productId": 197853,
+      "nombre": "Alolan Sandshrew - 19a/145",
+      "numero": "019a/145",
+      "numeroNormalizado": "19a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/197853_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Water",
+      "atributos": {
+        "HP": "60",
+        "Stage": "Basic",
+        "Attack 1": "[0] Defense Curl\r\n<br>Flip a coin. If heads, prevent all damage done to this Pokémon by attacks during your opponent's next turn.",
+        "Attack 2": "[2W] Ice Ball (30)",
+        "Weakness": "Mx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 3.25,
+          "mid": 7.06,
+          "high": 100.0,
+          "market": 6.15,
+          "directLow": 8.32
+        }
+      }
+    },
+    {
+      "productId": 216707,
+      "nombre": "Reset Stamp - 206a/236",
+      "numero": "206a/236",
+      "numeroNormalizado": "206a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/216707_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Your opponent shuffles their hand into their deck and draws a card for each of their remaining Prize cards.\r\n<br><br> You may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 0.16,
+          "mid": 0.36,
+          "high": 24.44,
+          "market": 0.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148388,
+      "nombre": "Slowking - 21/122 (Cosmos Holo)",
+      "numero": "021/122",
+      "numeroNormalizado": "21",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148388_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Water",
+      "atributos": {
+        "HP": "100",
+        "Stage": "Stage 1",
+        "CardText": "<strong>Ability — Royal Flash</strong>\r\n<br>\r\nOnce during your turn <em>(before your attack)</em>, you may flip a coin. If heads, move an Energy from your opponent's Active Pokémon to 1 of his or her Benched Pokémon.",
+        "Attack 1": "[1W] Psych Up (40)\r\n<br>During your next turn, this Pokémon's Psych Up attack does 40 more damage <em>(before applying Weakness and Resistance)</em>.",
+        "Weakness": "Gx2",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 6.43,
+          "mid": 16.09,
+          "high": 93.57,
+          "market": 16.25,
+          "directLow": 19.6
+        }
+      }
+    },
+    {
+      "productId": 174488,
+      "nombre": "Alolan Vulpix - 21a/145",
+      "numero": "021a/145",
+      "numeroNormalizado": "21a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/174488_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Water",
+      "atributos": {
+        "HP": "60",
+        "Stage": "Basic",
+        "Attack 1": "[0] Beacon\r\n<br>Search your deck for up to 2 Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.",
+        "Attack 2": "[2] Icy Snow (20)",
+        "Weakness": "Mx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 9.99,
+          "mid": 15.52,
+          "high": 96.92,
+          "market": 14.52,
+          "directLow": 29.63
+        }
+      }
+    },
+    {
+      "productId": 131696,
+      "nombre": "M Manectric EX - 24a/119",
+      "numero": "024a/119",
+      "numeroNormalizado": "24a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/131696_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Lightning",
+      "atributos": {
+        "HP": "210",
+        "Stage": "Mega",
+        "CardText": "<em>Mega Evolution rule — When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.</em>\r\n<br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1L] Turbo Bolt (110)\r\nAttach 2 basic Energy cards from your discard pile to 1 of your Benched Pokémon.",
+        "Weakness": "Fx2",
+        "Resistance": "M-20"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 5.79,
+          "mid": 13.33,
+          "high": 168.8,
+          "market": 12.62,
+          "directLow": 8.2
+        }
+      }
+    },
+    {
+      "productId": 211603,
+      "nombre": "Oshawott - 27/114 (Cosmos Holo)",
+      "numero": "027/114",
+      "numeroNormalizado": "27",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/211603_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Water",
+      "atributos": {
+        "HP": "60",
+        "Stage": "Basic",
+        "Attack 1": "[W] Tackle (10)",
+        "Attack 2": "[1W] Water Gun (20)",
+        "Weakness": "L x2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 33.71,
+          "mid": 58.95,
+          "high": 199.99,
+          "market": 65.1,
+          "directLow": 148.47
+        }
+      }
+    },
+    {
+      "productId": 131697,
+      "nombre": "Jolteon EX - 28a/83",
+      "numero": "028a/083",
+      "numeroNormalizado": "28a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/131697_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Lightning",
+      "atributos": {
+        "HP": "160",
+        "Stage": "Basic",
+        "CardText": "<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[L] Swift (30)\r\n<br>This attack's damage isn't affected by Weakness, Resistance, or any other effects on your opponent's Active Pokémon.",
+        "Attack 2": "[2L] Flash Ray (70)\r\n<br>During your opponent's next turn, prevent all damage done to this Pokémon by attacks from Basic Pokémon.",
+        "Weakness": "Fx2",
+        "Resistance": "M-20"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 19.0,
+          "mid": 27.99,
+          "high": 475.58,
+          "market": 25.02,
+          "directLow": 32.98
+        }
+      }
+    },
+    {
+      "productId": 180514,
+      "nombre": "Alolan Exeggutor - 2a/131",
+      "numero": "002a/131",
+      "numeroNormalizado": "2a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/180514_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Grass",
+      "atributos": {
+        "HP": "160",
+        "Stage": "Stage 1",
+        "Attack 1": "[G] Tropical Shake (20+)\r\n<br>This attack does 20 more damage for each type of basic Energy card in your discard pile. You can't add more than 100 damage in this way.",
+        "Weakness": "Rx2",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 0.95,
+          "mid": 3.7,
+          "high": 25.19,
+          "market": 3.76,
+          "directLow": 25.19
+        }
+      }
+    },
+    {
+      "productId": 179371,
+      "nombre": "Tapu Fini GX - 39a/147",
+      "numero": "039a/147",
+      "numeroNormalizado": "39a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/179371_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Water",
+      "atributos": {
+        "HP": "170",
+        "Stage": "Basic",
+        "CardText": "<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1] Aqua Ring (20)\r\n<br>You may switch this Pokémon with 1 of your Benched Pokémon.",
+        "Attack 2": "[1WW] Hydro Shot\r\n<br>Discard 2 Water Energy from this Pokémon. This attack does 120 damage to 1 of your opponent's Pokémon. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
+        "Attack 3": "<span style=\"color:Teal\"><strong>[W] Tapu Storm GX</strong>\r\n<br>Shuffle your opponent's Active Pokémon and all cards attached to it into their deck. If your opponent has no Benched Pokémon, this attack does nothing. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 4.2,
+          "high": 29.95,
+          "market": 4.88,
+          "directLow": 5.5
+        }
+      }
+    },
+    {
+      "productId": 184219,
+      "nombre": "Altaria - 40a/70",
+      "numero": "040a/070",
+      "numeroNormalizado": "40a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/184219_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Dragon",
+      "atributos": {
+        "HP": "80",
+        "Stage": "Stage 1",
+        "CardText": "<strong>Ability — Fight Song</strong>\r\n<br>Your Dragon Pokémon's attacks do 20 more damage to your opponent’s Active Pokémon </em>(before applying Weakness and Resistance)</em>.",
+        "Attack 1": "[2] Pierce (20)",
+        "Weakness": "Yx2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 1.97,
+          "mid": 6.05,
+          "high": 33.75,
+          "market": 5.8,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148348,
+      "nombre": "Regirock EX - 43a/124",
+      "numero": "043a/124",
+      "numeroNormalizado": "43a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148348_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fighting",
+      "atributos": {
+        "HP": "180",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Regi Power</strong>\r\n<br>\r\nThe attacks of your Fighting Pokémon (excluding Regirock-EX) do 10 more damage to your opponent's Active Pokémon <em>(before applying Weakness and Resistance)</em>.\r\n<br><br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[FFF] Bedrock Press (100)\r\n<br>During your opponent's next turn, any damage done to this Pokémon by attacks is reduced by 20 <em>(after applying Weakness and Resistance.)</em>.",
+        "Weakness": "Gx2",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 15.06,
+          "mid": 21.98,
+          "high": 141.1,
+          "market": 21.86,
+          "directLow": 43.72
+        }
+      }
+    },
+    {
+      "productId": 191907,
+      "nombre": "Garbodor - 51a/145 (Cosmos Holo)",
+      "numero": "051a/145",
+      "numeroNormalizado": "51a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/191907_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Psychic",
+      "atributos": {
+        "HP": "120",
+        "Stage": "Stage 1",
+        "Attack 1": "[P] Trashalance (20x)\r\n<br>This attack does 20 damage for each Item card in your opponent's discard pile.",
+        "Attack 2": "[2P] Acid Spray (70)\r\n<br>Flip a coin. If heads, discard an Energy from your opponent's Active Pokémon.",
+        "Weakness": "Px2",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 6.96,
+          "mid": 9.85,
+          "high": 96.58,
+          "market": 9.66,
+          "directLow": 45.0
+        }
+      }
+    },
+    {
+      "productId": 131698,
+      "nombre": "Zygarde EX - 54a/124",
+      "numero": "054a/124",
+      "numeroNormalizado": "54a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/131698_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fighting",
+      "atributos": {
+        "HP": "190",
+        "Stage": "Basic",
+        "CardText": "<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[F] Land's Pulse (20+)\r\n<br>If there is any Stadium card in play, this attack does 20 more damage.",
+        "Attack 2": "[1F] Cell Storm (60)\r\n<br>Heal 30 damage from this Pokémon.",
+        "Attack 3": "[1FF] Land's Wrath (100)",
+        "Weakness": "Gx2",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 16.5,
+          "mid": 31.63,
+          "high": 299.93,
+          "market": 30.24,
+          "directLow": 29.93
+        }
+      }
+    },
+    {
+      "productId": 131695,
+      "nombre": "M Lucario EX - 55a/111",
+      "numero": "055a/111",
+      "numeroNormalizado": "55a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/131695_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fighting",
+      "atributos": {
+        "HP": "220",
+        "Stage": "Mega",
+        "CardText": "<em>Mega Evolution rule — When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.</em>\r\n<br><br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[FFF] Rising Fist (140)\r\n<br>Discard an Energy attached to your opponent's Active Pokémon.",
+        "Weakness": "Px2",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 38.13,
+          "mid": 59.07,
+          "high": 727.92,
+          "market": 58.15,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 179367,
+      "nombre": "Tapu Lele GX - 60a/145",
+      "numero": "060a/145",
+      "numeroNormalizado": "60a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/179367_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Psychic",
+      "atributos": {
+        "HP": "170",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Wonder Tag</strong>\r\n<br>\r\nWhen you play this Pokémon from your hand onto your Bench during your turn, you may search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[2] Energy Drive (20x)\r\n<br>This attack does 20 damage times the amount of Energy attached to both Active Pokémon. This damage isn't affect by Weakness or Resistance.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[P] Tapu Cure GX</strong>\r\n<br>Heal all damage from 2 of your Benched Pokémon. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 4.4,
+          "mid": 7.3,
+          "high": 114.5,
+          "market": 7.3,
+          "directLow": 96.93
+        }
+      }
+    },
+    {
+      "productId": 155599,
+      "nombre": "Guzzlord GX - 63a/111",
+      "numero": "063a/111",
+      "numeroNormalizado": "63a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/155599_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Darkness",
+      "atributos": {
+        "HP": "210",
+        "Stage": "Basic",
+        "CardText": "<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[D] Eat Sloppily\r\n<br>Discard the top 5 cards of your deck. If any of those cards are Energy cards, attach them to this Pokémon.",
+        "Attack 2": "[2DDD] Tyrannical Hole (180)",
+        "Attack 3": "<span style=\"color:DarkRed\"><strong>[DDDDD] Glutton GX (100)</strong>\r\n<br>If your opponent's Pokémon is Knocked Out by damage from this attack, take 2 more Prize cards.\r\n<em> (You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Fx2",
+        "Resistance": "P-20",
+        "RetreatCost": "4"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 10.21,
+          "mid": 19.99,
+          "high": 188.71,
+          "market": 19.41,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148340,
+      "nombre": "Aegislash EX - 65a/119",
+      "numero": "065a/119",
+      "numeroNormalizado": "65a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148340_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Metal",
+      "atributos": {
+        "HP": "170",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Mighty Shield</strong>\r\n<br>\r\nPrevent all damage done to this Pokémon by attacks from each of your opponent's Pokémon that has Special Energy attached to it.",
+        "Attack 1": "[3] Slash Blast (40+)\r\n<br>\r\nThis attack does 20 more damage for each Metal Energy attached to this Pokemon.",
+        "Weakness": "Rx2",
+        "Resistance": "P-20",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 10.85,
+          "mid": 13.99,
+          "high": 123.07,
+          "market": 13.26,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148351,
+      "nombre": "Team Flare Grunt - 73a/83",
+      "numero": "073a/083",
+      "numeroNormalizado": "73a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148351_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Discard an Energy attached to your opponent's Active Pokémon.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 13.0,
+          "mid": 20.11,
+          "high": 330.17,
+          "market": 21.35,
+          "directLow": 23.49
+        }
+      }
+    },
+    {
+      "productId": 148342,
+      "nombre": "Hex Maniac - 75a/98",
+      "numero": "075a/098",
+      "numeroNormalizado": "75a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148342_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Until the end of your opponent's next turn, each Pokémon in play, in each player's hand, and in each player's discard pile has no Abilities. (This includes cards that come into play on that turn.)\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 104.02,
+          "mid": 125.92,
+          "high": 2100.0,
+          "market": 127.41,
+          "directLow": 199.99
+        }
+      }
+    },
+    {
+      "productId": 148350,
+      "nombre": "Shaymin EX - 77a/108",
+      "numero": "077a/108",
+      "numeroNormalizado": "77a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148350_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Colorless",
+      "atributos": {
+        "HP": "110",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Set Up</strong>\r\nWhen you play this Pokémon from your hand onto your Bench, you may draw cards until you have 6 cards in your hand.\r\n<br><br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[2] Sky Return (30)\r\n<br>Return this Pokémon and all cards attached to it to your hand.",
+        "Weakness": "Lx2",
+        "Resistance": "F-20",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 243.99,
+          "mid": 332.63,
+          "high": 2083.01,
+          "market": 296.24,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 198529,
+      "nombre": "Zoroark GX - 77a/73",
+      "numero": "077a/073",
+      "numeroNormalizado": "77a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/198529_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Darkness",
+      "atributos": {
+        "HP": "210",
+        "Stage": "Stage 1",
+        "CardText": "<strong>Ability — Trade</strong>\r\n<br>Once during your turn <em>(before your attack)</em>, you may discard a card from your hand. If you do, draw 2 cards.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[2] Riotous Beating (20x)\r\n<br>This attack does 20 damage for each of your Pokémon in play.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[DD] Trickster GX</strong>\r\n<br>Choose 1 of your opponent's Pokémon's attacks and use it as this attack. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Fx2",
+        "Resistance": "P-20",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 20.28,
+          "mid": 23.68,
+          "high": 44.94,
+          "market": 20.82,
+          "directLow": 27.77
+        }
+      }
+    },
+    {
+      "productId": 226132,
+      "nombre": "Jirachi GX - 79a/236",
+      "numero": "079a/236",
+      "numeroNormalizado": "79a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/226132_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Psychic",
+      "atributos": {
+        "HP": "160",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Psychic Zone</strong>\r\n<br>Don't apply Psychic Weakness when Pokémon <em>(both yours and your opponent's)</em> take damage from attacks.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[P] Star Search\r\n<br>Search your deck for an Energy card and attach it to 1 of your Psychic Pokémon. Then, shuffle your deck.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[PPP] Star Shield GX (100)</strong>\r\n<br>Prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Px2",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 11.5,
+          "mid": 15.94,
+          "high": 200.39,
+          "market": 13.88,
+          "directLow": 17.89
+        }
+      }
+    },
+    {
+      "productId": 184331,
+      "nombre": "Regigigas - 84a/111",
+      "numero": "084a/111",
+      "numeroNormalizado": "84a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/184331_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Colorless",
+      "atributos": {
+        "HP": "180",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Seal of Antiquity</strong>\r\n<br>This Pokémon can't attack unless Regirock, Regice, and Registeel are on your Bench.",
+        "Attack 1": "[5] Giant Stomp (160)\r\n<br>Discard any Stadium card in play.",
+        "Weakness": "Fx2",
+        "RetreatCost": "4"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 29.99,
+          "mid": 66.5,
+          "high": 96.95,
+          "market": 5.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 212993,
+      "nombre": "Heatran - 88/156 (Prerelease)",
+      "numero": "088/156",
+      "numeroNormalizado": "88",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/212993_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Metal",
+      "atributos": {
+        "HP": "130",
+        "Stage": "Basic",
+        "Attack 1": "[1M] Guard Press (30)\r\n<br>\r\nDuring your opponent's next turn, this Pokémon takes 30 less damage from attacks <em>(after applying Weakness and Resistance)</em>.",
+        "Attack 2": "[1MM] Boiling Impact (130)\r\n<br>\r\nDiscard 2 Energy from this Pokémon.",
+        "Weakness": "Rx2",
+        "Resistance": "P-20",
+        "RetreatCost": "3"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 2.92,
+          "mid": 4.69,
+          "high": 50.39,
+          "market": 3.72,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148339,
+      "nombre": "Blacksmith - 88a/106",
+      "numero": "088a/106",
+      "numeroNormalizado": "88a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148339_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Attach 2 Fire Energy cards from your discard pile to 1 of your Fire Pokémon.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 16.34,
+          "mid": 21.81,
+          "high": 232.14,
+          "market": 21.56,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 162041,
+      "nombre": "Darkrai GX - 88a/147",
+      "numero": "088a/147",
+      "numeroNormalizado": "88a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/162041_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Darkness",
+      "atributos": {
+        "HP": "180",
+        "Stage": "Basic",
+        "CardText": "<strong>Ability — Restoration</strong>\r\n<br> Once during your turn <em>(before your attack)</em>, if this Pokémon is in your discard pile, you may put it onto your Bench. Then, attach a Darkness Energy card from your discard pile to this Pokémon.\r\n<br><br>\r\n<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1DD] Dark Cleave (130)\r\n<br>This attack's damage isn't affected by Resistance.",
+        "Attack 2": "<span style=\"color:Teal\"><strong>[1DD] Dead End GX</strong>\r\n<br>If your opponent's Active Pokémon is affected by a Special Condition, that Pokémon is Knocked Out. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Fx2",
+        "Resistance": "P-20",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 6.99,
+          "mid": 18.34,
+          "high": 319.0,
+          "market": 18.01,
+          "directLow": 39.99
+        }
+      }
+    },
+    {
+      "productId": 133815,
+      "nombre": "Trainers' Mail - 92a/108 (Non-Holo)",
+      "numero": "092a/108",
+      "numeroNormalizado": "92a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/133815_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Look at the top 4 cards of your deck. You may reveal a Trainer card you find there (except for Trainers' Mail) and put it into your hand. Shuffle the other cards back into your deck.\r\n<br><br>\r\nYou may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Normal": {
+          "low": 1.11,
+          "mid": 1.64,
+          "high": 25.16,
+          "market": 1.64,
+          "directLow": 1.77
+        }
+      }
+    },
+    {
+      "productId": 133816,
+      "nombre": "Trainers' Mail - 92a/108 (Holo)",
+      "numero": "092a/108",
+      "numeroNormalizado": "92a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/133816_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Item",
+      "atributos": {
+        "CardText": "Look at the top 4 cards of your deck. You may reveal a Trainer card you find there (except for Trainers' Mail) and put it into your hand. Shuffle the other cards back into your deck.\r\n<br><br>\r\nYou may play as many Item cards as you like during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 1.4,
+          "mid": 2.3,
+          "high": 96.95,
+          "market": 2.22,
+          "directLow": 2.77
+        }
+      }
+    },
+    {
+      "productId": 171033,
+      "nombre": "Kirlia - 92a/147",
+      "numero": "092a/147",
+      "numeroNormalizado": "92a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/171033_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fairy",
+      "atributos": {
+        "HP": "80",
+        "Stage": "Stage 1",
+        "Attack 1": "[1] Smack (20)",
+        "Attack 2": "[1Y] Magical Shot (30)",
+        "Weakness": "Mx2",
+        "Resistance": "D-20",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 8.55,
+          "high": 100.0,
+          "market": 8.98,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 177113,
+      "nombre": "Sylveon GX - 92a/145",
+      "numero": "092a/145",
+      "numeroNormalizado": "92a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/177113_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fairy",
+      "atributos": {
+        "HP": "200",
+        "Stage": "Stage 1",
+        "CardText": "<em>Pokémon-GX rule — When your Pokémon-GX is Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[Y] Magical Ribbon\r\n<br>Search your deck for up to 3 cards and put them into your hand. Then shuffle your deck.",
+        "Attack 2": "[2Y] Fairy Wind (110)",
+        "Attack 3": "<span style=\"color:Teal\"><strong>[2Y] Plea GX</strong>\r\n<br>Put 2 of your opponent's Benched Pokémon and all cards attached to them into your opponent's hand. <em>(You can't use more than 1 GX attack in a game.)</em></span>",
+        "Weakness": "Mx2",
+        "Resistance": "D-20",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 16.87,
+          "mid": 24.25,
+          "high": 149.54,
+          "market": 21.36,
+          "directLow": 27.25
+        }
+      }
+    },
+    {
+      "productId": 177167,
+      "nombre": "Delinquent - 98a/122",
+      "numero": "098a/122",
+      "numeroNormalizado": "98a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/177167_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Discard any Stadium card in play. If you do, your opponent discards 3 cards from his or her hand.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 13.0,
+          "mid": 45.0,
+          "high": 126.49,
+          "market": 3.24,
+          "directLow": 126.49
+        },
+        "Normal": {
+          "low": 13.54,
+          "mid": 16.99,
+          "high": 192.84,
+          "market": 14.42,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148341,
+      "nombre": "Delinquent - 98b/122 (Full Art)",
+      "numero": "098b/122",
+      "numeroNormalizado": "98b",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148341_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Discard any Stadium card in play. If you do, your opponent discards 3 cards from his or her hand.\r\n<br><br>\r\nYou may play only 1 Supporter card during your turn <em>(before your attack)</em>"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 41.72,
+          "mid": 59.99,
+          "high": 689.6,
+          "market": 55.42,
+          "directLow": 399.31
+        }
+      }
+    },
+    {
+      "productId": 173381,
+      "nombre": "Tapu Koko - SM30a",
+      "numero": "SM30a",
+      "numeroNormalizado": "sm30a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/173381_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Lightning",
+      "atributos": {
+        "HP": "110",
+        "Stage": "Basic",
+        "Attack 1": "[2] Flying Flip\r\n<br>This attack does 20 damage to each of your opponent's Pokémon. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
+        "Attack 2": "[1LL] Electric Ball (100)",
+        "Weakness": "Fx2",
+        "Resistance": "M-20"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 4.92,
+          "mid": 7.48,
+          "high": 61.26,
+          "market": 8.46,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 148352,
+      "nombre": "Yveltal EX - XY150a",
+      "numero": "XY150a",
+      "numeroNormalizado": "xy150a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148352_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Darkness",
+      "atributos": {
+        "HP": "170",
+        "Stage": "Basic",
+        "CardText": "<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1D] Evil Ball (20+)\r\n<br>This attack does 20 more damage times the amount of Energy attached to both Active Pokémon.",
+        "Attack 2": "[2D] Y Cyclone (90)\r\n<br>Move an Energy from this Pokémon to 1 of your Benched Pokémon.",
+        "Weakness": "Lx2",
+        "Resistance": "F-20",
+        "RetreatCost": "2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 209.99,
+          "mid": 299.99,
+          "high": 997.82,
+          "market": 244.48,
+          "directLow": 299.69
+        }
+      }
+    },
+    {
+      "productId": 148344,
+      "nombre": "Karen - XY177a",
+      "numero": "XY177a",
+      "numeroNormalizado": "xy177a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148344_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Supporter",
+      "atributos": {
+        "CardText": "Each player shuffles all Pokémon in his or her discard pile into his or her deck.\r\n<br><br> You may play only 1 Supporter card during your turn <em>(before your attack)</em>."
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 56.97,
+          "mid": 89.55,
+          "high": 2126.2,
+          "market": 90.44,
+          "directLow": 59.98
+        }
+      }
+    },
+    {
+      "productId": 148345,
+      "nombre": "M Camerupt EX - XY198a",
+      "numero": "XY198a",
+      "numeroNormalizado": "xy198a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148345_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Fire",
+      "atributos": {
+        "HP": "230",
+        "Stage": "Mega Evolution",
+        "CardText": "<em>Mega Evolution rule — When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.</em>\r\n<br><br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[2RR] Magma Eruption (120+)\r\n<br>You may discard the top 3 cards of each player's deck. If you do, this attack does 40 more damage for each Energy card you discarded this way.",
+        "Weakness": "Wx2",
+        "RetreatCost": "4"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 17.0,
+          "mid": 25.99,
+          "high": 262.93,
+          "market": 25.37,
+          "directLow": 25.54
+        }
+      }
+    },
+    {
+      "productId": 148346,
+      "nombre": "M Sharpedo EX - XY200a",
+      "numero": "XY200a",
+      "numeroNormalizado": "xy200a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148346_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Darkness",
+      "atributos": {
+        "HP": "210",
+        "Stage": "Mega Evolution",
+        "CardText": "<em>Mega Evolution rule — When 1 of your Pokémon becomes a Mega Evolution Pokémon, your turn ends.</em>\r\n<br><br>\r\n<em>Pokémon-EX rule — When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.</em>",
+        "Attack 1": "[1DD] Torpedo Strike (120)\r\n<br>This attack does 10 damage to each of your opponent's Benched Pokémon for each Colorless in that Pokémon's Retreat Cost. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
+        "Weakness": "Lx2"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 29.32,
+          "mid": 43.08,
+          "high": 396.18,
+          "market": 48.62,
+          "directLow": 396.18
+        }
+      }
+    },
+    {
+      "productId": 148343,
+      "nombre": "Jirachi - XY67a",
+      "numero": "XY67a",
+      "numeroNormalizado": "xy67a",
+      "imagen": "https://tcgplayer-cdn.tcgplayer.com/product/148343_200w.jpg",
+      "rareza": "Promo",
+      "tipo": "Metal",
+      "atributos": {
+        "HP": "60",
+        "Stage": "Basic",
+        "Attack 1": "[1] Stardust (10)\r\n<br>Discard a Special Energy attached to your opponent's Active Pokémon. If you do, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
+        "Attack 2": "[1M] Dream Dance (20)\r\n<br>Both Active Pokémon are now Asleep.",
+        "Weakness": "Rx2",
+        "Resistance": "P-20",
+        "RetreatCost": "1"
+      },
+      "variantes": {
+        "Holofoil": {
+          "low": 220.0,
+          "mid": 321.5,
+          "high": 1496.87,
+          "market": 311.64,
+          "directLow": 467.46
+        }
+      }
+    }
+  ]
+}

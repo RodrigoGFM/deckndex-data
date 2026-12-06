@@ -1,0 +1,3528 @@
+{
+  "tcgdexSetId": "sm7",
+  "tcgplayerGroupId": 2278,
+  "actualizado": "2026-12-06T02:36:45Z",
+  "cartas": [
+    {
+      "productId": 170806,
+      "numero": "1/168",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.3,
+          "high": 19.56,
+          "market": 0.31,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.32,
+          "mid": 1.0,
+          "high": 108.82,
+          "market": 1.04,
+          "directLow": 92.82
+        }
+      }
+    },
+    {
+      "productId": 170807,
+      "numero": "2/168",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.34,
+          "high": 5.0,
+          "market": 0.32,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.22,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.43,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170808,
+      "numero": "3/168",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.89,
+          "mid": 1.3,
+          "high": 18.98,
+          "market": 1.25,
+          "directLow": 2.92
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 1.3,
+          "high": 19.56,
+          "market": 1.3,
+          "directLow": 1.83
+        }
+      }
+    },
+    {
+      "productId": 170810,
+      "numero": "4/168",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Normal": {
+          "low": 0.28,
+          "mid": 0.47,
+          "high": 19.56,
+          "market": 0.41,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 1.0,
+          "mid": 2.25,
+          "high": 27.56,
+          "market": 2.44,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170811,
+      "numero": "5/168",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.35,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.81,
+          "high": 19.56,
+          "market": 0.82,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170812,
+      "numero": "6/168",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.6,
+          "mid": 1.48,
+          "high": 95.8,
+          "market": 1.76,
+          "directLow": 1.27
+        },
+        "Holofoil": {
+          "low": 0.39,
+          "mid": 0.83,
+          "high": 19.56,
+          "market": 0.75,
+          "directLow": 1.04
+        }
+      }
+    },
+    {
+      "productId": 170813,
+      "numero": "7/168",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.36,
+          "high": 5.15,
+          "market": 0.36,
+          "directLow": 0.24
+        },
+        "Reverse Holofoil": {
+          "low": 0.72,
+          "mid": 3.08,
+          "high": 19.56,
+          "market": 2.15,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170816,
+      "numero": "8/168",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.32,
+          "high": 18.26,
+          "market": 0.32,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.47,
+          "mid": 0.89,
+          "high": 4307.79,
+          "market": 0.78,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170817,
+      "numero": "9/168",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 1.6,
+          "mid": 3.88,
+          "high": 19.56,
+          "market": 3.24,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.59,
+          "high": 19.56,
+          "market": 0.59,
+          "directLow": 0.69
+        }
+      }
+    },
+    {
+      "productId": 170818,
+      "numero": "10/168",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 3.64,
+          "mid": 7.25,
+          "high": 62.35,
+          "market": 7.16,
+          "directLow": 8.55
+        },
+        "Normal": {
+          "low": 1.45,
+          "mid": 3.0,
+          "high": 26.58,
+          "market": 3.02,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170819,
+      "numero": "11/168",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Normal": {
+          "low": 0.03,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.22,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.59,
+          "high": 19.56,
+          "market": 0.59,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170820,
+      "numero": "12/168",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.18,
+          "mid": 0.38,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.04,
+          "mid": 0.22,
+          "high": 19.56,
+          "market": 0.17,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170821,
+      "numero": "13/168",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.22,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.38,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170822,
+      "numero": "14/168",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.44,
+          "mid": 2.55,
+          "high": 96.95,
+          "market": 2.54,
+          "directLow": 2.66
+        }
+      }
+    },
+    {
+      "productId": 170823,
+      "numero": "152/168",
+      "numeroNormalizado": "152",
+      "variantes": {
+        "Holofoil": {
+          "low": 6.34,
+          "mid": 9.48,
+          "high": 49.49,
+          "market": 8.1,
+          "directLow": 15.47
+        }
+      }
+    },
+    {
+      "productId": 170824,
+      "numero": "169/168",
+      "numeroNormalizado": "169",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 19.51,
+          "high": 131.52,
+          "market": 18.95,
+          "directLow": 32.0
+        }
+      }
+    },
+    {
+      "productId": 170825,
+      "numero": "15/168",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.24,
+          "high": 19.56,
+          "market": 0.2,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.46,
+          "high": 19.56,
+          "market": 0.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170826,
+      "numero": "16/168",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.32,
+          "high": 19.56,
+          "market": 0.32,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.45,
+          "high": 19.56,
+          "market": 0.42,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170827,
+      "numero": "17/168",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.43,
+          "high": 19.56,
+          "market": 0.43,
+          "directLow": 0.35
+        },
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.75,
+          "high": 22.95,
+          "market": 0.74,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170828,
+      "numero": "18/168",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.54,
+          "high": 19.56,
+          "market": 0.56,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.35,
+          "mid": 0.71,
+          "high": 19.56,
+          "market": 0.66,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170829,
+      "numero": "19/168",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 0.06,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.23,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.5,
+          "high": 49.0,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170830,
+      "numero": "20/168",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Normal": {
+          "low": 0.19,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.51,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170831,
+      "numero": "21/168",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.34,
+          "high": 19.56,
+          "market": 0.34,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.15,
+          "mid": 0.52,
+          "high": 19.56,
+          "market": 0.46,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170832,
+      "numero": "22/168",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.8,
+          "high": 19.56,
+          "market": 0.82,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.18,
+          "mid": 0.35,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170834,
+      "numero": "23/168",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.7,
+          "high": 19.56,
+          "market": 0.7,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.3,
+          "high": 19.56,
+          "market": 0.33,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170837,
+      "numero": "24/168",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 3.2,
+          "mid": 4.99,
+          "high": 96.95,
+          "market": 4.69,
+          "directLow": 4.69
+        },
+        "Normal": {
+          "low": 0.7,
+          "mid": 0.97,
+          "high": 19.56,
+          "market": 0.9,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170838,
+      "numero": "25/168",
+      "numeroNormalizado": "25",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.63,
+          "mid": 0.78,
+          "high": 19.56,
+          "market": 0.74,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.14,
+          "mid": 0.3,
+          "high": 2.35,
+          "market": 0.28,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170839,
+      "numero": "26/168",
+      "numeroNormalizado": "26",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.99,
+          "high": 19.56,
+          "market": 1.6,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.34,
+          "high": 19.56,
+          "market": 0.3,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170840,
+      "numero": "27/168",
+      "numeroNormalizado": "27",
+      "variantes": {
+        "Normal": {
+          "low": 0.19,
+          "mid": 0.31,
+          "high": 19.56,
+          "market": 0.3,
+          "directLow": 0.29
+        },
+        "Reverse Holofoil": {
+          "low": 0.27,
+          "mid": 0.57,
+          "high": 19.56,
+          "market": 0.49,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170841,
+      "numero": "28/168",
+      "numeroNormalizado": "28",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.99,
+          "mid": 17.03,
+          "high": 96.95,
+          "market": 16.91,
+          "directLow": 10.55
+        }
+      }
+    },
+    {
+      "productId": 170842,
+      "numero": "153/168",
+      "numeroNormalizado": "153",
+      "variantes": {
+        "Holofoil": {
+          "low": 47.45,
+          "mid": 66.99,
+          "high": 683.48,
+          "market": 67.87,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170843,
+      "numero": "170/168",
+      "numeroNormalizado": "170",
+      "variantes": {
+        "Holofoil": {
+          "low": 58.99,
+          "mid": 79.69,
+          "high": 777.2,
+          "market": 72.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170844,
+      "numero": "29/168",
+      "numeroNormalizado": "29",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.46,
+          "high": 19.56,
+          "market": 0.45,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.11,
+          "mid": 0.31,
+          "high": 19.56,
+          "market": 0.31,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170845,
+      "numero": "30/168",
+      "numeroNormalizado": "30",
+      "variantes": {
+        "Normal": {
+          "low": 0.22,
+          "mid": 0.35,
+          "high": 19.56,
+          "market": 0.31,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.65,
+          "high": 19.56,
+          "market": 0.65,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170846,
+      "numero": "31/168",
+      "numeroNormalizado": "31",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.22,
+          "mid": 9.99,
+          "high": 17.38,
+          "market": 11.37,
+          "directLow": 9.99
+        }
+      }
+    },
+    {
+      "productId": 170847,
+      "numero": "154/168",
+      "numeroNormalizado": "154",
+      "variantes": {
+        "Holofoil": {
+          "low": 29.0,
+          "mid": 35.93,
+          "high": 320.14,
+          "market": 40.51,
+          "directLow": 30.0
+        }
+      }
+    },
+    {
+      "productId": 170848,
+      "numero": "171/168",
+      "numeroNormalizado": "171",
+      "variantes": {
+        "Holofoil": {
+          "low": 60.0,
+          "mid": 70.97,
+          "high": 634.74,
+          "market": 71.05,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170849,
+      "numero": "32/168",
+      "numeroNormalizado": "32",
+      "variantes": {
+        "Normal": {
+          "low": 0.3,
+          "mid": 1.93,
+          "high": 19.56,
+          "market": 2.15,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 6.0,
+          "mid": 16.67,
+          "high": 248.89,
+          "market": 15.87,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170850,
+      "numero": "33/168",
+      "numeroNormalizado": "33",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 4.5,
+          "mid": 20.0,
+          "high": 52.28,
+          "market": 10.91,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.23,
+          "mid": 1.83,
+          "high": 19.56,
+          "market": 1.9,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170851,
+      "numero": "34/168",
+      "numeroNormalizado": "34",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.9,
+          "mid": 1.33,
+          "high": 19.56,
+          "market": 1.35,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.35,
+          "mid": 0.6,
+          "high": 11.0,
+          "market": 0.6,
+          "directLow": 0.54
+        }
+      }
+    },
+    {
+      "productId": 170852,
+      "numero": "35/168",
+      "numeroNormalizado": "35",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 3.79,
+          "mid": 6.77,
+          "high": 41.61,
+          "market": 4.52,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.99,
+          "mid": 1.49,
+          "high": 19.56,
+          "market": 1.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170853,
+      "numero": "36/168",
+      "numeroNormalizado": "36",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.46,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.04,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.23,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170854,
+      "numero": "37/168",
+      "numeroNormalizado": "37",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.46,
+          "directLow": 0.46
+        },
+        "Normal": {
+          "low": 0.13,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170855,
+      "numero": "38/168",
+      "numeroNormalizado": "38",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.5,
+          "mid": 1.55,
+          "high": 19.56,
+          "market": 1.71,
+          "directLow": 2.95
+        },
+        "Holofoil": {
+          "low": 0.55,
+          "mid": 1.45,
+          "high": 19.56,
+          "market": 1.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170856,
+      "numero": "39/168",
+      "numeroNormalizado": "39",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.36,
+          "mid": 0.73,
+          "high": 13.08,
+          "market": 0.78,
+          "directLow": 0.49
+        },
+        "Normal": {
+          "low": 0.14,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170857,
+      "numero": "40/168",
+      "numeroNormalizado": "40",
+      "variantes": {
+        "Normal": {
+          "low": 0.32,
+          "mid": 0.62,
+          "high": 19.56,
+          "market": 0.62,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.92,
+          "mid": 1.24,
+          "high": 25.16,
+          "market": 2.56,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170858,
+      "numero": "41/168",
+      "numeroNormalizado": "41",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.28,
+          "mid": 0.75,
+          "high": 19.56,
+          "market": 0.77,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.3,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170859,
+      "numero": "42/168",
+      "numeroNormalizado": "42",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.31,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.26,
+          "mid": 0.53,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170860,
+      "numero": "43/168",
+      "numeroNormalizado": "43",
+      "variantes": {
+        "Normal": {
+          "low": 0.18,
+          "mid": 0.3,
+          "high": 19.56,
+          "market": 0.28,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.48,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170861,
+      "numero": "44/168",
+      "numeroNormalizado": "44",
+      "variantes": {
+        "Normal": {
+          "low": 3.04,
+          "mid": 4.4,
+          "high": 8.17,
+          "market": 4.22,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 21.0,
+          "mid": 24.96,
+          "high": 202.0,
+          "market": 23.12,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170862,
+      "numero": "45/168",
+      "numeroNormalizado": "45",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.37,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.58,
+          "mid": 1.08,
+          "high": 19.56,
+          "market": 1.13,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170863,
+      "numero": "46/168",
+      "numeroNormalizado": "46",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.8,
+          "mid": 3.99,
+          "high": 19.56,
+          "market": 4.7,
+          "directLow": 5.97
+        },
+        "Reverse Holofoil": {
+          "low": 3.2,
+          "mid": 13.66,
+          "high": 95.9,
+          "market": 4.05,
+          "directLow": 7.67
+        }
+      }
+    },
+    {
+      "productId": 170864,
+      "numero": "47/168",
+      "numeroNormalizado": "47",
+      "variantes": {
+        "Normal": {
+          "low": 0.07,
+          "mid": 0.25,
+          "high": 5.15,
+          "market": 0.23,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.48,
+          "high": 19.56,
+          "market": 0.45,
+          "directLow": 0.27
+        }
+      }
+    },
+    {
+      "productId": 170865,
+      "numero": "48/168",
+      "numeroNormalizado": "48",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.0,
+          "mid": 8.29,
+          "high": 4298.06,
+          "market": 8.05,
+          "directLow": 6.57
+        }
+      }
+    },
+    {
+      "productId": 170866,
+      "numero": "155/168",
+      "numeroNormalizado": "155",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.38,
+          "mid": 14.31,
+          "high": 131.15,
+          "market": 13.71,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170867,
+      "numero": "172/168",
+      "numeroNormalizado": "172",
+      "variantes": {
+        "Holofoil": {
+          "low": 30.55,
+          "mid": 36.03,
+          "high": 327.62,
+          "market": 30.55,
+          "directLow": 31.75
+        }
+      }
+    },
+    {
+      "productId": 170868,
+      "numero": "49/168",
+      "numeroNormalizado": "49",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.1,
+          "mid": 0.45,
+          "high": 19.56,
+          "market": 0.41,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.02,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.21,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170869,
+      "numero": "50/168",
+      "numeroNormalizado": "50",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": 0.25
+        },
+        "Reverse Holofoil": {
+          "low": 0.15,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": 0.69
+        }
+      }
+    },
+    {
+      "productId": 170870,
+      "numero": "51/168",
+      "numeroNormalizado": "51",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.4,
+          "high": 45.0,
+          "market": 0.38,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.02,
+          "mid": 0.21,
+          "high": 19.56,
+          "market": 0.21,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170871,
+      "numero": "52/168",
+      "numeroNormalizado": "52",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.27,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.69,
+          "high": 19.56,
+          "market": 0.53,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170872,
+      "numero": "53/168",
+      "numeroNormalizado": "53",
+      "variantes": {
+        "Normal": {
+          "low": 1.49,
+          "mid": 2.29,
+          "high": 19.56,
+          "market": 2.29,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 4.54,
+          "mid": 8.12,
+          "high": 68.93,
+          "market": 7.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170873,
+      "numero": "54/168",
+      "numeroNormalizado": "54",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.5,
+          "high": 19.99,
+          "market": 1.46,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 2.62,
+          "mid": 5.88,
+          "high": 96.49,
+          "market": 5.57,
+          "directLow": 8.24
+        }
+      }
+    },
+    {
+      "productId": 170874,
+      "numero": "55/168",
+      "numeroNormalizado": "55",
+      "variantes": {
+        "Normal": {
+          "low": 0.19,
+          "mid": 0.36,
+          "high": 19.56,
+          "market": 0.36,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.22,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170875,
+      "numero": "56/168",
+      "numeroNormalizado": "56",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.25,
+          "mid": 5.04,
+          "high": 94.43,
+          "market": 5.32,
+          "directLow": 90.85
+        }
+      }
+    },
+    {
+      "productId": 170876,
+      "numero": "156/168",
+      "numeroNormalizado": "156",
+      "variantes": {
+        "Holofoil": {
+          "low": 27.57,
+          "mid": 94.99,
+          "high": 265.49,
+          "market": 34.39,
+          "directLow": 35.59
+        }
+      }
+    },
+    {
+      "productId": 170877,
+      "numero": "173/168",
+      "numeroNormalizado": "173",
+      "variantes": {
+        "Holofoil": {
+          "low": 50.02,
+          "mid": 62.63,
+          "high": 547.79,
+          "market": 60.99,
+          "directLow": 61.22
+        }
+      }
+    },
+    {
+      "productId": 170878,
+      "numero": "57/168",
+      "numeroNormalizado": "57",
+      "variantes": {
+        "Normal": {
+          "low": 0.38,
+          "mid": 0.9,
+          "high": 19.56,
+          "market": 0.86,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 4.0,
+          "mid": 5.04,
+          "high": 4305.81,
+          "market": 5.04,
+          "directLow": 4.72
+        }
+      }
+    },
+    {
+      "productId": 170879,
+      "numero": "58/168",
+      "numeroNormalizado": "58",
+      "variantes": {
+        "Normal": {
+          "low": 1.24,
+          "mid": 1.82,
+          "high": 19.56,
+          "market": 1.66,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 3.24,
+          "mid": 6.22,
+          "high": 19.99,
+          "market": 6.18,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170880,
+      "numero": "59/168",
+      "numeroNormalizado": "59",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.27,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170881,
+      "numero": "60/168",
+      "numeroNormalizado": "60",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.32,
+          "high": 19.56,
+          "market": 0.3,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.69,
+          "high": 19.56,
+          "market": 0.52,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170882,
+      "numero": "61/168",
+      "numeroNormalizado": "61",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.7,
+          "high": 12.4,
+          "market": 0.7,
+          "directLow": 0.65
+        },
+        "Holofoil": {
+          "low": 0.29,
+          "mid": 0.58,
+          "high": 13.4,
+          "market": 0.57,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170883,
+      "numero": "62/168",
+      "numeroNormalizado": "62",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.3,
+          "high": 1.67,
+          "market": 0.32,
+          "directLow": 0.13
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.42,
+          "directLow": 0.49
+        }
+      }
+    },
+    {
+      "productId": 170884,
+      "numero": "63/168",
+      "numeroNormalizado": "63",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.52,
+          "high": 19.56,
+          "market": 0.53,
+          "directLow": 0.4
+        },
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.26,
+          "high": 2.16,
+          "market": 0.25,
+          "directLow": 0.06
+        }
+      }
+    },
+    {
+      "productId": 170885,
+      "numero": "64/168",
+      "numeroNormalizado": "64",
+      "variantes": {
+        "Normal": {
+          "low": 0.17,
+          "mid": 0.38,
+          "high": 19.56,
+          "market": 0.38,
+          "directLow": 0.25
+        },
+        "Reverse Holofoil": {
+          "low": 0.62,
+          "mid": 1.1,
+          "high": 19.56,
+          "market": 0.98,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170886,
+      "numero": "65/168",
+      "numeroNormalizado": "65",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 5.9,
+          "mid": 13.78,
+          "high": 23.0,
+          "market": 5.69,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.34,
+          "mid": 0.65,
+          "high": 19.56,
+          "market": 0.65,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170887,
+      "numero": "66/168",
+      "numeroNormalizado": "66",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.6,
+          "mid": 3.59,
+          "high": 5.24,
+          "market": 3.58,
+          "directLow": 3.74
+        }
+      }
+    },
+    {
+      "productId": 170888,
+      "numero": "157/168",
+      "numeroNormalizado": "157",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.21,
+          "mid": 25.12,
+          "high": 114.89,
+          "market": 22.62,
+          "directLow": 24.89
+        }
+      }
+    },
+    {
+      "productId": 170889,
+      "numero": "67/168",
+      "numeroNormalizado": "67",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 5.0,
+          "mid": 14.0,
+          "high": 241.89,
+          "market": 12.77,
+          "directLow": 12.52
+        },
+        "Holofoil": {
+          "low": 3.92,
+          "mid": 10.16,
+          "high": 95.14,
+          "market": 9.99,
+          "directLow": 18.98
+        }
+      }
+    },
+    {
+      "productId": 170890,
+      "numero": "68/168",
+      "numeroNormalizado": "68",
+      "variantes": {
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.55,
+          "high": 19.56,
+          "market": 0.55,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 4.45,
+          "mid": 7.14,
+          "high": 25.0,
+          "market": 7.28,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170891,
+      "numero": "69/168",
+      "numeroNormalizado": "69",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 4.49,
+          "mid": 7.2,
+          "high": 96.05,
+          "market": 6.37,
+          "directLow": 8.99
+        },
+        "Normal": {
+          "low": 0.36,
+          "mid": 0.59,
+          "high": 18.8,
+          "market": 0.54,
+          "directLow": 0.54
+        }
+      }
+    },
+    {
+      "productId": 170892,
+      "numero": "70/168",
+      "numeroNormalizado": "70",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.75,
+          "mid": 2.24,
+          "high": 96.4,
+          "market": 2.24,
+          "directLow": 2.24
+        },
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 1.15,
+          "high": 4.0,
+          "market": 1.28,
+          "directLow": 0.98
+        }
+      }
+    },
+    {
+      "productId": 170893,
+      "numero": "71/168",
+      "numeroNormalizado": "71",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.51,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.26,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170894,
+      "numero": "72/168",
+      "numeroNormalizado": "72",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.29,
+          "mid": 0.55,
+          "high": 19.56,
+          "market": 0.55,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.32,
+          "high": 19.56,
+          "market": 0.32,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170895,
+      "numero": "73/168",
+      "numeroNormalizado": "73",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.33,
+          "high": 19.56,
+          "market": 0.33,
+          "directLow": 0.32
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.45,
+          "high": 19.56,
+          "market": 0.39,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170896,
+      "numero": "74/168",
+      "numeroNormalizado": "74",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.51,
+          "high": 19.56,
+          "market": 0.53,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.06,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.24,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170897,
+      "numero": "75/168",
+      "numeroNormalizado": "75",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.33,
+          "high": 19.56,
+          "market": 0.33,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 9.6,
+          "market": 0.52,
+          "directLow": 0.44
+        }
+      }
+    },
+    {
+      "productId": 170898,
+      "numero": "76/168",
+      "numeroNormalizado": "76",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.69,
+          "high": 17.93,
+          "market": 0.69,
+          "directLow": 0.76
+        },
+        "Normal": {
+          "low": 0.12,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.28,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170899,
+      "numero": "77/168",
+      "numeroNormalizado": "77",
+      "variantes": {
+        "Normal": {
+          "low": 0.14,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.24,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.58,
+          "high": 19.56,
+          "market": 0.58,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170900,
+      "numero": "78/168",
+      "numeroNormalizado": "78",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.15,
+          "mid": 0.36,
+          "high": 19.56,
+          "market": 0.33,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.21,
+          "high": 19.56,
+          "market": 0.21,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170901,
+      "numero": "79/168",
+      "numeroNormalizado": "79",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.34,
+          "mid": 0.65,
+          "high": 19.56,
+          "market": 0.63,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.04,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170902,
+      "numero": "80/168",
+      "numeroNormalizado": "80",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.39,
+          "mid": 0.76,
+          "high": 19.56,
+          "market": 0.76,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.4,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170903,
+      "numero": "81/168",
+      "numeroNormalizado": "81",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 3.96,
+          "mid": 10.44,
+          "high": 96.55,
+          "market": 9.08,
+          "directLow": 12.1
+        },
+        "Holofoil": {
+          "low": 2.99,
+          "mid": 6.11,
+          "high": 95.49,
+          "market": 5.71,
+          "directLow": 95.49
+        }
+      }
+    },
+    {
+      "productId": 170904,
+      "numero": "82/168",
+      "numeroNormalizado": "82",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.46,
+          "mid": 2.89,
+          "high": 24.67,
+          "market": 2.91,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170905,
+      "numero": "83/168",
+      "numeroNormalizado": "83",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.68,
+          "mid": 0.99,
+          "high": 19.56,
+          "market": 0.84,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.75,
+          "high": 52.0,
+          "market": 0.75,
+          "directLow": 0.56
+        }
+      }
+    },
+    {
+      "productId": 170906,
+      "numero": "84/168",
+      "numeroNormalizado": "84",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.6,
+          "mid": 1.02,
+          "high": 19.56,
+          "market": 1.0,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.18,
+          "mid": 0.36,
+          "high": 3.5,
+          "market": 0.36,
+          "directLow": 0.25
+        }
+      }
+    },
+    {
+      "productId": 170907,
+      "numero": "85/168",
+      "numeroNormalizado": "85",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.27,
+          "mid": 3.3,
+          "high": 92.29,
+          "market": 3.52,
+          "directLow": 2.83
+        }
+      }
+    },
+    {
+      "productId": 170908,
+      "numero": "86/168",
+      "numeroNormalizado": "86",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.63,
+          "high": 19.56,
+          "market": 0.65,
+          "directLow": 0.59
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": 0.14
+        }
+      }
+    },
+    {
+      "productId": 170909,
+      "numero": "87/168",
+      "numeroNormalizado": "87",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.62,
+          "mid": 8.59,
+          "high": 99.99,
+          "market": 8.02,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 12.0,
+          "mid": 57.73,
+          "high": 95.86,
+          "market": 10.99,
+          "directLow": 22.75
+        }
+      }
+    },
+    {
+      "productId": 170910,
+      "numero": "88/168",
+      "numeroNormalizado": "88",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.75,
+          "high": 19.56,
+          "market": 0.7,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 1.45,
+          "mid": 2.2,
+          "high": 25.66,
+          "market": 2.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170911,
+      "numero": "89/168",
+      "numeroNormalizado": "89",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.9,
+          "mid": 2.67,
+          "high": 25.36,
+          "market": 2.57,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 3.0,
+          "mid": 4.41,
+          "high": 30.9,
+          "market": 3.19,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170912,
+      "numero": "90/168",
+      "numeroNormalizado": "90",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.75,
+          "mid": 6.99,
+          "high": 96.94,
+          "market": 6.43,
+          "directLow": 54.61
+        }
+      }
+    },
+    {
+      "productId": 170913,
+      "numero": "158/168",
+      "numeroNormalizado": "158",
+      "variantes": {
+        "Holofoil": {
+          "low": 27.85,
+          "mid": 33.0,
+          "high": 96.95,
+          "market": 33.62,
+          "directLow": 36.44
+        }
+      }
+    },
+    {
+      "productId": 170914,
+      "numero": "175/168",
+      "numeroNormalizado": "175",
+      "variantes": {
+        "Holofoil": {
+          "low": 84.65,
+          "mid": 95.84,
+          "high": 590.86,
+          "market": 93.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170915,
+      "numero": "174/168",
+      "numeroNormalizado": "174",
+      "variantes": {
+        "Holofoil": {
+          "low": 43.88,
+          "mid": 59.76,
+          "high": 437.03,
+          "market": 52.66,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170916,
+      "numero": "91/168",
+      "numeroNormalizado": "91",
+      "variantes": {
+        "Normal": {
+          "low": 0.19,
+          "mid": 0.38,
+          "high": 1.65,
+          "market": 0.34,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.35,
+          "mid": 0.59,
+          "high": 19.56,
+          "market": 0.56,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170917,
+      "numero": "92/168",
+      "numeroNormalizado": "92",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.24,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.48,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.21,
+          "high": 19.56,
+          "market": 0.17,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170918,
+      "numero": "93/168",
+      "numeroNormalizado": "93",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.52,
+          "high": 6.6,
+          "market": 0.53,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.04,
+          "mid": 0.23,
+          "high": 19.56,
+          "market": 0.19,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170919,
+      "numero": "94/168",
+      "numeroNormalizado": "94",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.29,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.49,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.31,
+          "high": 19.56,
+          "market": 0.31,
+          "directLow": 0.19
+        }
+      }
+    },
+    {
+      "productId": 170920,
+      "numero": "95/168",
+      "numeroNormalizado": "95",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.0,
+          "mid": 2.46,
+          "high": 19.56,
+          "market": 2.0,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 2.35,
+          "mid": 3.42,
+          "high": 27.46,
+          "market": 3.4,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170921,
+      "numero": "96/168",
+      "numeroNormalizado": "96",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.35,
+          "mid": 0.76,
+          "high": 19.56,
+          "market": 0.67,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.2,
+          "mid": 0.42,
+          "high": 14.18,
+          "market": 0.42,
+          "directLow": 0.32
+        }
+      }
+    },
+    {
+      "productId": 170922,
+      "numero": "97/168",
+      "numeroNormalizado": "97",
+      "variantes": {
+        "Holofoil": {
+          "low": 29.09,
+          "mid": 53.22,
+          "high": 99.95,
+          "market": 51.44,
+          "directLow": 71.76
+        }
+      }
+    },
+    {
+      "productId": 170923,
+      "numero": "98/168",
+      "numeroNormalizado": "98",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.35,
+          "mid": 0.67,
+          "high": 19.56,
+          "market": 0.62,
+          "directLow": null
+        },
+        "Holofoil": {
+          "low": 0.26,
+          "mid": 0.58,
+          "high": 19.56,
+          "market": 0.57,
+          "directLow": 0.58
+        }
+      }
+    },
+    {
+      "productId": 170924,
+      "numero": "99/168",
+      "numeroNormalizado": "99",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.95,
+          "mid": 1.33,
+          "high": 5.0,
+          "market": 1.31,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.94,
+          "mid": 1.9,
+          "high": 96.95,
+          "market": 1.97,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170925,
+      "numero": "100/168",
+      "numeroNormalizado": "100",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.5,
+          "mid": 8.47,
+          "high": 93.92,
+          "market": 6.73,
+          "directLow": 12.87
+        },
+        "Reverse Holofoil": {
+          "low": 4.68,
+          "mid": 6.04,
+          "high": 474.02,
+          "market": 5.68,
+          "directLow": 7.0
+        }
+      }
+    },
+    {
+      "productId": 170926,
+      "numero": "101/168",
+      "numeroNormalizado": "101",
+      "variantes": {
+        "Normal": {
+          "low": 0.81,
+          "mid": 1.29,
+          "high": 19.56,
+          "market": 1.04,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 1.26,
+          "mid": 1.78,
+          "high": 19.56,
+          "market": 1.47,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170927,
+      "numero": "102/168",
+      "numeroNormalizado": "102",
+      "variantes": {
+        "Holofoil": {
+          "low": 8.2,
+          "mid": 10.25,
+          "high": 143.8,
+          "market": 10.41,
+          "directLow": 9.99
+        }
+      }
+    },
+    {
+      "productId": 170928,
+      "numero": "159/168",
+      "numeroNormalizado": "159",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.12,
+          "mid": 21.99,
+          "high": 207.02,
+          "market": 15.93,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170929,
+      "numero": "176/168",
+      "numeroNormalizado": "176",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.99,
+          "mid": 25.27,
+          "high": 304.72,
+          "market": 23.77,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170930,
+      "numero": "103/168",
+      "numeroNormalizado": "103",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.43,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170931,
+      "numero": "104/168",
+      "numeroNormalizado": "104",
+      "variantes": {
+        "Normal": {
+          "low": 0.04,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.22,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.49,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170932,
+      "numero": "105/168",
+      "numeroNormalizado": "105",
+      "variantes": {
+        "Normal": {
+          "low": 7.52,
+          "mid": 9.75,
+          "high": 96.95,
+          "market": 9.15,
+          "directLow": 10.07
+        },
+        "Reverse Holofoil": {
+          "low": 14.35,
+          "mid": 19.99,
+          "high": 264.76,
+          "market": 17.9,
+          "directLow": 19.98
+        }
+      }
+    },
+    {
+      "productId": 170933,
+      "numero": "106/168",
+      "numeroNormalizado": "106",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 1.03,
+          "mid": 1.4,
+          "high": 19.5,
+          "market": 1.31,
+          "directLow": 2.6
+        },
+        "Holofoil": {
+          "low": 0.46,
+          "mid": 0.7,
+          "high": 19.56,
+          "market": 0.69,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170934,
+      "numero": "107/168",
+      "numeroNormalizado": "107",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.71,
+          "mid": 44.89,
+          "high": 999.0,
+          "market": 42.65,
+          "directLow": 19.99
+        }
+      }
+    },
+    {
+      "productId": 170935,
+      "numero": "108/168",
+      "numeroNormalizado": "108",
+      "variantes": {
+        "Holofoil": {
+          "low": 18.19,
+          "mid": 41.67,
+          "high": 106.49,
+          "market": 39.64,
+          "directLow": 26.59
+        }
+      }
+    },
+    {
+      "productId": 170936,
+      "numero": "109/168",
+      "numeroNormalizado": "109",
+      "variantes": {
+        "Holofoil": {
+          "low": 24.0,
+          "mid": 41.97,
+          "high": 109.72,
+          "market": 42.22,
+          "directLow": 24.26
+        }
+      }
+    },
+    {
+      "productId": 170937,
+      "numero": "160/168",
+      "numeroNormalizado": "160",
+      "variantes": {
+        "Holofoil": {
+          "low": 117.99,
+          "mid": 192.5,
+          "high": 2230.17,
+          "market": 183.55,
+          "directLow": 688.89
+        }
+      }
+    },
+    {
+      "productId": 170938,
+      "numero": "177/168",
+      "numeroNormalizado": "177",
+      "variantes": {
+        "Holofoil": {
+          "low": 349.98,
+          "mid": 646.5,
+          "high": 999.99,
+          "market": 381.57,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170939,
+      "numero": "110/168",
+      "numeroNormalizado": "110",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.32,
+          "mid": 0.48,
+          "high": 19.56,
+          "market": 0.45,
+          "directLow": 0.43
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.3,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170940,
+      "numero": "111/168",
+      "numeroNormalizado": "111",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.44,
+          "high": 19.56,
+          "market": 0.42,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170941,
+      "numero": "112/168",
+      "numeroNormalizado": "112",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.18,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.47,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.16,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170942,
+      "numero": "113/168",
+      "numeroNormalizado": "113",
+      "variantes": {
+        "Normal": {
+          "low": 0.06,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.24,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.22,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170943,
+      "numero": "114/168",
+      "numeroNormalizado": "114",
+      "variantes": {
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.28,
+          "high": 19.56,
+          "market": 0.28,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.15,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.47,
+          "directLow": 0.47
+        }
+      }
+    },
+    {
+      "productId": 170944,
+      "numero": "115/168",
+      "numeroNormalizado": "115",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.29,
+          "mid": 5.1,
+          "high": 55.97,
+          "market": 5.15,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 4.0,
+          "mid": 5.3,
+          "high": 59.46,
+          "market": 5.27,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170974,
+      "numero": "116/168",
+      "numeroNormalizado": "116",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 1.85,
+          "mid": 3.5,
+          "high": 19.56,
+          "market": 3.43,
+          "directLow": 3.48
+        },
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.44,
+          "high": 19.56,
+          "market": 0.44,
+          "directLow": 0.43
+        }
+      }
+    },
+    {
+      "productId": 170975,
+      "numero": "117/168",
+      "numeroNormalizado": "117",
+      "variantes": {
+        "Normal": {
+          "low": 0.74,
+          "mid": 1.88,
+          "high": 19.56,
+          "market": 1.79,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 15.13,
+          "mid": 23.87,
+          "high": 66.99,
+          "market": 21.19,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170976,
+      "numero": "118/168",
+      "numeroNormalizado": "118",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.49,
+          "high": 19.56,
+          "market": 0.44,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.14,
+          "mid": 0.27,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170977,
+      "numero": "119/168",
+      "numeroNormalizado": "119",
+      "variantes": {
+        "Normal": {
+          "low": 0.17,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.39,
+          "directLow": 0.39
+        },
+        "Reverse Holofoil": {
+          "low": 0.23,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.49,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170978,
+      "numero": "120/168",
+      "numeroNormalizado": "120",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.35,
+          "high": 19.56,
+          "market": 0.36,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 1.81,
+          "high": 19.56,
+          "market": 2.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170980,
+      "numero": "121/168",
+      "numeroNormalizado": "121",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.8,
+          "mid": 1.74,
+          "high": 19.56,
+          "market": 1.67,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 1.33,
+          "mid": 1.71,
+          "high": 19.56,
+          "market": 1.33,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170983,
+      "numero": "122/168",
+      "numeroNormalizado": "122",
+      "variantes": {
+        "Normal": {
+          "low": 0.23,
+          "mid": 0.42,
+          "high": 19.56,
+          "market": 0.43,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.99,
+          "high": 19.56,
+          "market": 0.97,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170984,
+      "numero": "123/168",
+      "numeroNormalizado": "123",
+      "variantes": {
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.57,
+          "high": 11.4,
+          "market": 0.57,
+          "directLow": 0.57
+        },
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 0.99,
+          "high": 90.91,
+          "market": 1.08,
+          "directLow": 1.07
+        }
+      }
+    },
+    {
+      "productId": 170985,
+      "numero": "124/168",
+      "numeroNormalizado": "124",
+      "variantes": {
+        "Normal": {
+          "low": 0.16,
+          "mid": 0.32,
+          "high": 19.56,
+          "market": 0.3,
+          "directLow": 0.19
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.58,
+          "high": 10.2,
+          "market": 0.55,
+          "directLow": 0.41
+        }
+      }
+    },
+    {
+      "productId": 170986,
+      "numero": "125/168",
+      "numeroNormalizado": "125",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.47,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170987,
+      "numero": "126/168",
+      "numeroNormalizado": "126",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.19,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.22,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.36,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170988,
+      "numero": "127/168",
+      "numeroNormalizado": "127",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.44,
+          "high": 29.0,
+          "market": 0.41,
+          "directLow": 0.4
+        },
+        "Normal": {
+          "low": 0.08,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.19,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170989,
+      "numero": "128/168",
+      "numeroNormalizado": "128",
+      "variantes": {
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.26,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": 0.13
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.48,
+          "high": 19.56,
+          "market": 0.43,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170990,
+      "numero": "129/168",
+      "numeroNormalizado": "129",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 1.0,
+          "mid": 1.49,
+          "high": 96.92,
+          "market": 1.49,
+          "directLow": 2.14
+        },
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.41,
+          "high": 10.65,
+          "market": 0.38,
+          "directLow": 0.49
+        }
+      }
+    },
+    {
+      "productId": 170991,
+      "numero": "130/168",
+      "numeroNormalizado": "130",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.49,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.28,
+          "high": 19.56,
+          "market": 0.23,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170992,
+      "numero": "131/168",
+      "numeroNormalizado": "131",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.51,
+          "high": 19.56,
+          "market": 0.58,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.15,
+          "mid": 0.29,
+          "high": 19.56,
+          "market": 0.24,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170993,
+      "numero": "132/168",
+      "numeroNormalizado": "132",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.2,
+          "high": 10.49,
+          "market": 0.14,
+          "directLow": 0.05
+        },
+        "Reverse Holofoil": {
+          "low": 0.24,
+          "mid": 0.47,
+          "high": 19.56,
+          "market": 0.47,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170994,
+      "numero": "133/168",
+      "numeroNormalizado": "133",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.24,
+          "mid": 0.5,
+          "high": 10.8,
+          "market": 0.57,
+          "directLow": 0.25
+        },
+        "Normal": {
+          "low": 0.08,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.22,
+          "directLow": 0.1
+        }
+      }
+    },
+    {
+      "productId": 170995,
+      "numero": "134/168",
+      "numeroNormalizado": "134",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.34,
+          "high": 12.52,
+          "market": 0.31,
+          "directLow": 0.3
+        },
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.64,
+          "high": 19.56,
+          "market": 0.68,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170996,
+      "numero": "135/168",
+      "numeroNormalizado": "135",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.13,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.22,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 170997,
+      "numero": "136/168",
+      "numeroNormalizado": "136",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.13,
+          "mid": 0.45,
+          "high": 19.56,
+          "market": 0.36,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.03,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.16,
+          "directLow": 0.18
+        }
+      }
+    },
+    {
+      "productId": 170998,
+      "numero": "137/168",
+      "numeroNormalizado": "137",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.75,
+          "high": 19.56,
+          "market": 0.83,
+          "directLow": 0.83
+        },
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.31,
+          "high": 10.49,
+          "market": 0.3,
+          "directLow": 0.29
+        }
+      }
+    },
+    {
+      "productId": 170999,
+      "numero": "138/168",
+      "numeroNormalizado": "138",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.28,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.34,
+          "mid": 0.55,
+          "high": 19.56,
+          "market": 0.54,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171000,
+      "numero": "139/168",
+      "numeroNormalizado": "139",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.12,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": 0.25
+        },
+        "Normal": {
+          "low": 0.06,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": 0.07
+        }
+      }
+    },
+    {
+      "productId": 171001,
+      "numero": "140/168",
+      "numeroNormalizado": "140",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.27,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.18,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.58,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171002,
+      "numero": "141/168",
+      "numeroNormalizado": "141",
+      "variantes": {
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.27,
+          "high": 19.56,
+          "market": 0.27,
+          "directLow": 0.16
+        },
+        "Reverse Holofoil": {
+          "low": 0.15,
+          "mid": 0.4,
+          "high": 19.56,
+          "market": 0.37,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171003,
+      "numero": "142/168",
+      "numeroNormalizado": "142",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.56,
+          "mid": 1.23,
+          "high": 19.56,
+          "market": 1.23,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.39,
+          "high": 20.0,
+          "market": 0.39,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171004,
+      "numero": "143/168",
+      "numeroNormalizado": "143",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.63,
+          "high": 19.56,
+          "market": 0.57,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.3,
+          "mid": 0.79,
+          "high": 19.56,
+          "market": 0.77,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171005,
+      "numero": "144/168",
+      "numeroNormalizado": "144",
+      "variantes": {
+        "Normal": {
+          "low": 0.18,
+          "mid": 0.32,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.66,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171006,
+      "numero": "145/168",
+      "numeroNormalizado": "145",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 2.0,
+          "mid": 3.5,
+          "high": 42.55,
+          "market": 3.46,
+          "directLow": 2.42
+        },
+        "Holofoil": {
+          "low": 0.25,
+          "mid": 2.22,
+          "high": 96.22,
+          "market": 2.1,
+          "directLow": 3.52
+        }
+      }
+    },
+    {
+      "productId": 171007,
+      "numero": "146/168",
+      "numeroNormalizado": "146",
+      "variantes": {
+        "Normal": {
+          "low": 0.07,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.21,
+          "mid": 0.45,
+          "high": 19.56,
+          "market": 0.35,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171008,
+      "numero": "147/168",
+      "numeroNormalizado": "147",
+      "variantes": {
+        "Normal": {
+          "low": 0.03,
+          "mid": 0.22,
+          "high": 12.24,
+          "market": 0.19,
+          "directLow": 0.15
+        },
+        "Reverse Holofoil": {
+          "low": 0.24,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.48,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171009,
+      "numero": "148/168",
+      "numeroNormalizado": "148",
+      "variantes": {
+        "Normal": {
+          "low": 0.18,
+          "mid": 0.41,
+          "high": 2.99,
+          "market": 0.38,
+          "directLow": 0.33
+        },
+        "Reverse Holofoil": {
+          "low": 0.4,
+          "mid": 2.02,
+          "high": 30.15,
+          "market": 2.27,
+          "directLow": 2.24
+        }
+      }
+    },
+    {
+      "productId": 171010,
+      "numero": "149/168",
+      "numeroNormalizado": "149",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.2,
+          "mid": 0.48,
+          "high": 24.89,
+          "market": 0.39,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.09,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.21,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171011,
+      "numero": "150/168",
+      "numeroNormalizado": "150",
+      "variantes": {
+        "Normal": {
+          "low": 0.07,
+          "mid": 0.26,
+          "high": 1.99,
+          "market": 0.26,
+          "directLow": null
+        },
+        "Reverse Holofoil": {
+          "low": 0.25,
+          "mid": 0.48,
+          "high": 8.2,
+          "market": 0.46,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171012,
+      "numero": "151/168",
+      "numeroNormalizado": "151",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.5,
+          "mid": 0.95,
+          "high": 19.56,
+          "market": 0.93,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.92,
+          "high": 2.49,
+          "market": 0.91,
+          "directLow": 0.79
+        }
+      }
+    },
+    {
+      "productId": 171013,
+      "numero": "161/168",
+      "numeroNormalizado": "161",
+      "variantes": {
+        "Holofoil": {
+          "low": 14.81,
+          "mid": 18.71,
+          "high": 374.44,
+          "market": 16.7,
+          "directLow": 17.99
+        }
+      }
+    },
+    {
+      "productId": 171014,
+      "numero": "162/168",
+      "numeroNormalizado": "162",
+      "variantes": {
+        "Holofoil": {
+          "low": 17.99,
+          "mid": 23.04,
+          "high": 342.35,
+          "market": 22.05,
+          "directLow": 18.89
+        }
+      }
+    },
+    {
+      "productId": 171015,
+      "numero": "163/168",
+      "numeroNormalizado": "163",
+      "variantes": {
+        "Holofoil": {
+          "low": 34.0,
+          "mid": 43.0,
+          "high": 342.41,
+          "market": 40.09,
+          "directLow": 40.09
+        }
+      }
+    },
+    {
+      "productId": 171016,
+      "numero": "164/168",
+      "numeroNormalizado": "164",
+      "variantes": {
+        "Holofoil": {
+          "low": 134.99,
+          "mid": 191.0,
+          "high": 2147.18,
+          "market": 201.82,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171017,
+      "numero": "165/168",
+      "numeroNormalizado": "165",
+      "variantes": {
+        "Holofoil": {
+          "low": 42.59,
+          "mid": 53.75,
+          "high": 249.99,
+          "market": 51.71,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171018,
+      "numero": "166/168",
+      "numeroNormalizado": "166",
+      "variantes": {
+        "Holofoil": {
+          "low": 30.83,
+          "mid": 39.78,
+          "high": 69.99,
+          "market": 40.09,
+          "directLow": 43.11
+        }
+      }
+    },
+    {
+      "productId": 171019,
+      "numero": "167/168",
+      "numeroNormalizado": "167",
+      "variantes": {
+        "Holofoil": {
+          "low": 50.8,
+          "mid": 65.97,
+          "high": 99.69,
+          "market": 72.75,
+          "directLow": 80.25
+        }
+      }
+    },
+    {
+      "productId": 171020,
+      "numero": "168/168",
+      "numeroNormalizado": "168",
+      "variantes": {
+        "Holofoil": {
+          "low": 34.99,
+          "mid": 40.65,
+          "high": 500.73,
+          "market": 40.1,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171021,
+      "numero": "178/168",
+      "numeroNormalizado": "178",
+      "variantes": {
+        "Holofoil": {
+          "low": 13.5,
+          "mid": 15.9,
+          "high": 39.99,
+          "market": 15.9,
+          "directLow": 15.15
+        }
+      }
+    },
+    {
+      "productId": 171022,
+      "numero": "179/168",
+      "numeroNormalizado": "179",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.49,
+          "mid": 7.06,
+          "high": 62.55,
+          "market": 7.06,
+          "directLow": 12.99
+        }
+      }
+    },
+    {
+      "productId": 171023,
+      "numero": "180/168",
+      "numeroNormalizado": "180",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.91,
+          "mid": 8.6,
+          "high": 74.32,
+          "market": 8.42,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171024,
+      "numero": "181/168",
+      "numeroNormalizado": "181",
+      "variantes": {
+        "Holofoil": {
+          "low": 5.5,
+          "mid": 6.47,
+          "high": 57.87,
+          "market": 6.44,
+          "directLow": 6.61
+        }
+      }
+    },
+    {
+      "productId": 171025,
+      "numero": "182/168",
+      "numeroNormalizado": "182",
+      "variantes": {
+        "Holofoil": {
+          "low": 9.61,
+          "mid": 11.85,
+          "high": 86.26,
+          "market": 10.45,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 171026,
+      "numero": "183/168",
+      "numeroNormalizado": "183",
+      "variantes": {
+        "Holofoil": {
+          "low": 34.99,
+          "mid": 40.62,
+          "high": 396.55,
+          "market": 40.62,
+          "directLow": null
+        }
+      }
+    }
+  ]
+}

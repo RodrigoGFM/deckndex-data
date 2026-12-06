@@ -1,0 +1,718 @@
+{
+  "tcgdexSetId": "sve",
+  "tcgplayerGroupId": 24382,
+  "actualizado": "2026-12-06T02:37:01Z",
+  "cartas": [
+    {
+      "productId": 475425,
+      "numero": "001",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.18,
+          "high": 100.18,
+          "market": 0.17,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Grass Energy - 001"
+    },
+    {
+      "productId": 475426,
+      "numero": "002",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.17,
+          "high": 3.5,
+          "market": 0.16,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Fire Energy - 002"
+    },
+    {
+      "productId": 475427,
+      "numero": "003",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.16,
+          "high": 3.5,
+          "market": 0.1,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Water Energy - 003"
+    },
+    {
+      "productId": 475428,
+      "numero": "004",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 10.49,
+          "market": 0.13,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Lightning Energy - 004"
+    },
+    {
+      "productId": 475429,
+      "numero": "005",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.2,
+          "high": 100.16,
+          "market": 0.2,
+          "directLow": 0.04
+        }
+      },
+      "nombreProducto": "Basic Psychic Energy - 005"
+    },
+    {
+      "productId": 475430,
+      "numero": "006",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 10.49,
+          "market": 0.13,
+          "directLow": 0.01
+        },
+        "Holofoil": {
+          "low": 0.1,
+          "mid": 0.34,
+          "high": 19.56,
+          "market": 0.3,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Fighting Energy - 006"
+    },
+    {
+      "productId": 475431,
+      "numero": "007",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.2,
+          "high": 100.15,
+          "market": 0.22,
+          "directLow": 0.02
+        }
+      },
+      "nombreProducto": "Basic Darkness Energy - 007"
+    },
+    {
+      "productId": 475432,
+      "numero": "008",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.17,
+          "high": 100.16,
+          "market": 0.17,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Metal Energy - 008"
+    },
+    {
+      "productId": 517177,
+      "numero": "001",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.86,
+          "high": 100.0,
+          "market": 0.64,
+          "directLow": 0.8
+        }
+      },
+      "nombreProducto": "Basic Grass Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517178,
+      "numero": "002",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.25,
+          "mid": 0.92,
+          "high": 100.0,
+          "market": 0.84,
+          "directLow": 0.93
+        }
+      },
+      "nombreProducto": "Basic Fire Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517179,
+      "numero": "003",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.2,
+          "mid": 0.75,
+          "high": 35.0,
+          "market": 0.61,
+          "directLow": 0.49
+        }
+      },
+      "nombreProducto": "Basic Water Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517180,
+      "numero": "004",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.15,
+          "mid": 0.52,
+          "high": 10.8,
+          "market": 0.49,
+          "directLow": 0.43
+        }
+      },
+      "nombreProducto": "Basic Lightning Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517181,
+      "numero": "005",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.1,
+          "mid": 0.85,
+          "high": 100.71,
+          "market": 0.76,
+          "directLow": 0.75
+        }
+      },
+      "nombreProducto": "Basic Psychic Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517182,
+      "numero": "006",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.58,
+          "high": 13.92,
+          "market": 0.49,
+          "directLow": 0.5
+        }
+      },
+      "nombreProducto": "Basic Fighting Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517183,
+      "numero": "007",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 1.0,
+          "high": 100.82,
+          "market": 0.8,
+          "directLow": 0.73
+        }
+      },
+      "nombreProducto": "Basic Darkness Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 517184,
+      "numero": "008",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.1,
+          "mid": 0.55,
+          "high": 19.56,
+          "market": 0.47,
+          "directLow": 0.5
+        }
+      },
+      "nombreProducto": "Basic Metal Energy (Cosmos Holo)"
+    },
+    {
+      "productId": 578862,
+      "numero": "011",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.25,
+          "high": 100.27,
+          "market": 0.24,
+          "directLow": 0.15
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.22,
+          "high": 100.26,
+          "market": 0.23,
+          "directLow": 0.05
+        }
+      },
+      "nombreProducto": "Basic Water Energy - 011"
+    },
+    {
+      "productId": 578863,
+      "numero": "010",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 100.13,
+          "market": 0.13,
+          "directLow": 0.03
+        },
+        "Holofoil": {
+          "low": 0.02,
+          "mid": 0.27,
+          "high": 100.28,
+          "market": 0.27,
+          "directLow": 0.02
+        }
+      },
+      "nombreProducto": "Basic Fire Energy - 010"
+    },
+    {
+      "productId": 578864,
+      "numero": "009",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.02,
+          "mid": 0.25,
+          "high": 100.23,
+          "market": 0.17,
+          "directLow": 0.1
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 100.15,
+          "market": 0.11,
+          "directLow": 0.02
+        }
+      },
+      "nombreProducto": "Basic Grass Energy - 009"
+    },
+    {
+      "productId": 578865,
+      "numero": "013",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 100.12,
+          "market": 0.11,
+          "directLow": 0.02
+        },
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.25,
+          "high": 100.26,
+          "market": 0.2,
+          "directLow": 0.1
+        }
+      },
+      "nombreProducto": "Basic Psychic Energy - 013"
+    },
+    {
+      "productId": 578866,
+      "numero": "012",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.29,
+          "high": 100.28,
+          "market": 0.29,
+          "directLow": 0.15
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 100.13,
+          "market": 0.1,
+          "directLow": 0.02
+        }
+      },
+      "nombreProducto": "Basic Lightning Energy - 012"
+    },
+    {
+      "productId": 578867,
+      "numero": "014",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.25,
+          "high": 100.23,
+          "market": 0.2,
+          "directLow": 0.15
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.18,
+          "high": 100.18,
+          "market": 0.18,
+          "directLow": 0.04
+        }
+      },
+      "nombreProducto": "Basic Fighting Energy - 014"
+    },
+    {
+      "productId": 578868,
+      "numero": "015",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.18,
+          "high": 100.2,
+          "market": 0.18,
+          "directLow": 0.01
+        },
+        "Holofoil": {
+          "low": 0.04,
+          "mid": 0.25,
+          "high": 100.24,
+          "market": 0.25,
+          "directLow": 0.15
+        }
+      },
+      "nombreProducto": "Basic Darkness Energy - 015"
+    },
+    {
+      "productId": 578869,
+      "numero": "016",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.01,
+          "mid": 0.26,
+          "high": 100.27,
+          "market": 0.27,
+          "directLow": 0.15
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.14,
+          "high": 100.13,
+          "market": 0.1,
+          "directLow": 0.01
+        }
+      },
+      "nombreProducto": "Basic Metal Energy - 016"
+    },
+    {
+      "productId": 599738,
+      "numero": "010",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.99,
+          "mid": 2.97,
+          "high": 33.64,
+          "market": 2.37,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Fire Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599740,
+      "numero": "009",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Holofoil": {
+          "low": 3.0,
+          "mid": 4.9,
+          "high": 27.66,
+          "market": 4.9,
+          "directLow": 14.95
+        }
+      },
+      "nombreProducto": "Basic Grass Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599741,
+      "numero": "012",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Holofoil": {
+          "low": 0.84,
+          "mid": 1.58,
+          "high": 25.56,
+          "market": 1.44,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Lightning Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599742,
+      "numero": "016",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.46,
+          "mid": 2.33,
+          "high": 24.77,
+          "market": 2.04,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Metal Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599743,
+      "numero": "013",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Holofoil": {
+          "low": 2.0,
+          "mid": 3.3,
+          "high": 31.94,
+          "market": 3.3,
+          "directLow": 9.99
+        }
+      },
+      "nombreProducto": "Basic Psychic Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599745,
+      "numero": "011",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.25,
+          "mid": 3.5,
+          "high": 33.65,
+          "market": 3.51,
+          "directLow": 3.61
+        }
+      },
+      "nombreProducto": "Basic Water Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599746,
+      "numero": "014",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.25,
+          "mid": 1.77,
+          "high": 29.95,
+          "market": 1.63,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Fighting Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 599747,
+      "numero": "015",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Holofoil": {
+          "low": 4.0,
+          "mid": 6.55,
+          "high": 64.45,
+          "market": 5.7,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Basic Darkness Energy (Cracked Ice Holo)"
+    },
+    {
+      "productId": 645286,
+      "numero": "017",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "mid": 0.28,
+          "high": 100.25,
+          "market": 0.28,
+          "directLow": 0.25
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.21,
+          "high": 19.56,
+          "market": 0.21,
+          "directLow": 0.05
+        }
+      }
+    },
+    {
+      "productId": 645287,
+      "numero": "018",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.19,
+          "high": 19.56,
+          "market": 0.18,
+          "directLow": 0.05
+        },
+        "Reverse Holofoil": {
+          "low": 0.05,
+          "mid": 0.25,
+          "high": 100.2,
+          "market": 0.23,
+          "directLow": 0.23
+        }
+      }
+    },
+    {
+      "productId": 645288,
+      "numero": "019",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "mid": 0.26,
+          "high": 19.56,
+          "market": 0.26,
+          "directLow": 0.25
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.16,
+          "high": 19.56,
+          "market": 0.15,
+          "directLow": 0.05
+        }
+      }
+    },
+    {
+      "productId": 645289,
+      "numero": "020",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.16,
+          "high": 11.78,
+          "market": 0.15,
+          "directLow": 0.03
+        },
+        "Reverse Holofoil": {
+          "low": 0.04,
+          "mid": 0.27,
+          "high": 100.24,
+          "market": 0.27,
+          "directLow": 0.16
+        }
+      }
+    },
+    {
+      "productId": 645301,
+      "numero": "021",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.1,
+          "mid": 0.28,
+          "high": 100.26,
+          "market": 0.28,
+          "directLow": null
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.2,
+          "high": 19.56,
+          "market": 0.2,
+          "directLow": 0.05
+        }
+      }
+    },
+    {
+      "productId": 645302,
+      "numero": "022",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.01,
+          "mid": 0.25,
+          "high": 100.2,
+          "market": 0.23,
+          "directLow": 0.1
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.15,
+          "high": 19.56,
+          "market": 0.15,
+          "directLow": 0.04
+        }
+      }
+    },
+    {
+      "productId": 645303,
+      "numero": "023",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.2,
+          "high": 19.56,
+          "market": 0.19,
+          "directLow": 0.05
+        },
+        "Reverse Holofoil": {
+          "low": 0.05,
+          "mid": 0.29,
+          "high": 50.0,
+          "market": 0.28,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 645304,
+      "numero": "024",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Reverse Holofoil": {
+          "low": 0.02,
+          "mid": 0.25,
+          "high": 19.56,
+          "market": 0.25,
+          "directLow": 0.23
+        },
+        "Normal": {
+          "low": 0.01,
+          "mid": 0.16,
+          "high": 19.56,
+          "market": 0.15,
+          "directLow": 0.05
+        }
+      }
+    }
+  ]
+}

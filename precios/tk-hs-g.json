@@ -1,0 +1,907 @@
+{
+  "tcgdexSetId": "tk-hs-g",
+  "tcgplayerGroupId": 1540,
+  "actualizado": "2026-12-06T02:37:20Z",
+  "cartas": [
+    {
+      "productId": 83833,
+      "numero": "5/30",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.42,
+          "high": 19.62,
+          "market": 0.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bill (#5)"
+    },
+    {
+      "productId": 83834,
+      "numero": "18/30",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.52,
+          "high": 19.56,
+          "market": 0.67,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bill (#18)"
+    },
+    {
+      "productId": 84427,
+      "numero": "21/30",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Normal": {
+          "low": 0.55,
+          "mid": 1.28,
+          "high": 19.95,
+          "market": 1.48,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Copycat"
+    },
+    {
+      "productId": 84501,
+      "numero": "13/30",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 0.95,
+          "mid": 1.3,
+          "high": 27.66,
+          "market": 2.11,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Croconaw (#13)"
+    },
+    {
+      "productId": 84502,
+      "numero": "17/30",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Normal": {
+          "low": 0.9,
+          "mid": 2.74,
+          "high": 32.34,
+          "market": 2.74,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Croconaw (#17)"
+    },
+    {
+      "productId": 85260,
+      "numero": "21/30",
+      "numeroNormalizado": "21",
+      "variantes": {
+        "Normal": {
+          "low": 2.78,
+          "mid": 3.74,
+          "high": 53.28,
+          "market": 4.15,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Switch (Gyarados)"
+    },
+    {
+      "productId": 85261,
+      "numero": "29/30",
+      "numeroNormalizado": "29",
+      "variantes": {
+        "Normal": {
+          "low": 3.49,
+          "mid": 6.95,
+          "high": 30.35,
+          "market": 4.02,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Energy Switch (Raichu)"
+    },
+    {
+      "productId": 85483,
+      "numero": "3/30",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 0.87,
+          "mid": 10.28,
+          "high": 44.41,
+          "market": 2.63,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Flaaffy (#3)"
+    },
+    {
+      "productId": 85484,
+      "numero": "17/30",
+      "numeroNormalizado": "17",
+      "variantes": {
+        "Normal": {
+          "low": 1.84,
+          "mid": 13.02,
+          "high": 20.97,
+          "market": 2.02,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Flaaffy (#17)"
+    },
+    {
+      "productId": 85997,
+      "numero": "20/30",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Normal": {
+          "low": 6.8,
+          "mid": 10.0,
+          "high": 119.18,
+          "market": 9.13,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gyarados (#20 Non-Holo)"
+    },
+    {
+      "productId": 85998,
+      "numero": "30/30",
+      "numeroNormalizado": "30",
+      "variantes": {
+        "Holofoil": {
+          "low": 42.11,
+          "mid": 66.85,
+          "high": 435.13,
+          "market": 47.37,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Gyarados (#30 Holo)"
+    },
+    {
+      "productId": 86769,
+      "numero": "5/30",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 2.99,
+          "high": 19.56,
+          "market": 0.67,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#5)"
+    },
+    {
+      "productId": 86770,
+      "numero": "6/30",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 1.15,
+          "high": 19.56,
+          "market": 1.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#6)"
+    },
+    {
+      "productId": 86771,
+      "numero": "7/30",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.51,
+          "high": 5.0,
+          "market": 0.56,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#7)"
+    },
+    {
+      "productId": 86772,
+      "numero": "8/30",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Normal": {
+          "low": 0.9,
+          "mid": 1.0,
+          "high": 5.0,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#8)"
+    },
+    {
+      "productId": 86773,
+      "numero": "9/30",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Normal": {
+          "low": 0.47,
+          "mid": 1.02,
+          "high": 5.0,
+          "market": 0.95,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#9)"
+    },
+    {
+      "productId": 86774,
+      "numero": "10/30",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 0.43,
+          "mid": 0.99,
+          "high": 5.0,
+          "market": 0.97,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#10)"
+    },
+    {
+      "productId": 86775,
+      "numero": "11/30",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Normal": {
+          "low": 0.69,
+          "mid": 2.07,
+          "high": 19.85,
+          "market": 0.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#11)"
+    },
+    {
+      "productId": 86776,
+      "numero": "14/30",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.66,
+          "high": 5.0,
+          "market": 0.66,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#14)"
+    },
+    {
+      "productId": 86777,
+      "numero": "15/30",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 3.49,
+          "high": 5.0,
+          "market": 1.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#15)"
+    },
+    {
+      "productId": 86778,
+      "numero": "18/30",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 0.42,
+          "mid": 1.07,
+          "high": 19.98,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#18)"
+    },
+    {
+      "productId": 86779,
+      "numero": "23/30",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 0.8,
+          "mid": 2.0,
+          "high": 19.56,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#23)"
+    },
+    {
+      "productId": 86780,
+      "numero": "28/30",
+      "numeroNormalizado": "28",
+      "variantes": {
+        "Normal": {
+          "low": 0.23,
+          "mid": 0.5,
+          "high": 19.56,
+          "market": 0.29,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Lightning Energy (#28)"
+    },
+    {
+      "productId": 87033,
+      "numero": "12/30",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 3.35,
+          "mid": 4.6,
+          "high": 248.49,
+          "market": 6.35,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magikarp (#12)"
+    },
+    {
+      "productId": 87034,
+      "numero": "19/30",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 4.52,
+          "mid": 15.5,
+          "high": 92.99,
+          "market": 10.45,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Magikarp (#19)"
+    },
+    {
+      "productId": 87205,
+      "numero": "13/30",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 1.04,
+          "mid": 2.95,
+          "high": 76.91,
+          "market": 2.75,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mareep (#13)"
+    },
+    {
+      "productId": 87206,
+      "numero": "20/30",
+      "numeroNormalizado": "20",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 2.18,
+          "high": 33.14,
+          "market": 2.4,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Mareep (#20)"
+    },
+    {
+      "productId": 87220,
+      "numero": "15/30",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 0.8,
+          "mid": 1.7,
+          "high": 19.56,
+          "market": 1.92,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Marill (#15)"
+    },
+    {
+      "productId": 87221,
+      "numero": "24/30",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Normal": {
+          "low": 0.7,
+          "mid": 1.0,
+          "high": 19.56,
+          "market": 1.34,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Marill (#24)"
+    },
+    {
+      "productId": 87323,
+      "numero": "4/30",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Normal": {
+          "low": 0.48,
+          "mid": 0.55,
+          "high": 1.31,
+          "market": 2.41,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Meowth (#4)"
+    },
+    {
+      "productId": 87324,
+      "numero": "12/30",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 3.74,
+          "mid": 19.56,
+          "high": 49.99,
+          "market": 3.59,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Meowth (#12)"
+    },
+    {
+      "productId": 87577,
+      "numero": "1/30",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 0.51,
+          "mid": 0.76,
+          "high": 19.56,
+          "market": 1.15,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Moomoo Milk (#1)"
+    },
+    {
+      "productId": 87578,
+      "numero": "26/30",
+      "numeroNormalizado": "26",
+      "variantes": {
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.53,
+          "high": 19.56,
+          "market": 0.94,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Moomoo Milk (#26)"
+    },
+    {
+      "productId": 88099,
+      "numero": "2/30",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 6.81,
+          "mid": 11.07,
+          "high": 199.99,
+          "market": 13.23,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pikachu (#2)"
+    },
+    {
+      "productId": 88100,
+      "numero": "16/30",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 8.4,
+          "mid": 15.0,
+          "high": 88.07,
+          "market": 16.78,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pikachu (#16)"
+    },
+    {
+      "productId": 88190,
+      "numero": "23/30",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 0.21,
+          "mid": 0.37,
+          "high": 19.56,
+          "market": 0.38,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Poke Ball (Gyarados)"
+    },
+    {
+      "productId": 88191,
+      "numero": "25/30",
+      "numeroNormalizado": "25",
+      "variantes": {
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.66,
+          "high": 26.56,
+          "market": 0.73,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Poke Ball (Raichu)"
+    },
+    {
+      "productId": 88218,
+      "numero": "22/30",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Normal": {
+          "low": 4.5,
+          "mid": 8.22,
+          "high": 92.26,
+          "market": 5.64,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pokemon Collector (#22)"
+    },
+    {
+      "productId": 88219,
+      "numero": "27/30",
+      "numeroNormalizado": "27",
+      "variantes": {
+        "Normal": {
+          "low": 4.81,
+          "mid": 6.2,
+          "high": 60.36,
+          "market": 5.76,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pokemon Collector (#27)"
+    },
+    {
+      "productId": 88221,
+      "numero": "22/30",
+      "numeroNormalizado": "22",
+      "variantes": {
+        "Normal": {
+          "low": 0.3,
+          "mid": 0.94,
+          "high": 99.0,
+          "market": 0.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pokemon Communication (#22)"
+    },
+    {
+      "productId": 88222,
+      "numero": "27/30",
+      "numeroNormalizado": "27",
+      "variantes": {
+        "Normal": {
+          "low": 0.5,
+          "mid": 1.01,
+          "high": 19.56,
+          "market": 0.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Pokemon Communication (#27)"
+    },
+    {
+      "productId": 88393,
+      "numero": "25/30",
+      "numeroNormalizado": "25",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.67,
+          "high": 19.62,
+          "market": 0.79,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Professor Elm's Training Method"
+    },
+    {
+      "productId": 88520,
+      "numero": "19/30",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 1.56,
+          "mid": 3.57,
+          "high": 46.5,
+          "market": 7.27,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Raichu (#19 Non-Holo)"
+    },
+    {
+      "productId": 88521,
+      "numero": "30/30",
+      "numeroNormalizado": "30",
+      "variantes": {
+        "Holofoil": {
+          "low": 19.99,
+          "mid": 68.91,
+          "high": 188.97,
+          "market": 15.1,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Raichu (#30 Holo)"
+    },
+    {
+      "productId": 89719,
+      "numero": "28/30",
+      "numeroNormalizado": "28",
+      "variantes": {
+        "Normal": {
+          "low": 0.93,
+          "mid": 1.78,
+          "high": 19.56,
+          "market": 1.78,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Switch (Gyarados)"
+    },
+    {
+      "productId": 89720,
+      "numero": "24/30",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Normal": {
+          "low": 0.9,
+          "mid": 1.15,
+          "high": 120.65,
+          "market": 1.56,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Switch (Raichu)"
+    },
+    {
+      "productId": 90001,
+      "numero": "1/30",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 2.73,
+          "mid": 6.08,
+          "high": 31.45,
+          "market": 9.6,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Totodile (#1)"
+    },
+    {
+      "productId": 90002,
+      "numero": "14/30",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "Normal": {
+          "low": 3.82,
+          "mid": 4.4,
+          "high": 38.72,
+          "market": 8.74,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Totodile (#14)"
+    },
+    {
+      "productId": 90513,
+      "numero": "2/30",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 0.38,
+          "mid": 0.6,
+          "high": 19.56,
+          "market": 0.54,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#2)"
+    },
+    {
+      "productId": 90514,
+      "numero": "3/30",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 0.31,
+          "mid": 3.19,
+          "high": 19.56,
+          "market": 0.51,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#3)"
+    },
+    {
+      "productId": 90515,
+      "numero": "4/30",
+      "numeroNormalizado": "4",
+      "variantes": {
+        "Normal": {
+          "low": 0.49,
+          "mid": 1.17,
+          "high": 19.56,
+          "market": 1.29,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#4)"
+    },
+    {
+      "productId": 90516,
+      "numero": "6/30",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Normal": {
+          "low": 0.44,
+          "mid": 0.8,
+          "high": 19.56,
+          "market": 0.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#6)"
+    },
+    {
+      "productId": 90517,
+      "numero": "7/30",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 0.41,
+          "mid": 1.0,
+          "high": 19.56,
+          "market": 0.34,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#7)"
+    },
+    {
+      "productId": 90518,
+      "numero": "8/30",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 12.28,
+          "high": 19.56,
+          "market": 2.7,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#8)"
+    },
+    {
+      "productId": 90519,
+      "numero": "9/30",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Normal": {
+          "low": 0.45,
+          "mid": 0.9,
+          "high": 19.56,
+          "market": 0.55,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#9)"
+    },
+    {
+      "productId": 90520,
+      "numero": "10/30",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 0.95,
+          "mid": 1.0,
+          "high": 19.56,
+          "market": 0.98,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#10)"
+    },
+    {
+      "productId": 90521,
+      "numero": "11/30",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Normal": {
+          "low": 2.64,
+          "mid": 2.77,
+          "high": 3.0,
+          "market": 2.54,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#11)"
+    },
+    {
+      "productId": 90522,
+      "numero": "16/30",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 0.32,
+          "mid": 0.53,
+          "high": 0.88,
+          "market": 0.32,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#16)"
+    },
+    {
+      "productId": 90523,
+      "numero": "26/30",
+      "numeroNormalizado": "26",
+      "variantes": {
+        "Normal": {
+          "low": 0.22,
+          "mid": 0.29,
+          "high": 0.96,
+          "market": 2.37,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#26)"
+    },
+    {
+      "productId": 90524,
+      "numero": "29/30",
+      "numeroNormalizado": "29",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.66,
+          "high": 4.01,
+          "market": 3.81,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Water Energy (#29)"
+    }
+  ]
+}
