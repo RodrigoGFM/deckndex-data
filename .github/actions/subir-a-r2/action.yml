@@ -27,6 +27,9 @@ runs:
         RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
         CARPETAS: ${{ inputs.carpetas }}
       run: |
+        # Sin espacios ni saltos de línea que se hayan colado al pegar los secrets.
+        export RCLONE_CONFIG_R2_ACCESS_KEY_ID="$(printf '%s' "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" | tr -d '[:space:]')"
+        export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$(printf '%s' "$RCLONE_CONFIG_R2_SECRET_ACCESS_KEY" | tr -d '[:space:]')"
         if [ -z "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ]; then
           echo "Faltan los secrets de R2; no se sube nada."
           exit 0
