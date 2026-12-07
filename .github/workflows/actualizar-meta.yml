@@ -56,3 +56,11 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Publicar en R2
+        # Aunque no haya habido cambios: así una corrida a mano también repara R2.
+        uses: ./.github/actions/subir-a-r2
+        with:
+          carpetas: meta
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
