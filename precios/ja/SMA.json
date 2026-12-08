@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMA",
   "tcgplayerGroupId": 23879,
-  "actualizado": "2026-12-06T02:38:51Z",
+  "actualizado": "2026-12-08T07:18:19Z",
   "cartas": [
     {
       "productId": 597558,
@@ -13,6 +13,20 @@
           "mid": 1.0,
           "high": 1.0,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 597560,
+      "numero": "003/059",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 2.89,
           "directLow": null
         }
       }
@@ -121,7 +135,7 @@
       "numeroNormalizado": "15",
       "variantes": {
         "Normal": {
-          "low": 3.0,
+          "low": 2.65,
           "mid": 3.0,
           "high": 3.0,
           "market": null,
@@ -261,8 +275,8 @@
       "numeroNormalizado": "31",
       "variantes": {
         "Normal": {
-          "low": 1.29,
-          "mid": 5.5,
+          "low": 5.5,
+          "mid": 6.25,
           "high": 6.99,
           "market": null,
           "directLow": null
@@ -346,7 +360,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 1.59,
+          "mid": 1.05,
           "high": 2.38,
           "market": null,
           "directLow": null
@@ -359,8 +373,8 @@
       "numeroNormalizado": "40",
       "variantes": {
         "Normal": {
-          "low": 1.59,
-          "mid": 2.27,
+          "low": 2.95,
+          "mid": 2.95,
           "high": 2.95,
           "market": null,
           "directLow": null
@@ -471,7 +485,7 @@
       "numeroNormalizado": "49",
       "variantes": {
         "Normal": {
-          "low": 2.0,
+          "low": 4.99,
           "mid": 4.99,
           "high": 23.99,
           "market": null,
@@ -528,7 +542,7 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.45,
+          "mid": 0.47,
           "high": 3.0,
           "market": null,
           "directLow": null

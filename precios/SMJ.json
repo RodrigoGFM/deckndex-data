@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMJ",
   "tcgplayerGroupId": 23873,
-  "actualizado": "2026-12-06T02:38:57Z",
+  "actualizado": "2026-12-08T07:18:24Z",
   "cartas": [
     {
       "productId": 596614,
@@ -18,42 +18,14 @@
       }
     },
     {
-      "productId": 596616,
-      "numero": "014/035",
-      "numeroNormalizado": "14",
-      "variantes": {
-        "Normal": {
-          "low": 2.5,
-          "mid": 2.5,
-          "high": 2.5,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596617,
-      "numero": "023/035",
-      "numeroNormalizado": "23",
-      "variantes": {
-        "Normal": {
-          "low": 3.0,
-          "mid": 3.0,
-          "high": 3.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 596620,
       "numero": "001/035",
       "numeroNormalizado": "1",
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 5.0,
-          "high": 7.69,
+          "mid": 4.0,
+          "high": 5.0,
           "market": 7.69,
           "directLow": null
         }
@@ -80,8 +52,8 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 3.4,
-          "high": 3.79,
+          "mid": 3.25,
+          "high": 3.5,
           "market": 4.39,
           "directLow": null
         }
@@ -102,20 +74,6 @@
       }
     },
     {
-      "productId": 596624,
-      "numero": "033/035",
-      "numeroNormalizado": "33",
-      "variantes": {
-        "Normal": {
-          "low": 0.05,
-          "mid": 0.05,
-          "high": 0.05,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 596625,
       "numero": "010/035",
       "numeroNormalizado": "10",
@@ -124,20 +82,6 @@
           "low": 6.0,
           "mid": 6.0,
           "high": 6.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596627,
-      "numero": "025/035",
-      "numeroNormalizado": "25",
-      "variantes": {
-        "Normal": {
-          "low": 4.0,
-          "mid": 4.0,
-          "high": 4.0,
           "market": null,
           "directLow": null
         }
@@ -262,7 +206,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 4.0,
+          "mid": 3.5,
           "high": 4.32,
           "market": null,
           "directLow": null
@@ -275,8 +219,8 @@
       "numeroNormalizado": "9",
       "variantes": {
         "Normal": {
-          "low": 4.19,
-          "mid": 5.5,
+          "low": 4.99,
+          "mid": 6.0,
           "high": 15.0,
           "market": null,
           "directLow": null
@@ -304,8 +248,8 @@
       "variantes": {
         "Normal": {
           "low": 5.0,
-          "mid": 5.47,
-          "high": 6.39,
+          "mid": 5.24,
+          "high": 6.0,
           "market": 5.5,
           "directLow": null
         }
