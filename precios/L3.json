@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-08T07:17:17Z",
+  "actualizado": "2026-12-09T06:04:27Z",
   "cartas": [
     {
       "productId": 608377,
@@ -42,7 +42,7 @@
           "low": 8.99,
           "mid": 11.99,
           "high": 30.0,
-          "market": 5.99,
+          "market": 5.49,
           "directLow": null
         }
       },
@@ -364,7 +364,7 @@
           "low": 2.0,
           "mid": 3.0,
           "high": 4.0,
-          "market": 1.75,
+          "market": 1.0,
           "directLow": null
         }
       },
@@ -603,7 +603,7 @@
         "1st Edition": {
           "low": 0.79,
           "mid": 2.0,
-          "high": 2.0,
+          "high": 2.4,
           "market": 1.4,
           "directLow": null
         },
@@ -687,6 +687,13 @@
           "mid": 4.0,
           "high": 4.0,
           "market": 3.67,
+          "directLow": null
+        },
+        "Unlimited": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 3.0,
           "directLow": null
         }
       },
@@ -1020,8 +1027,8 @@
       "numeroNormalizado": "74",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 500.0,
-          "mid": 535.0,
+          "low": 350.0,
+          "mid": 460.0,
           "high": 569.99,
           "market": null,
           "directLow": null
@@ -1042,9 +1049,9 @@
       "numeroNormalizado": "75",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 369.99,
-          "mid": 397.5,
-          "high": 425.0,
+          "low": 325.0,
+          "mid": 347.5,
+          "high": 369.99,
           "market": 65.0,
           "directLow": null
         },
@@ -1267,21 +1274,6 @@
         }
       },
       "nombreProducto": "Piloswine (Mirror Holofoil)"
-    },
-    {
-      "productId": 608478,
-      "numero": "021/080",
-      "numeroNormalizado": "21",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 3.99,
-          "mid": 3.99,
-          "high": 3.99,
-          "market": null,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Mamoswine (Mirror Holofoil)"
     },
     {
       "productId": 608482,
