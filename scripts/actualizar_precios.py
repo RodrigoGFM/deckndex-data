@@ -242,14 +242,17 @@ def obtener_sets_tcgdex():
     return pedir_json_tcgdex("/sets")
 
 
-def obtener_cartas_tcgdex_de_set(tcgdex_id):
+def obtener_cartas_tcgdex_de_set(tcgdex_id, fallidos=None):
     """Detalle completo de UN set de TCGdex (incluye su arreglo de cartas 'brief': id/localId/
     name/image). Solo se pide para sets que lo necesitan (ver cruzar_por_nombre) — no para los
-    ~200 sets normales, que ya se cruzan por número sin tener que bajar sus cartas."""
+    ~200 sets normales, que ya se cruzan por número sin tener que bajar sus cartas. Si TCGdex no
+    responde devuelve [] y, si se pasa [fallidos] (un set), agrega ahí el id del set."""
     try:
         detalle = pedir_json_tcgdex(f"/sets/{tcgdex_id}")
     except Exception as e:  # noqa: BLE001
         print(f"  ERROR al pedir el detalle de {tcgdex_id} para cruzar por nombre: {e}")
+        if fallidos is not None:
+            fallidos.add(tcgdex_id)
         return []
     return detalle.get("cards", []) or []
 
@@ -701,7 +704,19 @@ def procesar_prize_pack(sets_tcgdex):
     energías básicas (sve, mee). Si el número no coincide (TCGdex numera distinto algunas cartas,
     ej. Shining Fates), se acepta la única carta del set con ese nombre. Lo que no se empareja con
     una sola carta se descarta (cartas sin número como las energías de las Series 1-3, sobres,
-    code cards)."""
+    code cards).
+
+    Si TCGdex no responde para un set candidato, el producto conserva la carta con la que estaba
+    emparejado en el prize_pack.json anterior: sin esto, una falla puntual de TCGdex borraba ese
+    día todas las Prize Pack del set (el 2026-12-08 se perdieron las de sv02, sv10 y sv10.5b, y la
+    app las guardó así por 24 horas)."""
+    anteriores = {}
+    try:
+        with open(os.path.join(DIR_PRECIOS, "prize_pack.json"), encoding="utf-8") as f:
+            anteriores = {e["productId"]: e["cardId"] for e in json.load(f).get("cartas", []) if e.get("cardId")}
+    except (OSError, ValueError, KeyError):
+        pass
+    sets_fallidos = set()
     productos = pedir_json(f"{TCGCSV_BASE}/tcgplayer/3/{GRUPO_PRIZE_PACK}/products").get("results", [])
     precios = pedir_json(f"{TCGCSV_BASE}/tcgplayer/3/{GRUPO_PRIZE_PACK}/prices").get("results", [])
     filas_por_producto = {}
@@ -718,11 +733,12 @@ def procesar_prize_pack(sets_tcgdex):
 
     def cartas_de(set_id):
         if set_id not in cartas_por_set:
-            cartas_por_set[set_id] = obtener_cartas_tcgdex_de_set(set_id)
+            cartas_por_set[set_id] = obtener_cartas_tcgdex_de_set(set_id, sets_fallidos)
         return cartas_por_set[set_id]
 
     entradas = []
     sin_match = []
+    conservadas = 0
     for prod in productos:
         numero = next((c.get("value") for c in prod.get("extendedData", []) or [] if c.get("name") == "Number"), None)
         if not numero:
@@ -754,8 +770,13 @@ def procesar_prize_pack(sets_tcgdex):
         if not encontradas:
             encontradas = solo_por_nombre
         if len(encontradas) != 1:
-            sin_match.append(prod.get("name"))
-            continue
+            card_id_anterior = anteriores.get(prod["productId"])
+            if card_id_anterior and any(s in sets_fallidos for s in sets_candidatos):
+                encontradas = [{"id": card_id_anterior}]
+                conservadas += 1
+            else:
+                sin_match.append(prod.get("name"))
+                continue
 
         variantes = {}
         for fila in filas_por_producto.get(prod["productId"], []):
@@ -775,6 +796,9 @@ def procesar_prize_pack(sets_tcgdex):
             "variantes": variantes,
         })
 
+    if sets_fallidos:
+        print(f"  Prize Pack: TCGdex no respondió para {', '.join(sorted(sets_fallidos))}; "
+              f"{conservadas} producto(s) conservan la carta del archivo anterior.")
     if sin_match:
         print(f"  Prize Pack: {len(sin_match)} producto(s) sin carta de TCGdex: "
               f"{', '.join(str(n) for n in sin_match[:10])}{' ...' if len(sin_match) > 10 else ''}")
