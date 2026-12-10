@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SF",
   "tcgplayerGroupId": 23864,
-  "actualizado": "2026-12-09T06:05:05Z",
+  "actualizado": "2026-12-10T09:58:49Z",
   "cartas": [
     {
       "productId": 596131,
@@ -23,8 +23,8 @@
       "numeroNormalizado": "3",
       "variantes": {
         "Normal": {
-          "low": 5.0,
-          "mid": 5.0,
+          "low": 4.0,
+          "mid": 4.5,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -110,6 +110,20 @@
           "low": 6.0,
           "mid": 6.0,
           "high": 6.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 596152,
+      "numero": "023/033",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 3.33,
+          "mid": 3.33,
+          "high": 3.33,
           "market": null,
           "directLow": null
         }

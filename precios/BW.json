@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BW",
   "tcgplayerGroupId": 24514,
-  "actualizado": "2026-12-09T06:04:20Z",
+  "actualizado": "2026-12-10T09:58:05Z",
   "cartas": [
     {
       "productId": 660440,
@@ -10,7 +10,7 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 3.0,
+          "mid": 2.5,
           "high": 3.0,
           "market": null,
           "directLow": null
@@ -60,20 +60,6 @@
       }
     },
     {
-      "productId": 660444,
-      "numero": "005/048",
-      "numeroNormalizado": "5",
-      "variantes": {
-        "Normal": {
-          "low": 3.0,
-          "mid": 3.0,
-          "high": 3.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 660445,
       "numero": "006/048",
       "numeroNormalizado": "6",
@@ -93,8 +79,8 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Normal": {
-          "low": 3.0,
-          "mid": 4.0,
+          "low": 4.99,
+          "mid": 4.99,
           "high": 4.99,
           "market": null,
           "directLow": null
@@ -107,8 +93,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 5.0,
-          "mid": 9.0,
+          "low": 12.99,
+          "mid": 12.99,
           "high": 12.99,
           "market": 10.99,
           "directLow": null
@@ -121,24 +107,10 @@
       "numeroNormalizado": "11",
       "variantes": {
         "Normal": {
-          "low": 3.0,
-          "mid": 5.0,
+          "low": 6.99,
+          "mid": 6.99,
           "high": 6.99,
           "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660452,
-      "numero": "013/048",
-      "numeroNormalizado": "13",
-      "variantes": {
-        "Normal": {
-          "low": 6.0,
-          "mid": 6.0,
-          "high": 6.0,
-          "market": 0.5,
           "directLow": null
         }
       }
@@ -149,8 +121,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 4.0,
-          "mid": 9.99,
+          "low": 9.99,
+          "mid": 10.0,
           "high": 10.0,
           "market": null,
           "directLow": null
@@ -186,20 +158,6 @@
       }
     },
     {
-      "productId": 660457,
-      "numero": "018/048",
-      "numeroNormalizado": "18",
-      "variantes": {
-        "Normal": {
-          "low": 3.0,
-          "mid": 3.0,
-          "high": 3.0,
-          "market": 4.0,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 660459,
       "numero": "020/048",
       "numeroNormalizado": "20",
@@ -228,112 +186,14 @@
       }
     },
     {
-      "productId": 660461,
-      "numero": "022/048",
-      "numeroNormalizado": "22",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 660462,
       "numero": "023/048",
       "numeroNormalizado": "23",
       "variantes": {
         "Normal": {
           "low": 0.99,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660463,
-      "numero": "024/048",
-      "numeroNormalizado": "24",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660465,
-      "numero": "026/048",
-      "numeroNormalizado": "26",
-      "variantes": {
-        "Normal": {
-          "low": 5.0,
-          "mid": 5.0,
-          "high": 5.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660466,
-      "numero": "027/048",
-      "numeroNormalizado": "27",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660467,
-      "numero": "028/048",
-      "numeroNormalizado": "28",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660468,
-      "numero": "029/048",
-      "numeroNormalizado": "29",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660472,
-      "numero": "033/048",
-      "numeroNormalizado": "33",
-      "variantes": {
-        "Normal": {
-          "low": 2.0,
-          "mid": 2.0,
-          "high": 2.0,
+          "mid": 0.99,
+          "high": 0.99,
           "market": null,
           "directLow": null
         }
@@ -345,10 +205,10 @@
       "numeroNormalizado": "36",
       "variantes": {
         "Normal": {
-          "low": 15.0,
-          "mid": 17.5,
+          "low": 20.0,
+          "mid": 20.0,
           "high": 20.0,
-          "market": null,
+          "market": 15.0,
           "directLow": null
         }
       }
@@ -359,93 +219,9 @@
       "numeroNormalizado": "37",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 3.5,
+          "low": 6.0,
+          "mid": 6.0,
           "high": 6.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660477,
-      "numero": "038/048",
-      "numeroNormalizado": "38",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660478,
-      "numero": "039/048",
-      "numeroNormalizado": "39",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660479,
-      "numero": "040/048",
-      "numeroNormalizado": "40",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660482,
-      "numero": "043/048",
-      "numeroNormalizado": "43",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660483,
-      "numero": "044/048",
-      "numeroNormalizado": "44",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660486,
-      "numero": "047/048",
-      "numeroNormalizado": "47",
-      "variantes": {
-        "Normal": {
-          "low": 2.0,
-          "mid": 2.0,
-          "high": 2.0,
           "market": null,
           "directLow": null
         }

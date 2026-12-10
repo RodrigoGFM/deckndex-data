@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVLN",
   "tcgplayerGroupId": 23798,
-  "actualizado": "2026-12-09T06:06:12Z",
+  "actualizado": "2026-12-10T09:59:53Z",
   "cartas": [
     {
       "productId": 588538,
@@ -54,7 +54,7 @@
           "low": 7.0,
           "mid": 7.0,
           "high": 7.0,
-          "market": 6.8,
+          "market": 6.81,
           "directLow": null
         }
       }
@@ -96,6 +96,20 @@
           "low": 2.49,
           "mid": 2.49,
           "high": 2.49,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588548,
+      "numero": "012/022",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -178,8 +192,8 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.25,
-          "high": 0.25,
+          "mid": 0.26,
+          "high": 0.27,
           "market": 0.25,
           "directLow": null
         }
@@ -205,8 +219,8 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 0.23,
-          "mid": 0.56,
+          "low": 0.22,
+          "mid": 0.23,
           "high": 0.88,
           "market": null,
           "directLow": null

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "tk-xy-w",
   "tcgplayerGroupId": 1533,
-  "actualizado": "2026-12-09T06:06:28Z",
+  "actualizado": "2026-12-10T10:00:09Z",
   "cartas": [
     {
       "productId": 98147,
@@ -10,13 +10,28 @@
       "variantes": {
         "Normal": {
           "low": 3.33,
-          "mid": 4.59,
+          "mid": 4.93,
           "high": 47.4,
           "market": 3.77,
           "directLow": null
         }
       },
       "nombreProducto": "Fletchling"
+    },
+    {
+      "productId": 98148,
+      "numero": "2/30",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 0.25,
+          "mid": 0.25,
+          "high": 0.25,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Metal Energy (#2)"
     },
     {
       "productId": 98150,
@@ -85,7 +100,7 @@
       "variantes": {
         "Normal": {
           "low": 0.4,
-          "mid": 0.56,
+          "mid": 0.52,
           "high": 26.26,
           "market": 0.49,
           "directLow": null
@@ -160,7 +175,7 @@
       "variantes": {
         "Normal": {
           "low": 0.79,
-          "mid": 8.64,
+          "mid": 15.0,
           "high": 19.56,
           "market": 0.85,
           "directLow": null
@@ -189,8 +204,8 @@
       "numeroNormalizado": "19",
       "variantes": {
         "Normal": {
-          "low": 0.22,
-          "mid": 0.38,
+          "low": 0.21,
+          "mid": 0.39,
           "high": 19.62,
           "market": 0.4,
           "directLow": null
@@ -219,8 +234,8 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 2.05,
-          "mid": 2.85,
+          "low": 1.87,
+          "mid": 2.55,
           "high": 19.56,
           "market": 0.65,
           "directLow": null
@@ -325,7 +340,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.4,
-          "mid": 0.94,
+          "mid": 1.22,
           "high": 19.56,
           "market": 1.39,
           "directLow": null
@@ -610,7 +625,7 @@
       "variantes": {
         "Normal": {
           "low": 24.51,
-          "mid": 26.46,
+          "mid": 29.48,
           "high": 49.11,
           "market": 30.0,
           "directLow": null
@@ -639,8 +654,8 @@
       "numeroNormalizado": "28",
       "variantes": {
         "Normal": {
-          "low": 5.79,
-          "mid": 19.0,
+          "low": 7.69,
+          "mid": 19.28,
           "high": 19.62,
           "market": 6.49,
           "directLow": null

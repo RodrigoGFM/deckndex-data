@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "X30",
   "tcgplayerGroupId": 23980,
-  "actualizado": "2026-12-09T06:06:17Z",
+  "actualizado": "2026-12-10T09:59:58Z",
   "cartas": [
     {
       "productId": 606006,
@@ -12,20 +12,6 @@
           "low": 2.0,
           "mid": 2.0,
           "high": 2.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 606007,
-      "numero": "010/014",
-      "numeroNormalizado": "10",
-      "variantes": {
-        "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
           "market": null,
           "directLow": null
         }
@@ -51,8 +37,8 @@
       "numeroNormalizado": "13",
       "variantes": {
         "Normal": {
-          "low": 4.7,
-          "mid": 4.85,
+          "low": 4.0,
+          "mid": 4.7,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -80,7 +66,7 @@
       "variantes": {
         "Normal": {
           "low": 3.8,
-          "mid": 4.0,
+          "mid": 4.5,
           "high": 7.95,
           "market": null,
           "directLow": null
@@ -130,13 +116,27 @@
       }
     },
     {
+      "productId": 606017,
+      "numero": "003/014",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": 7.48,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 606018,
       "numero": "004/014",
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.25,
+          "mid": 1.0,
           "high": 1.5,
           "market": null,
           "directLow": null
@@ -164,8 +164,8 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.25,
-          "high": 1.5,
+          "mid": 1.0,
+          "high": 1.0,
           "market": null,
           "directLow": null
         }

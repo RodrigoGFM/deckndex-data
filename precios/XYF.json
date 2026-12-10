@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XYF",
   "tcgplayerGroupId": 23965,
-  "actualizado": "2026-12-09T06:06:25Z",
+  "actualizado": "2026-12-10T10:00:06Z",
   "cartas": [
     {
       "productId": 605360,
@@ -37,8 +37,8 @@
       "numeroNormalizado": "16",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.39,
+          "low": 1.78,
+          "mid": 1.78,
           "high": 1.78,
           "market": null,
           "directLow": null
@@ -51,8 +51,8 @@
       "numeroNormalizado": "15",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.5,
+          "low": 2.0,
+          "mid": 2.0,
           "high": 2.0,
           "market": null,
           "directLow": null
@@ -94,7 +94,7 @@
       "variantes": {
         "Normal": {
           "low": 0.75,
-          "mid": 1.0,
+          "mid": 0.88,
           "high": 1.0,
           "market": 1.75,
           "directLow": null
@@ -108,7 +108,7 @@
       "variantes": {
         "Holofoil": {
           "low": 7.0,
-          "mid": 7.95,
+          "mid": 7.5,
           "high": 8.0,
           "market": 8.32,
           "directLow": null
@@ -122,23 +122,9 @@
       "variantes": {
         "Holofoil": {
           "low": 2.99,
-          "mid": 4.9,
+          "mid": 4.65,
           "high": 5.14,
           "market": 5.14,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 605371,
-      "numero": "014/016",
-      "numeroNormalizado": "14",
-      "variantes": {
-        "Normal": {
-          "low": 2.0,
-          "mid": 2.0,
-          "high": 2.0,
-          "market": null,
           "directLow": null
         }
       }

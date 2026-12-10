@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "pop8",
   "tcgplayerGroupId": 1450,
-  "actualizado": "2026-12-09T06:03:16Z",
+  "actualizado": "2026-12-10T09:57:03Z",
   "cartas": [
     {
       "productId": 84100,
@@ -16,8 +16,8 @@
           "directLow": null
         },
         "Reverse Holofoil": {
-          "low": 3.0,
-          "mid": 49.3,
+          "low": 2.85,
+          "mid": 4.0,
           "high": 99.99,
           "market": 3.15,
           "directLow": null
@@ -52,7 +52,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 2.35,
+          "mid": 2.3,
           "high": 19.56,
           "market": 2.95,
           "directLow": null
@@ -74,14 +74,14 @@
       "variantes": {
         "Normal": {
           "low": 0.34,
-          "mid": 0.66,
+          "mid": 0.68,
           "high": 19.56,
           "market": 0.69,
           "directLow": null
         },
         "Holofoil": {
           "low": 6.0,
-          "mid": 9.25,
+          "mid": 7.5,
           "high": 26.86,
           "market": 31.97,
           "directLow": null
@@ -95,14 +95,14 @@
       "variantes": {
         "Normal": {
           "low": 9.65,
-          "mid": 18.95,
+          "mid": 18.0,
           "high": 156.17,
           "market": 14.55,
           "directLow": null
         },
         "Holofoil": {
           "low": 14.8,
-          "mid": 24.48,
+          "mid": 23.99,
           "high": 213.0,
           "market": 21.26,
           "directLow": null
@@ -116,14 +116,14 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 2.0,
+          "mid": 2.27,
           "high": 32.64,
           "market": 2.32,
           "directLow": null
         },
         "Holofoil": {
           "low": 1.99,
-          "mid": 2.92,
+          "mid": 3.34,
           "high": 47.5,
           "market": 5.14,
           "directLow": null
@@ -228,10 +228,10 @@
       "variantes": {
         "Normal": {
           "low": 0.51,
-          "mid": 7.08,
+          "mid": 7.16,
           "high": 96.95,
           "market": 6.04,
-          "directLow": 90.43
+          "directLow": 90.41
         },
         "Holofoil": {
           "low": 3.24,
@@ -249,7 +249,7 @@
       "variantes": {
         "Normal": {
           "low": 6.49,
-          "mid": 8.35,
+          "mid": 8.19,
           "high": 77.41,
           "market": 7.43,
           "directLow": null
@@ -265,8 +265,8 @@
           "low": 2.8,
           "mid": 5.71,
           "high": 158.18,
-          "market": 5.72,
-          "directLow": 5.92
+          "market": 5.75,
+          "directLow": 158.18
         },
         "Reverse Holofoil": {
           "low": 25.0,
@@ -298,7 +298,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 5.06,
+          "mid": 5.01,
           "high": 154.08,
           "market": 4.45,
           "directLow": null
@@ -325,6 +325,21 @@
           "directLow": null
         }
       }
+    },
+    {
+      "productId": 616999,
+      "numero": "012/017",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Holofoil": {
+          "low": 22.45,
+          "mid": 31.22,
+          "high": 39.99,
+          "market": 57.5,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Chimchar (Cracked Ice Holo)"
     }
   ]
 }
