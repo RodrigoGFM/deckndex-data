@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BKR",
   "tcgplayerGroupId": 23935,
-  "actualizado": "2026-12-10T09:58:03Z",
+  "actualizado": "2026-12-11T11:07:32Z",
   "cartas": [
     {
       "productId": 604677,
@@ -10,8 +10,8 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.5,
-          "high": 2.99,
+          "mid": 2.0,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -80,7 +80,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 3.55,
+          "mid": 3.29,
           "high": 4.5,
           "market": 4.46,
           "directLow": null
@@ -107,8 +107,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 0.5,
-          "mid": 2.5,
+          "low": 1.39,
+          "mid": 3.0,
           "high": 10.0,
           "market": null,
           "directLow": null
@@ -206,7 +206,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.91,
+          "mid": 1.76,
           "high": 3.0,
           "market": null,
           "directLow": null
@@ -220,9 +220,23 @@
       "variantes": {
         "Normal": {
           "low": 1.99,
-          "mid": 2.5,
+          "mid": 2.0,
           "high": 3.5,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604694,
+      "numero": "009/018",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Normal": {
+          "low": 2.09,
+          "mid": 2.09,
+          "high": 2.09,
+          "market": 9.99,
           "directLow": null
         }
       }

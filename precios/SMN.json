@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMN",
   "tcgplayerGroupId": 23871,
-  "actualizado": "2026-12-10T09:59:22Z",
+  "actualizado": "2026-12-11T11:08:55Z",
   "cartas": [
     {
       "productId": 596529,
@@ -23,8 +23,8 @@
       "numeroNormalizado": "12",
       "variantes": {
         "Normal": {
-          "low": 23.99,
-          "mid": 23.99,
+          "low": 3.19,
+          "mid": 13.59,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -60,6 +60,20 @@
       }
     },
     {
+      "productId": 596537,
+      "numero": "005/029",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 12.39,
+          "mid": 13.94,
+          "high": 15.49,
+          "market": 12.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 596540,
       "numero": "026/029",
       "numeroNormalizado": "26",
@@ -67,6 +81,20 @@
         "Normal": {
           "low": 4.99,
           "mid": 4.99,
+          "high": 4.99,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 596541,
+      "numero": "016/029",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 2.89,
+          "mid": 3.94,
           "high": 4.99,
           "market": null,
           "directLow": null
@@ -102,14 +130,14 @@
       }
     },
     {
-      "productId": 596544,
-      "numero": "010/029",
-      "numeroNormalizado": "10",
+      "productId": 596546,
+      "numero": "017/029",
+      "numeroNormalizado": "17",
       "variantes": {
         "Normal": {
-          "low": 2.0,
-          "mid": 2.0,
-          "high": 2.0,
+          "low": 2.89,
+          "mid": 2.89,
+          "high": 2.89,
           "market": null,
           "directLow": null
         }
@@ -121,8 +149,8 @@
       "numeroNormalizado": "27",
       "variantes": {
         "Normal": {
-          "low": 11.99,
-          "mid": 11.99,
+          "low": 4.99,
+          "mid": 8.49,
           "high": 11.99,
           "market": 4.99,
           "directLow": null
@@ -164,8 +192,22 @@
       "variantes": {
         "Normal": {
           "low": 0.21,
-          "mid": 0.21,
-          "high": 0.21,
+          "mid": 2.39,
+          "high": 4.89,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 596555,
+      "numero": "015/029",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 2.79,
+          "mid": 3.44,
+          "high": 4.09,
           "market": null,
           "directLow": null
         }

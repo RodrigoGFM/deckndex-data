@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XY9",
   "tcgplayerGroupId": 23927,
-  "actualizado": "2026-12-10T10:00:02Z",
+  "actualizado": "2026-12-11T11:09:37Z",
   "cartas": [
     {
       "productId": 604127,
@@ -102,20 +102,6 @@
       }
     },
     {
-      "productId": 604133,
-      "numero": "062/080",
-      "numeroNormalizado": "62",
-      "variantes": {
-        "1st Edition": {
-          "low": 0.99,
-          "mid": 0.99,
-          "high": 0.99,
-          "market": 1.0,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 604134,
       "numero": "061/080",
       "numeroNormalizado": "61",
@@ -178,7 +164,7 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 1.49,
-          "mid": 3.23,
+          "mid": 3.0,
           "high": 4.18,
           "market": 0.36,
           "directLow": null
@@ -346,7 +332,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.25,
-          "mid": 1.98,
+          "mid": 1.89,
           "high": 5.21,
           "market": 1.79,
           "directLow": null
@@ -366,8 +352,8 @@
           "directLow": null
         },
         "1st Edition Holofoil": {
-          "low": 2.75,
-          "mid": 3.0,
+          "low": 3.0,
+          "mid": 5.5,
           "high": 8.0,
           "market": 5.87,
           "directLow": null
@@ -381,7 +367,7 @@
       "variantes": {
         "1st Edition": {
           "low": 0.99,
-          "mid": 1.44,
+          "mid": 1.8,
           "high": 1.91,
           "market": 1.91,
           "directLow": null
@@ -480,20 +466,6 @@
       }
     },
     {
-      "productId": 604162,
-      "numero": "081/080",
-      "numeroNormalizado": "81",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 130.0,
-          "mid": 130.0,
-          "high": 130.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 604163,
       "numero": "089/080",
       "numeroNormalizado": "89",
@@ -535,15 +507,8 @@
       "variantes": {
         "1st Edition": {
           "low": 1.9,
-          "mid": 1.99,
+          "mid": 1.98,
           "high": 2.68,
-          "market": null,
-          "directLow": null
-        },
-        "Unlimited": {
-          "low": 0.99,
-          "mid": 0.99,
-          "high": 0.99,
           "market": null,
           "directLow": null
         }
@@ -570,7 +535,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.45,
-          "mid": 1.63,
+          "mid": 1.61,
           "high": 1.98,
           "market": null,
           "directLow": null
@@ -605,8 +570,8 @@
       "variantes": {
         "Unlimited": {
           "low": 1.25,
-          "mid": 1.43,
-          "high": 1.61,
+          "mid": 1.32,
+          "high": 1.38,
           "market": null,
           "directLow": null
         },
@@ -808,7 +773,7 @@
       "variantes": {
         "1st Edition": {
           "low": 0.55,
-          "mid": 1.98,
+          "mid": 1.95,
           "high": 2.95,
           "market": 1.98,
           "directLow": null
@@ -864,7 +829,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.98,
+          "mid": 1.99,
           "high": 3.0,
           "market": 1.25,
           "directLow": null
@@ -1108,10 +1073,10 @@
       "numeroNormalizado": "48",
       "variantes": {
         "1st Edition": {
-          "low": 1.96,
+          "low": 2.0,
           "mid": 3.0,
           "high": 3.0,
-          "market": 2.12,
+          "market": 2.1,
           "directLow": null
         }
       }
@@ -1154,6 +1119,20 @@
           "mid": 4.2,
           "high": 5.99,
           "market": 3.75,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604213,
+      "numero": "039/080",
+      "numeroNormalizado": "39",
+      "variantes": {
+        "1st Edition": {
+          "low": 3.59,
+          "mid": 3.59,
+          "high": 3.59,
+          "market": null,
           "directLow": null
         }
       }

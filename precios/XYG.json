@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XYG",
   "tcgplayerGroupId": 23968,
-  "actualizado": "2026-12-10T10:00:07Z",
+  "actualizado": "2026-12-11T11:09:42Z",
   "cartas": [
     {
       "productId": 605388,
@@ -37,9 +37,9 @@
       "numeroNormalizado": "17",
       "variantes": {
         "Normal": {
-          "low": 2.0,
+          "low": 1.5,
           "mid": 2.0,
-          "high": 3.99,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -94,7 +94,7 @@
       "variantes": {
         "Holofoil": {
           "low": 3.79,
-          "mid": 4.49,
+          "mid": 4.77,
           "high": 6.0,
           "market": 4.0,
           "directLow": null
@@ -139,6 +139,20 @@
           "mid": 5.5,
           "high": 7.0,
           "market": 7.33,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605403,
+      "numero": "005/019",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 3.89,
+          "mid": 3.89,
+          "high": 3.89,
+          "market": 8.0,
           "directLow": null
         }
       }
