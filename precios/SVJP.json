@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVJP",
   "tcgplayerGroupId": 23795,
-  "actualizado": "2026-12-11T11:09:26Z",
+  "actualizado": "2026-12-12T11:28:24Z",
   "cartas": [
     {
       "productId": 588604,
@@ -23,9 +23,9 @@
       "numeroNormalizado": "1",
       "variantes": {
         "Holofoil": {
-          "low": 2.4,
+          "low": 2.25,
           "mid": 2.4,
-          "high": 2.4,
+          "high": 2.82,
           "market": 2.82,
           "directLow": null
         }
@@ -68,6 +68,20 @@
           "low": 1.5,
           "mid": 1.75,
           "high": 2.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588609,
+      "numero": "002/019",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Holofoil": {
+          "low": 1.1,
+          "mid": 1.1,
+          "high": 1.1,
           "market": null,
           "directLow": null
         }

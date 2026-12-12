@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "PBG",
   "tcgplayerGroupId": 23949,
-  "actualizado": "2026-12-11T11:07:56Z",
+  "actualizado": "2026-12-12T11:26:58Z",
   "cartas": [
     {
       "productId": 604978,
@@ -138,6 +138,20 @@
           "low": 12.99,
           "mid": 19.47,
           "high": 25.95,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604989,
+      "numero": "006/016",
+      "numeroNormalizado": "6",
+      "variantes": {
+        "Normal": {
+          "low": 1.5,
+          "mid": 1.75,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }

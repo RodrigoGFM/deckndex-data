@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "MDB",
   "tcgplayerGroupId": 23940,
-  "actualizado": "2026-12-11T11:07:52Z",
+  "actualizado": "2026-12-12T11:26:54Z",
   "cartas": [
     {
       "productId": 604785,
@@ -121,8 +121,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 3.29,
-          "mid": 9.99,
+          "low": 3.0,
+          "mid": 6.64,
           "high": 9.99,
           "market": 1.5,
           "directLow": null
@@ -214,6 +214,20 @@
       }
     },
     {
+      "productId": 604806,
+      "numero": "041/046",
+      "numeroNormalizado": "41",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": 2.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 604807,
       "numero": "003/046",
       "numeroNormalizado": "3",
@@ -261,9 +275,9 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Normal": {
-          "low": 2.89,
-          "mid": 3.94,
-          "high": 4.99,
+          "low": 1.0,
+          "mid": 1.5,
+          "high": 2.89,
           "market": null,
           "directLow": null
         }
@@ -289,8 +303,8 @@
       "numeroNormalizado": "15",
       "variantes": {
         "Normal": {
-          "low": 3.39,
-          "mid": 3.39,
+          "low": 1.0,
+          "mid": 2.2,
           "high": 3.39,
           "market": 3.2,
           "directLow": null
@@ -359,8 +373,8 @@
       "numeroNormalizado": "20",
       "variantes": {
         "Normal": {
-          "low": 2.39,
-          "mid": 2.39,
+          "low": 1.5,
+          "mid": 1.95,
           "high": 2.39,
           "market": null,
           "directLow": null
@@ -415,8 +429,8 @@
       "numeroNormalizado": "2",
       "variantes": {
         "Normal": {
-          "low": 2.0,
-          "mid": 2.5,
+          "low": 1.5,
+          "mid": 2.0,
           "high": 3.0,
           "market": 5.0,
           "directLow": null
@@ -466,13 +480,27 @@
       }
     },
     {
+      "productId": 604828,
+      "numero": "023/046",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 2.25,
+          "mid": 2.25,
+          "high": 2.25,
+          "market": 5.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 604829,
       "numero": "024/046",
       "numeroNormalizado": "24",
       "variantes": {
         "Normal": {
-          "low": 4.0,
-          "mid": 4.0,
+          "low": 3.95,
+          "mid": 3.98,
           "high": 4.0,
           "market": 9.99,
           "directLow": null

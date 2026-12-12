@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "neo4",
   "tcgplayerGroupId": 1444,
-  "actualizado": "2026-12-11T11:06:21Z",
+  "actualizado": "2026-12-12T11:25:27Z",
   "cartas": [
     {
       "productId": 83990,
@@ -9,15 +9,15 @@
       "numeroNormalizado": "92",
       "variantes": {
         "1st Edition": {
-          "low": 75.0,
-          "mid": 109.85,
+          "low": 33.0,
+          "mid": 76.99,
           "high": 697.44,
           "market": 51.21,
           "directLow": null
         },
         "Unlimited": {
           "low": 25.29,
-          "mid": 36.53,
+          "mid": 35.0,
           "high": 96.95,
           "market": 32.42,
           "directLow": null
@@ -31,16 +31,16 @@
       "variantes": {
         "1st Edition": {
           "low": 38.0,
-          "mid": 70.0,
+          "mid": 100.0,
           "high": 469.88,
           "market": 52.21,
           "directLow": 469.88
         },
         "Unlimited": {
-          "low": 22.01,
+          "low": 21.55,
           "mid": 30.0,
           "high": 166.3,
-          "market": 29.29,
+          "market": 29.17,
           "directLow": null
         }
       }
@@ -61,7 +61,7 @@
           "low": 0.35,
           "mid": 0.79,
           "high": 19.56,
-          "market": 0.77,
+          "market": 0.78,
           "directLow": null
         }
       }
@@ -73,7 +73,7 @@
       "variantes": {
         "1st Edition": {
           "low": 14.19,
-          "mid": 22.0,
+          "mid": 28.75,
           "high": 183.11,
           "market": 25.31,
           "directLow": null
@@ -100,8 +100,8 @@
           "directLow": null
         },
         "Unlimited Holofoil": {
-          "low": 99.25,
-          "mid": 158.92,
+          "low": 82.6,
+          "mid": 157.85,
           "high": 1893.94,
           "market": 155.06,
           "directLow": null
@@ -122,7 +122,7 @@
         },
         "Unlimited": {
           "low": 5.81,
-          "mid": 9.0,
+          "mid": 8.75,
           "high": 96.58,
           "market": 9.95,
           "directLow": 69.05
@@ -142,8 +142,8 @@
           "directLow": null
         },
         "Unlimited Holofoil": {
-          "low": 95.0,
-          "mid": 153.7,
+          "low": 96.86,
+          "mid": 142.04,
           "high": 1112.09,
           "market": 154.08,
           "directLow": null
@@ -185,7 +185,7 @@
         },
         "Unlimited Holofoil": {
           "low": 53.93,
-          "mid": 71.74,
+          "mid": 69.99,
           "high": 9999.0,
           "market": 61.97,
           "directLow": null
@@ -208,8 +208,8 @@
           "low": 795.0,
           "mid": 1300.97,
           "high": 4319.64,
-          "market": 649.99,
-          "directLow": 4319.64
+          "market": 534.87,
+          "directLow": null
         }
       }
     },
@@ -227,7 +227,7 @@
         },
         "Unlimited": {
           "low": 3.47,
-          "mid": 8.67,
+          "mid": 8.28,
           "high": 42.52,
           "market": 8.2,
           "directLow": null
@@ -240,8 +240,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 999.99,
-          "mid": 999.99,
+          "low": 319.95,
+          "mid": 399.99,
           "high": 999.99,
           "market": 316.3,
           "directLow": null
@@ -268,8 +268,8 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 2.5,
-          "mid": 5.24,
+          "low": 2.47,
+          "mid": 5.08,
           "high": 49.99,
           "market": 5.06,
           "directLow": null
@@ -285,14 +285,14 @@
           "low": 5.75,
           "mid": 15.82,
           "high": 90.24,
-          "market": 12.39,
+          "market": 12.61,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.75,
           "mid": 3.17,
           "high": 96.95,
-          "market": 3.66,
+          "market": 3.77,
           "directLow": 44.98
         }
       }
@@ -324,18 +324,18 @@
       "numeroNormalizado": "36",
       "variantes": {
         "1st Edition": {
-          "low": 84.99,
-          "mid": 461.98,
+          "low": 83.49,
+          "mid": 460.02,
           "high": 782.71,
-          "market": 91.87,
+          "market": 91.16,
           "directLow": 782.71
         },
         "Unlimited": {
-          "low": 12.99,
-          "mid": 18.06,
+          "low": 12.95,
+          "mid": 19.24,
           "high": 264.13,
-          "market": 19.59,
-          "directLow": 12.99
+          "market": 19.96,
+          "directLow": 13.04
         }
       }
     },
@@ -374,7 +374,7 @@
         },
         "Unlimited": {
           "low": 1.99,
-          "mid": 3.98,
+          "mid": 3.94,
           "high": 96.95,
           "market": 4.04,
           "directLow": 4.96
@@ -395,7 +395,7 @@
         },
         "Unlimited": {
           "low": 0.43,
-          "mid": 1.11,
+          "mid": 1.1,
           "high": 19.56,
           "market": 1.14,
           "directLow": null
@@ -416,9 +416,9 @@
         },
         "Unlimited": {
           "low": 3.69,
-          "mid": 7.0,
+          "mid": 7.03,
           "high": 96.87,
-          "market": 11.22,
+          "market": 11.59,
           "directLow": 14.13
         }
       }
@@ -472,14 +472,14 @@
       "variantes": {
         "1st Edition": {
           "low": 10.0,
-          "mid": 14.7,
+          "mid": 14.61,
           "high": 101.05,
           "market": 15.44,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.0,
-          "mid": 4.0,
+          "mid": 3.99,
           "high": 96.95,
           "market": 3.99,
           "directLow": 4.48
@@ -499,8 +499,8 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 1.55,
-          "mid": 4.0,
+          "low": 1.78,
+          "mid": 4.22,
           "high": 9999.0,
           "market": 5.09,
           "directLow": null
@@ -513,14 +513,14 @@
       "numeroNormalizado": "9",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 210.0,
-          "mid": 605.0,
+          "low": 180.0,
+          "mid": 520.0,
           "high": 999.99,
           "market": 169.69,
           "directLow": null
         },
         "Unlimited Holofoil": {
-          "low": 160.54,
+          "low": 152.9,
           "mid": 189.77,
           "high": 1923.65,
           "market": 192.39,
@@ -537,7 +537,7 @@
           "low": 120.0,
           "mid": 187.79,
           "high": 2091.85,
-          "market": 141.35,
+          "market": 122.15,
           "directLow": null
         },
         "Unlimited": {
@@ -563,8 +563,8 @@
         },
         "Unlimited Holofoil": {
           "low": 51.0,
-          "mid": 192.4,
-          "high": 588.21,
+          "mid": 189.99,
+          "high": 588.15,
           "market": 213.22,
           "directLow": 194.81
         }
@@ -597,8 +597,8 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 10.58,
-          "mid": 19.44,
+          "low": 10.84,
+          "mid": 18.16,
           "high": 129.25,
           "market": 15.91,
           "directLow": null
@@ -618,10 +618,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 8.91,
-          "mid": 10.23,
+          "low": 8.98,
+          "mid": 9.96,
           "high": 176.19,
-          "market": 13.32,
+          "market": 13.4,
           "directLow": null
         }
       }
@@ -639,10 +639,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 7.71,
-          "mid": 14.16,
+          "low": 6.95,
+          "mid": 14.11,
           "high": 152.49,
-          "market": 14.25,
+          "market": 14.2,
           "directLow": null
         }
       }
@@ -661,9 +661,9 @@
         },
         "Unlimited": {
           "low": 0.4,
-          "mid": 1.07,
+          "mid": 1.06,
           "high": 19.56,
-          "market": 1.08,
+          "market": 1.09,
           "directLow": null
         }
       }
@@ -675,14 +675,14 @@
       "variantes": {
         "1st Edition": {
           "low": 4.0,
-          "mid": 7.65,
+          "mid": 7.57,
           "high": 44.51,
           "market": 7.12,
           "directLow": 7.99
         },
         "Unlimited": {
           "low": 0.5,
-          "mid": 1.5,
+          "mid": 1.48,
           "high": 15.83,
           "market": 1.83,
           "directLow": 2.28
@@ -696,14 +696,14 @@
       "variantes": {
         "1st Edition": {
           "low": 1.63,
-          "mid": 3.99,
-          "high": 31.98,
-          "market": 3.01,
-          "directLow": null
+          "mid": 3.92,
+          "high": 31.94,
+          "market": 3.05,
+          "directLow": 3.05
         },
         "Unlimited": {
-          "low": 0.48,
-          "mid": 0.84,
+          "low": 0.47,
+          "mid": 0.83,
           "high": 21.99,
           "market": 0.81,
           "directLow": null
@@ -740,14 +740,14 @@
           "low": 6.9,
           "mid": 24.44,
           "high": 60.16,
-          "market": 19.89,
+          "market": 20.48,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.75,
-          "mid": 2.02,
+          "mid": 2.0,
           "high": 16.91,
-          "market": 2.35,
+          "market": 2.34,
           "directLow": null
         }
       }
@@ -766,7 +766,7 @@
         },
         "Unlimited": {
           "low": 4.0,
-          "mid": 10.15,
+          "mid": 9.85,
           "high": 96.91,
           "market": 10.42,
           "directLow": null
@@ -780,7 +780,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.5,
-          "mid": 2.24,
+          "mid": 2.33,
           "high": 24.73,
           "market": 2.41,
           "directLow": null
@@ -801,14 +801,14 @@
       "variantes": {
         "1st Edition": {
           "low": 12.95,
-          "mid": 22.62,
-          "high": 159.04,
+          "mid": 22.5,
+          "high": 158.98,
           "market": 20.68,
           "directLow": 20.52
         },
         "Unlimited": {
           "low": 1.95,
-          "mid": 4.35,
+          "mid": 4.46,
           "high": 96.95,
           "market": 5.39,
           "directLow": 96.95
@@ -822,15 +822,15 @@
       "variantes": {
         "1st Edition": {
           "low": 0.56,
-          "mid": 1.3,
-          "high": 10.75,
+          "mid": 1.27,
+          "high": 10.69,
           "market": 1.19,
           "directLow": 1.44
         },
         "Unlimited": {
           "low": 0.1,
           "mid": 0.4,
-          "high": 10.75,
+          "high": 10.69,
           "market": 0.38,
           "directLow": 0.38
         }
@@ -843,14 +843,14 @@
       "variantes": {
         "1st Edition": {
           "low": 10.27,
-          "mid": 14.24,
+          "mid": 53.9,
           "high": 126.06,
-          "market": 14.33,
+          "market": 14.32,
           "directLow": null
         },
         "Unlimited": {
-          "low": 3.68,
-          "mid": 4.99,
+          "low": 3.96,
+          "mid": 5.0,
           "high": 57.47,
           "market": 5.46,
           "directLow": null
@@ -864,7 +864,7 @@
       "variantes": {
         "1st Edition": {
           "low": 3.99,
-          "mid": 8.4,
+          "mid": 9.19,
           "high": 96.93,
           "market": 8.62,
           "directLow": 10.96
@@ -873,7 +873,7 @@
           "low": 1.0,
           "mid": 2.25,
           "high": 19.99,
-          "market": 3.04,
+          "market": 3.14,
           "directLow": 2.73
         }
       }
@@ -892,9 +892,9 @@
         },
         "Unlimited": {
           "low": 1.35,
-          "mid": 2.25,
+          "mid": 2.24,
           "high": 27.66,
-          "market": 2.26,
+          "market": 2.24,
           "directLow": null
         }
       }
@@ -906,7 +906,7 @@
       "variantes": {
         "1st Edition": {
           "low": 12.3,
-          "mid": 23.79,
+          "mid": 26.69,
           "high": 152.0,
           "market": 27.19,
           "directLow": null
@@ -934,9 +934,9 @@
         },
         "Unlimited": {
           "low": 4.0,
-          "mid": 5.58,
+          "mid": 5.66,
           "high": 96.95,
-          "market": 5.72,
+          "market": 5.7,
           "directLow": 34.49
         }
       }
@@ -954,7 +954,7 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 19.63,
+          "low": 16.87,
           "mid": 33.99,
           "high": 895.29,
           "market": 24.85,
@@ -968,17 +968,17 @@
       "numeroNormalizado": "70",
       "variantes": {
         "1st Edition": {
-          "low": 6.43,
-          "mid": 12.85,
+          "low": 4.94,
+          "mid": 12.59,
           "high": 93.95,
           "market": 12.97,
-          "directLow": null
+          "directLow": 16.17
         },
         "Unlimited": {
-          "low": 0.86,
-          "mid": 1.99,
+          "low": 0.75,
+          "mid": 1.85,
           "high": 4.9,
-          "market": 2.27,
+          "market": 2.31,
           "directLow": null
         }
       }
@@ -990,7 +990,7 @@
       "variantes": {
         "1st Edition": {
           "low": 5.99,
-          "mid": 10.03,
+          "mid": 10.05,
           "high": 52.68,
           "market": 10.68,
           "directLow": null
@@ -1000,7 +1000,7 @@
           "mid": 2.41,
           "high": 96.95,
           "market": 4.52,
-          "directLow": null
+          "directLow": 7.23
         }
       }
     },
@@ -1053,17 +1053,17 @@
       "variantes": {
         "1st Edition": {
           "low": 11.1,
-          "mid": 14.81,
+          "mid": 14.99,
           "high": 109.61,
           "market": 14.71,
           "directLow": null
         },
         "Unlimited": {
-          "low": 1.6,
-          "mid": 4.0,
+          "low": 1.52,
+          "mid": 3.97,
           "high": 108.4,
-          "market": 3.97,
-          "directLow": 1.65
+          "market": 4.01,
+          "directLow": 4.0
         }
       }
     },
@@ -1074,8 +1074,8 @@
       "variantes": {
         "1st Edition": {
           "low": 149.99,
-          "mid": 172.17,
-          "high": 178.63,
+          "mid": 175.0,
+          "high": 178.62,
           "market": 108.29,
           "directLow": null
         },
@@ -1117,15 +1117,15 @@
         "1st Edition": {
           "low": 90.0,
           "mid": 199.99,
-          "high": 586.88,
+          "high": 586.82,
           "market": 101.07,
           "directLow": 399.99
         },
         "Unlimited": {
           "low": 28.4,
-          "mid": 38.82,
+          "mid": 37.94,
           "high": 9999.0,
-          "market": 37.94,
+          "market": 38.42,
           "directLow": null
         }
       }
@@ -1137,7 +1137,7 @@
       "variantes": {
         "1st Edition": {
           "low": 18.99,
-          "mid": 23.9,
+          "mid": 23.57,
           "high": 198.22,
           "market": 24.76,
           "directLow": 198.22
@@ -1186,7 +1186,7 @@
         },
         "Unlimited": {
           "low": 6.5,
-          "mid": 8.49,
+          "mid": 8.47,
           "high": 61.26,
           "market": 9.79,
           "directLow": null
@@ -1200,14 +1200,14 @@
       "variantes": {
         "1st Edition": {
           "low": 25.0,
-          "mid": 39.94,
+          "mid": 39.18,
           "high": 281.58,
           "market": 38.32,
           "directLow": null
         },
         "Unlimited": {
           "low": 11.5,
-          "mid": 21.73,
+          "mid": 22.64,
           "high": 122.27,
           "market": 18.16,
           "directLow": null
@@ -1224,13 +1224,13 @@
           "mid": 400.0,
           "high": 499.93,
           "market": 61.1,
-          "directLow": 72.0
+          "directLow": 79.38
         },
         "Unlimited": {
           "low": 9.5,
           "mid": 13.48,
           "high": 101.3,
-          "market": 14.8,
+          "market": 14.59,
           "directLow": 10.0
         }
       }
@@ -1242,7 +1242,7 @@
       "variantes": {
         "1st Edition": {
           "low": 9.0,
-          "mid": 38.89,
+          "mid": 39.67,
           "high": 149.97,
           "market": 38.89,
           "directLow": 149.97
@@ -1251,7 +1251,7 @@
           "low": 3.0,
           "mid": 6.26,
           "high": 62.45,
-          "market": 6.42,
+          "market": 6.38,
           "directLow": null
         }
       }
@@ -1270,7 +1270,7 @@
         },
         "Unlimited": {
           "low": 15.79,
-          "mid": 34.65,
+          "mid": 33.66,
           "high": 300.0,
           "market": 32.99,
           "directLow": 41.27
@@ -1284,14 +1284,14 @@
       "variantes": {
         "1st Edition": {
           "low": 39.75,
-          "mid": 48.51,
+          "mid": 48.74,
           "high": 405.92,
           "market": 42.21,
           "directLow": null
         },
         "Unlimited": {
-          "low": 14.99,
-          "mid": 27.09,
+          "low": 17.57,
+          "mid": 34.99,
           "high": 814.13,
           "market": 17.57,
           "directLow": null
@@ -1304,15 +1304,15 @@
       "numeroNormalizado": "51",
       "variantes": {
         "1st Edition": {
-          "low": 118.89,
-          "mid": 230.0,
+          "low": 80.0,
+          "mid": 140.39,
           "high": 647.19,
           "market": 76.3,
-          "directLow": 120.78
+          "directLow": 80.0
         },
         "Unlimited": {
           "low": 28.72,
-          "mid": 47.99,
+          "mid": 44.99,
           "high": 262.45,
           "market": 41.68,
           "directLow": null
@@ -1326,8 +1326,8 @@
       "variantes": {
         "1st Edition": {
           "low": 3.72,
-          "mid": 6.58,
-          "high": 21.37,
+          "mid": 6.67,
+          "high": 21.31,
           "market": 4.36,
           "directLow": 4.36
         },
@@ -1335,7 +1335,7 @@
           "low": 0.75,
           "mid": 1.3,
           "high": 19.56,
-          "market": 1.56,
+          "market": 1.55,
           "directLow": null
         }
       }
@@ -1375,9 +1375,9 @@
         },
         "Unlimited": {
           "low": 22.0,
-          "mid": 37.0,
-          "high": 242.34,
-          "market": 35.41,
+          "mid": 36.56,
+          "high": 242.28,
+          "market": 36.11,
           "directLow": 45.1
         }
       }
@@ -1396,7 +1396,7 @@
         },
         "Unlimited": {
           "low": 3.25,
-          "mid": 5.68,
+          "mid": 5.71,
           "high": 96.74,
           "market": 5.71,
           "directLow": 8.8
@@ -1410,14 +1410,14 @@
       "variantes": {
         "1st Edition": {
           "low": 22.5,
-          "mid": 26.16,
+          "mid": 25.97,
           "high": 301.23,
           "market": 40.54,
           "directLow": null
         },
         "Unlimited": {
-          "low": 9.65,
-          "mid": 15.06,
+          "low": 6.74,
+          "mid": 15.0,
           "high": 96.94,
           "market": 14.88,
           "directLow": null
@@ -1437,7 +1437,7 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 3.55,
+          "low": 3.69,
           "mid": 6.91,
           "high": 42.49,
           "market": 7.07,
@@ -1459,9 +1459,9 @@
         },
         "Unlimited": {
           "low": 0.25,
-          "mid": 0.75,
-          "high": 10.75,
-          "market": 0.79,
+          "mid": 0.71,
+          "high": 10.69,
+          "market": 0.8,
           "directLow": 0.62
         }
       }
@@ -1480,7 +1480,7 @@
         },
         "Unlimited": {
           "low": 0.5,
-          "mid": 1.1,
+          "mid": 1.09,
           "high": 19.56,
           "market": 1.17,
           "directLow": null
@@ -1501,7 +1501,7 @@
         },
         "Unlimited": {
           "low": 0.2,
-          "mid": 0.48,
+          "mid": 0.49,
           "high": 16.19,
           "market": 0.48,
           "directLow": 0.37
@@ -1515,17 +1515,17 @@
       "variantes": {
         "1st Edition": {
           "low": 2.62,
-          "mid": 5.32,
+          "mid": 5.31,
           "high": 39.08,
-          "market": 3.77,
+          "market": 3.79,
           "directLow": 5.07
         },
         "Unlimited": {
-          "low": 0.74,
-          "mid": 1.25,
+          "low": 0.72,
+          "mid": 1.23,
           "high": 22.49,
           "market": 1.41,
-          "directLow": 1.65
+          "directLow": 1.64
         }
       }
     },
@@ -1542,10 +1542,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 1.0,
-          "mid": 2.0,
+          "low": 0.98,
+          "mid": 1.99,
           "high": 29.99,
-          "market": 2.37,
+          "market": 2.39,
           "directLow": null
         }
       }
@@ -1564,7 +1564,7 @@
         },
         "Unlimited Holofoil": {
           "low": 24.0,
-          "mid": 31.9,
+          "mid": 31.47,
           "high": 9999.0,
           "market": 30.46,
           "directLow": null
@@ -1578,14 +1578,14 @@
       "variantes": {
         "1st Edition": {
           "low": 2.92,
-          "mid": 6.53,
+          "mid": 6.29,
           "high": 35.63,
-          "market": 6.1,
+          "market": 6.22,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.4,
-          "mid": 1.51,
+          "mid": 1.52,
           "high": 23.49,
           "market": 1.56,
           "directLow": null
@@ -1626,10 +1626,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 9.51,
-          "mid": 11.65,
+          "low": 8.95,
+          "mid": 11.25,
           "high": 109.49,
-          "market": 11.15,
+          "market": 11.27,
           "directLow": null
         }
       }
@@ -1641,17 +1641,17 @@
       "variantes": {
         "1st Edition": {
           "low": 6.08,
-          "mid": 14.5,
+          "mid": 14.2,
           "high": 96.95,
           "market": 13.85,
-          "directLow": 13.85
+          "directLow": 15.51
         },
         "Unlimited": {
           "low": 0.4,
           "mid": 1.8,
           "high": 9.99,
-          "market": 2.15,
-          "directLow": 0.69
+          "market": 2.06,
+          "directLow": 2.45
         }
       }
     },
@@ -1661,15 +1661,15 @@
       "numeroNormalizado": "79",
       "variantes": {
         "1st Edition": {
-          "low": 63.0,
-          "mid": 124.99,
-          "high": 1193.11,
+          "low": 62.49,
+          "mid": 99.99,
+          "high": 1193.05,
           "market": 83.58,
           "directLow": 181.48
         },
         "Unlimited": {
           "low": 18.96,
-          "mid": 28.54,
+          "mid": 28.55,
           "high": 300.0,
           "market": 28.52,
           "directLow": null
@@ -1683,14 +1683,14 @@
       "variantes": {
         "1st Edition": {
           "low": 11.48,
-          "mid": 19.95,
+          "mid": 22.48,
           "high": 112.5,
           "market": 10.81,
           "directLow": null
         },
         "Unlimited": {
           "low": 7.52,
-          "mid": 9.93,
+          "mid": 9.84,
           "high": 102.73,
           "market": 8.7,
           "directLow": null
@@ -1704,7 +1704,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.35,
-          "mid": 1.93,
+          "mid": 1.94,
           "high": 6.99,
           "market": 1.96,
           "directLow": 6.99
@@ -1713,7 +1713,7 @@
           "low": 0.25,
           "mid": 0.65,
           "high": 19.56,
-          "market": 0.7,
+          "market": 0.72,
           "directLow": null
         }
       }
@@ -1724,15 +1724,15 @@
       "numeroNormalizado": "55",
       "variantes": {
         "1st Edition": {
-          "low": 15.01,
-          "mid": 33.26,
+          "low": 20.0,
+          "mid": 36.0,
           "high": 196.55,
           "market": 25.11,
           "directLow": null
         },
         "Unlimited": {
           "low": 6.0,
-          "mid": 8.8,
+          "mid": 9.0,
           "high": 300.0,
           "market": 8.6,
           "directLow": null
@@ -1746,13 +1746,13 @@
       "variantes": {
         "1st Edition": {
           "low": 2.32,
-          "mid": 4.66,
-          "high": 31.86,
+          "mid": 4.96,
+          "high": 31.8,
           "market": 3.7,
           "directLow": 5.38
         },
         "Unlimited": {
-          "low": 0.24,
+          "low": 0.22,
           "mid": 0.8,
           "high": 10.49,
           "market": 0.8,
@@ -1909,13 +1909,13 @@
           "low": 2.0,
           "mid": 3.0,
           "high": 30.55,
-          "market": 2.26,
+          "market": 2.3,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.29,
-          "mid": 0.62,
-          "high": 13.02,
+          "mid": 0.63,
+          "high": 12.96,
           "market": 0.65,
           "directLow": 0.61
         }
@@ -1935,10 +1935,10 @@
         },
         "Unlimited": {
           "low": 0.25,
-          "mid": 0.66,
+          "mid": 0.65,
           "high": 18.49,
           "market": 0.56,
-          "directLow": null
+          "directLow": 0.25
         }
       }
     },
@@ -1956,10 +1956,10 @@
         },
         "Unlimited": {
           "low": 0.4,
-          "mid": 2.3,
+          "mid": 2.34,
           "high": 19.56,
           "market": 2.53,
-          "directLow": null
+          "directLow": 3.08
         }
       }
     },
@@ -1969,15 +1969,15 @@
       "numeroNormalizado": "103",
       "variantes": {
         "1st Edition": {
-          "low": 5.06,
-          "mid": 7.25,
+          "low": 5.1,
+          "mid": 7.34,
           "high": 72.22,
           "market": 7.53,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.4,
-          "mid": 3.25,
+          "mid": 3.37,
           "high": 32.64,
           "market": 4.76,
           "directLow": 30.15
@@ -1998,7 +1998,7 @@
         },
         "Unlimited": {
           "low": 10.5,
-          "mid": 13.49,
+          "mid": 13.41,
           "high": 117.39,
           "market": 13.32,
           "directLow": null
@@ -2012,16 +2012,16 @@
       "variantes": {
         "1st Edition": {
           "low": 57.99,
-          "mid": 93.91,
+          "mid": 93.77,
           "high": 697.44,
           "market": 75.26,
           "directLow": null
         },
         "Unlimited": {
-          "low": 32.27,
-          "mid": 47.96,
+          "low": 32.26,
+          "mid": 48.87,
           "high": 239.24,
-          "market": 48.44,
+          "market": 48.87,
           "directLow": null
         }
       }
@@ -2032,17 +2032,17 @@
       "numeroNormalizado": "85",
       "variantes": {
         "1st Edition": {
-          "low": 16.41,
-          "mid": 103.51,
+          "low": 16.31,
+          "mid": 64.95,
           "high": 268.83,
           "market": 37.26,
           "directLow": null
         },
         "Unlimited": {
-          "low": 1.0,
-          "mid": 5.74,
+          "low": 2.2,
+          "mid": 5.69,
           "high": 96.95,
-          "market": 5.66,
+          "market": 5.69,
           "directLow": null
         }
       }
@@ -2102,8 +2102,8 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 23.92,
-          "mid": 40.84,
+          "low": 22.14,
+          "mid": 39.98,
           "high": 139.03,
           "market": 26.46,
           "directLow": null
@@ -2123,10 +2123,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 0.5,
-          "mid": 1.0,
+          "low": 0.48,
+          "mid": 1.02,
           "high": 9.99,
-          "market": 1.09,
+          "market": 1.07,
           "directLow": null
         }
       }
@@ -2138,14 +2138,14 @@
       "variantes": {
         "1st Edition": {
           "low": 6.96,
-          "mid": 14.36,
+          "mid": 14.71,
           "high": 4307.65,
-          "market": 12.09,
+          "market": 12.4,
           "directLow": null
         },
         "Unlimited": {
           "low": 3.62,
-          "mid": 5.02,
+          "mid": 5.05,
           "high": 35.23,
           "market": 4.44,
           "directLow": null
@@ -2159,7 +2159,7 @@
       "variantes": {
         "1st Edition": {
           "low": 8.55,
-          "mid": 47.5,
+          "mid": 86.4,
           "high": 89.3,
           "market": 15.74,
           "directLow": null
@@ -2189,7 +2189,7 @@
           "low": 0.5,
           "mid": 1.23,
           "high": 93.73,
-          "market": 2.57,
+          "market": 2.56,
           "directLow": 2.53
         }
       }
@@ -2210,7 +2210,7 @@
           "low": 0.4,
           "mid": 0.96,
           "high": 27.04,
-          "market": 0.92,
+          "market": 0.93,
           "directLow": null
         }
       }
@@ -2224,14 +2224,14 @@
           "low": 1.67,
           "mid": 8.53,
           "high": 26.11,
-          "market": 5.6,
+          "market": 5.8,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.61,
           "mid": 1.33,
           "high": 88.83,
-          "market": 1.59,
+          "market": 1.56,
           "directLow": 1.57
         }
       }
@@ -2243,14 +2243,14 @@
       "variantes": {
         "1st Edition": {
           "low": 75.9,
-          "mid": 242.41,
+          "mid": 242.35,
           "high": 303.83,
           "market": 42.54,
           "directLow": 151.93
         },
         "Unlimited": {
           "low": 11.16,
-          "mid": 17.74,
+          "mid": 17.73,
           "high": 105.22,
           "market": 16.74,
           "directLow": null
@@ -2271,7 +2271,7 @@
         },
         "Unlimited": {
           "low": 16.99,
-          "mid": 24.99,
+          "mid": 25.36,
           "high": 170.53,
           "market": 21.87,
           "directLow": 170.53
@@ -2291,7 +2291,7 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 4.99,
+          "low": 5.0,
           "mid": 7.1,
           "high": 96.95,
           "market": 7.08,
@@ -2308,14 +2308,14 @@
           "low": 2.0,
           "mid": 2.7,
           "high": 5.99,
-          "market": 2.99,
-          "directLow": 2.28
+          "market": 3.09,
+          "directLow": 4.63
         },
         "Unlimited": {
           "low": 0.5,
-          "mid": 0.97,
+          "mid": 0.96,
           "high": 15.85,
-          "market": 0.98,
+          "market": 0.96,
           "directLow": 1.15
         }
       }
@@ -2327,16 +2327,16 @@
       "variantes": {
         "1st Edition": {
           "low": 16.0,
-          "mid": 28.51,
+          "mid": 29.01,
           "high": 134.99,
           "market": 24.87,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.5,
-          "mid": 4.39,
+          "mid": 4.4,
           "high": 36.85,
-          "market": 5.34,
+          "market": 5.36,
           "directLow": null
         }
       }
