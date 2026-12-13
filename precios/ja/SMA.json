@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMA",
   "tcgplayerGroupId": 23879,
-  "actualizado": "2026-12-12T11:27:46Z",
+  "actualizado": "2026-12-13T09:19:41Z",
   "cartas": [
     {
       "productId": 597558,
@@ -194,6 +194,20 @@
           "low": 3.49,
           "mid": 3.49,
           "high": 3.49,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 597584,
+      "numero": "027/059",
+      "numeroNormalizado": "27",
+      "variantes": {
+        "Normal": {
+          "low": 0.05,
+          "mid": 0.05,
+          "high": 0.05,
           "market": null,
           "directLow": null
         }
