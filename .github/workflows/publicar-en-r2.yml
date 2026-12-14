@@ -1,6 +1,6 @@
 name: Publicar datos en Cloudflare R2
 
-# Copia precios/, precios_historial/ y meta/ al bucket deckndex-data de Cloudflare R2, que se
+# Copia precios/, precios_historial/, meta/ y tcgdex/ al bucket deckndex-data de Cloudflare R2, que se
 # sirve en https://data.deckndex.app. Las corridas diarias ya suben lo suyo al terminar; esta es
 # para subir todo a mano (pestaña Actions) o cuando se cambia algo con un push.
 on:
@@ -10,6 +10,7 @@ on:
       - "precios/**"
       - "precios_historial/**"
       - "meta/**"
+      - "tcgdex/**"
   workflow_dispatch: {}
 
 concurrency:
@@ -24,6 +25,6 @@ jobs:
       - name: Subir a R2
         uses: ./.github/actions/subir-a-r2
         with:
-          carpetas: precios precios_historial meta
+          carpetas: precios precios_historial meta tcgdex
           access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
           secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}

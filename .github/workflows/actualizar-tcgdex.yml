@@ -1,0 +1,61 @@
+name: Actualizar copia de TCGdex
+
+# Copia estática de las rutas de TCGdex que usa la app (ver scripts/espejar_tcgdex.py), servida en
+# https://data.deckndex.app/tcgdex/. Una corrida diaria refresca solo los sets nuevos, recientes o
+# que cambiaron; a mano se puede pedir "todo" para volver a bajar todas las cartas.
+on:
+  schedule:
+    # 06:00 UTC, lejos de las corridas de precios (21:30) y meta.
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+    inputs:
+      todo:
+        description: "Volver a bajar el detalle de TODAS las cartas (tarda ~40 min)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install requests
+
+      - name: Copiar TCGdex
+        run: python scripts/espejar_tcgdex.py ${{ inputs.todo && '--todo' || '' }}
+
+      - name: Commitear cambios (si hay)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A tcgdex/
+          if git diff --cached --quiet; then
+            echo "Sin cambios, no se commitea nada."
+          else
+            git commit -m "Actualizar copia de TCGdex $(date -u +%Y-%m-%d)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Publicar en R2
+        uses: ./.github/actions/subir-a-r2
+        with:
+          carpetas: tcgdex
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
