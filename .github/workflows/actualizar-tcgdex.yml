@@ -4,6 +4,12 @@ name: Actualizar copia de TCGdex
 # https://data.deckndex.app/tcgdex/. Una corrida diaria refresca solo los sets nuevos, recientes o
 # que cambiaron; a mano se puede pedir "todo" para volver a bajar todas las cartas.
 on:
+  # También cuando cambia el script o este workflow, para ver el resultado sin esperar al horario.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/espejar_tcgdex.py"
+      - ".github/workflows/actualizar-tcgdex.yml"
   schedule:
     # 06:00 UTC, lejos de las corridas de precios (21:30) y meta.
     - cron: "0 6 * * *"
