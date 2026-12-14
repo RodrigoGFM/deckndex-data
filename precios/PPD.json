@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "PPD",
   "tcgplayerGroupId": 23945,
-  "actualizado": "2026-12-13T09:18:53Z",
+  "actualizado": "2026-12-14T09:42:44Z",
   "cartas": [
     {
       "productId": 604921,
@@ -60,6 +60,34 @@
       }
     },
     {
+      "productId": 604925,
+      "numero": "002/017",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 15.0,
+          "mid": 20.0,
+          "high": 25.0,
+          "market": 11.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604926,
+      "numero": "003/017",
+      "numeroNormalizado": "3",
+      "variantes": {
+        "Normal": {
+          "low": 15.0,
+          "mid": 17.5,
+          "high": 20.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 604927,
       "numero": "004/017",
       "numeroNormalizado": "4",
@@ -108,7 +136,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.05,
+          "mid": 1.01,
           "high": 1.2,
           "market": null,
           "directLow": null

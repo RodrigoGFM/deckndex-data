@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMG",
   "tcgplayerGroupId": 23886,
-  "actualizado": "2026-12-13T09:19:44Z",
+  "actualizado": "2026-12-14T09:43:35Z",
   "cartas": [
     {
       "productId": 599089,
@@ -74,6 +74,20 @@
       }
     },
     {
+      "productId": 599099,
+      "numero": "013/041",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 599103,
       "numero": "017/041",
       "numeroNormalizado": "17",
@@ -110,6 +124,34 @@
           "low": 4.0,
           "mid": 4.0,
           "high": 4.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 599109,
+      "numero": "023/041",
+      "numeroNormalizado": "23",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 599110,
+      "numero": "024/041",
+      "numeroNormalizado": "24",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -163,8 +205,8 @@
       "numeroNormalizado": "37",
       "variantes": {
         "Normal": {
-          "low": 4.95,
-          "mid": 4.95,
+          "low": 4.0,
+          "mid": 4.48,
           "high": 4.95,
           "market": null,
           "directLow": null

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "PBG",
   "tcgplayerGroupId": 23949,
-  "actualizado": "2026-12-13T09:18:52Z",
+  "actualizado": "2026-12-14T09:42:43Z",
   "cartas": [
     {
       "productId": 604978,
@@ -107,9 +107,9 @@
       "numeroNormalizado": "1",
       "variantes": {
         "Normal": {
-          "low": 20.0,
+          "low": 15.0,
           "mid": 20.0,
-          "high": 20.0,
+          "high": 25.0,
           "market": null,
           "directLow": null
         }
@@ -167,6 +167,20 @@
           "mid": 15.0,
           "high": 25.0,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604991,
+      "numero": "008/016",
+      "numeroNormalizado": "8",
+      "variantes": {
+        "Normal": {
+          "low": 10.0,
+          "mid": 10.0,
+          "high": 10.0,
+          "market": 2.0,
           "directLow": null
         }
       }

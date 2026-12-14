@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XYE",
   "tcgplayerGroupId": 23962,
-  "actualizado": "2026-12-13T09:20:32Z",
+  "actualizado": "2026-12-14T09:44:23Z",
   "cartas": [
     {
       "productId": 605271,
@@ -66,9 +66,23 @@
       "variantes": {
         "Normal": {
           "low": 5.39,
-          "mid": 8.69,
+          "mid": 10.99,
           "high": 11.98,
           "market": 10.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605279,
+      "numero": "002/022",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 20.0,
+          "market": 10.0,
           "directLow": null
         }
       }

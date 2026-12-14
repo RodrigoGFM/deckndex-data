@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "sv03.5",
   "tcgplayerGroupId": 23237,
-  "actualizado": "2026-12-13T09:17:45Z",
+  "actualizado": "2026-12-14T09:41:36Z",
   "cartas": [
     {
       "productId": 502548,
@@ -10,17 +10,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.12,
-          "mid": 0.48,
+          "mid": 0.49,
           "high": 96.95,
-          "market": 0.49,
-          "directLow": 0.49
+          "market": 0.51,
+          "directLow": 0.4
         },
         "Normal": {
           "low": 0.05,
           "mid": 0.27,
           "high": 17.77,
-          "market": 0.26,
-          "directLow": 0.23
+          "market": 0.28,
+          "directLow": null
         }
       }
     },
@@ -30,10 +30,10 @@
       "numeroNormalizado": "170",
       "variantes": {
         "Holofoil": {
-          "low": 72.0,
-          "mid": 88.12,
+          "low": 72.62,
+          "mid": 86.08,
           "high": 952.17,
-          "market": 78.29,
+          "market": 77.64,
           "directLow": 90.25
         }
       }
@@ -44,18 +44,18 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 0.07,
+          "low": 0.08,
           "mid": 0.29,
           "high": 19.44,
-          "market": 0.3,
+          "market": 0.32,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.01,
           "mid": 0.5,
           "high": 40.0,
-          "market": 0.48,
-          "directLow": 0.87
+          "market": 0.5,
+          "directLow": null
         }
       }
     },
@@ -66,9 +66,9 @@
       "variantes": {
         "Holofoil": {
           "low": 1.2,
-          "mid": 2.49,
+          "mid": 2.5,
           "high": 55.55,
-          "market": 2.56,
+          "market": 2.45,
           "directLow": 3.36
         }
       }
@@ -80,17 +80,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.38,
+          "mid": 0.4,
           "high": 30.0,
-          "market": 0.41,
-          "directLow": 0.3
+          "market": 0.42,
+          "directLow": 0.4
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.25,
-          "high": 14.71,
-          "market": 0.28,
-          "directLow": 0.24
+          "mid": 0.27,
+          "high": 14.69,
+          "market": 0.3,
+          "directLow": null
         }
       }
     },
@@ -101,17 +101,17 @@
       "variantes": {
         "Normal": {
           "low": 0.05,
-          "mid": 0.28,
+          "mid": 0.27,
           "high": 19.56,
           "market": 0.27,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.15,
-          "mid": 0.51,
+          "mid": 0.53,
           "high": 17.33,
-          "market": 0.57,
-          "directLow": 0.56
+          "market": 0.56,
+          "directLow": null
         }
       }
     },
@@ -121,11 +121,11 @@
       "numeroNormalizado": "3",
       "variantes": {
         "Holofoil": {
-          "low": 0.48,
+          "low": 0.5,
           "mid": 1.25,
-          "high": 15.97,
-          "market": 1.06,
-          "directLow": 1.01
+          "high": 15.93,
+          "market": 1.1,
+          "directLow": 0.49
         }
       }
     },
@@ -138,15 +138,15 @@
           "low": 0.09,
           "mid": 0.49,
           "high": 19.97,
-          "market": 0.49,
-          "directLow": 0.3
+          "market": 0.47,
+          "directLow": null
         },
         "Normal": {
           "low": 0.04,
           "mid": 0.25,
           "high": 25.0,
-          "market": 0.23,
-          "directLow": 0.17
+          "market": 0.26,
+          "directLow": 0.2
         }
       }
     },
@@ -157,10 +157,10 @@
       "variantes": {
         "Holofoil": {
           "low": 67.5,
-          "mid": 91.22,
+          "mid": 91.93,
           "high": 4321.0,
-          "market": 84.78,
-          "directLow": 131.66
+          "market": 84.66,
+          "directLow": 100.0
         }
       }
     },
@@ -173,12 +173,12 @@
           "low": 0.11,
           "mid": 0.38,
           "high": 17.39,
-          "market": 0.36,
+          "market": 0.35,
           "directLow": null
         },
         "Normal": {
           "low": 0.04,
-          "mid": 0.26,
+          "mid": 0.28,
           "high": 19.56,
           "market": 0.3,
           "directLow": null
@@ -191,11 +191,11 @@
       "numeroNormalizado": "6",
       "variantes": {
         "Holofoil": {
-          "low": 4.0,
-          "mid": 9.0,
-          "high": 129.65,
-          "market": 8.19,
-          "directLow": 6.97
+          "low": 5.49,
+          "mid": 9.01,
+          "high": 128.35,
+          "market": 8.78,
+          "directLow": 14.97
         }
       }
     },
@@ -206,16 +206,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.32,
+          "mid": 0.31,
           "high": 20.0,
-          "market": 0.32,
-          "directLow": 0.2
+          "market": 0.31,
+          "directLow": 0.25
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.18,
+          "market": 0.19,
           "directLow": 0.08
         }
       }
@@ -229,15 +229,15 @@
           "low": 0.04,
           "mid": 0.25,
           "high": 19.56,
-          "market": 0.27,
-          "directLow": 0.2
+          "market": 0.26,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.99,
-          "mid": 2.38,
+          "mid": 2.29,
           "high": 96.95,
-          "market": 2.13,
-          "directLow": 2.06
+          "market": 2.0,
+          "directLow": 2.1
         }
       }
     },
@@ -248,16 +248,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.12,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 19.56,
-          "market": 0.3,
-          "directLow": 0.27
+          "market": 0.31,
+          "directLow": null
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 20.0,
-          "market": 0.22,
+          "market": 0.23,
           "directLow": 0.08
         }
       }
@@ -278,8 +278,8 @@
           "low": 0.05,
           "mid": 0.29,
           "high": 15.23,
-          "market": 0.27,
-          "directLow": 0.19
+          "market": 0.26,
+          "directLow": 0.2
         }
       }
     },
@@ -293,14 +293,14 @@
           "mid": 0.24,
           "high": 20.0,
           "market": 0.24,
-          "directLow": 0.19
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.94,
-          "mid": 2.18,
+          "mid": 2.14,
           "high": 18.2,
-          "market": 1.92,
-          "directLow": 2.68
+          "market": 1.82,
+          "directLow": 1.92
         }
       }
     },
@@ -313,15 +313,15 @@
           "low": 0.38,
           "mid": 0.9,
           "high": 96.95,
-          "market": 0.72,
-          "directLow": 0.89
+          "market": 0.77,
+          "directLow": 0.66
         },
         "Holofoil": {
           "low": 0.03,
           "mid": 0.3,
-          "high": 28.86,
-          "market": 0.32,
-          "directLow": 0.17
+          "high": 28.84,
+          "market": 0.35,
+          "directLow": 0.19
         }
       }
     },
@@ -332,16 +332,16 @@
       "variantes": {
         "Normal": {
           "low": 0.04,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 19.16,
-          "market": 0.22,
+          "market": 0.21,
           "directLow": 0.1
         },
         "Reverse Holofoil": {
           "low": 0.05,
           "mid": 0.35,
           "high": 18.94,
-          "market": 0.35,
+          "market": 0.34,
           "directLow": 0.28
         }
       }
@@ -356,14 +356,14 @@
           "mid": 0.3,
           "high": 19.56,
           "market": 0.28,
-          "directLow": 0.26
+          "directLow": 0.27
         },
         "Reverse Holofoil": {
           "low": 0.95,
-          "mid": 1.59,
-          "high": 10.69,
-          "market": 1.32,
-          "directLow": 1.4
+          "mid": 1.57,
+          "high": 10.65,
+          "market": 1.24,
+          "directLow": 1.3
         }
       }
     },
@@ -376,14 +376,14 @@
           "low": 0.03,
           "mid": 0.25,
           "high": 19.56,
-          "market": 0.26,
+          "market": 0.25,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.05,
           "mid": 0.34,
           "high": 15.55,
-          "market": 0.35,
+          "market": 0.33,
           "directLow": 0.3
         }
       }
@@ -398,14 +398,14 @@
           "mid": 0.28,
           "high": 15.24,
           "market": 0.28,
-          "directLow": 0.09
+          "directLow": null
         },
         "Normal": {
           "low": 0.02,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.19,
-          "directLow": 0.05
+          "market": 0.18,
+          "directLow": null
         }
       }
     },
@@ -423,9 +423,9 @@
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.23,
+          "mid": 0.22,
           "high": 19.56,
-          "market": 0.23,
+          "market": 0.21,
           "directLow": null
         }
       }
@@ -436,11 +436,11 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.49,
+          "low": 0.46,
           "mid": 1.0,
           "high": 50.0,
-          "market": 0.82,
-          "directLow": 0.9
+          "market": 0.83,
+          "directLow": 0.8
         },
         "Normal": {
           "low": 0.01,
@@ -460,7 +460,7 @@
           "low": 0.08,
           "mid": 0.28,
           "high": 5.0,
-          "market": 0.27,
+          "market": 0.25,
           "directLow": null
         },
         "Normal": {
@@ -468,7 +468,7 @@
           "mid": 0.2,
           "high": 20.0,
           "market": 0.2,
-          "directLow": 0.05
+          "directLow": null
         }
       }
     },
@@ -479,9 +479,9 @@
       "variantes": {
         "Holofoil": {
           "low": 43.99,
-          "mid": 60.0,
+          "mid": 60.61,
           "high": 10000.0,
-          "market": 53.04,
+          "market": 53.07,
           "directLow": null
         }
       }
@@ -495,14 +495,14 @@
           "low": 0.05,
           "mid": 0.31,
           "high": 15.24,
-          "market": 0.31,
-          "directLow": 0.2
+          "market": 0.32,
+          "directLow": 0.24
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.22,
+          "mid": 0.21,
           "high": 16.15,
-          "market": 0.23,
+          "market": 0.21,
           "directLow": 0.05
         }
       }
@@ -514,10 +514,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.69,
-          "mid": 1.6,
+          "mid": 1.69,
           "high": 22.0,
-          "market": 1.61,
-          "directLow": 3.0
+          "market": 1.78,
+          "directLow": 3.1
         }
       }
     },
@@ -528,16 +528,16 @@
       "variantes": {
         "Holofoil": {
           "low": 0.08,
-          "mid": 0.31,
+          "mid": 0.33,
           "high": 18.98,
-          "market": 0.3,
-          "directLow": 0.1
+          "market": 0.36,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.45,
-          "mid": 1.1,
+          "mid": 1.08,
           "high": 16.19,
-          "market": 1.01,
+          "market": 0.97,
           "directLow": null
         }
       }
@@ -548,17 +548,17 @@
       "numeroNormalizado": "27",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.06,
-          "mid": 0.3,
+          "low": 0.05,
+          "mid": 0.31,
           "high": 18.02,
-          "market": 0.31,
-          "directLow": 0.22
+          "market": 0.32,
+          "directLow": null
         },
         "Normal": {
           "low": 0.02,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.2,
+          "market": 0.18,
           "directLow": 0.05
         }
       }
@@ -570,14 +570,14 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.24,
-          "high": 18.48,
-          "market": 0.24,
+          "mid": 0.23,
+          "high": 18.44,
+          "market": 0.2,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 25.0,
           "market": 0.31,
           "directLow": 0.24
@@ -591,16 +591,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.65,
-          "mid": 1.4,
+          "mid": 1.41,
           "high": 40.0,
-          "market": 1.28,
-          "directLow": 1.14
+          "market": 1.23,
+          "directLow": 1.2
         },
         "Normal": {
           "low": 0.05,
           "mid": 0.25,
           "high": 19.56,
-          "market": 0.24,
+          "market": 0.22,
           "directLow": 0.2
         }
       }
@@ -612,9 +612,9 @@
       "variantes": {
         "Normal": {
           "low": 0.05,
-          "mid": 0.21,
+          "mid": 0.23,
           "high": 17.19,
-          "market": 0.22,
+          "market": 0.23,
           "directLow": 0.08
         },
         "Reverse Holofoil": {
@@ -636,13 +636,13 @@
           "mid": 0.34,
           "high": 18.78,
           "market": 0.34,
-          "directLow": 0.2
+          "directLow": 0.29
         },
         "Normal": {
           "low": 0.02,
-          "mid": 0.22,
+          "mid": 0.21,
           "high": 19.56,
-          "market": 0.2,
+          "market": 0.19,
           "directLow": null
         }
       }
@@ -654,14 +654,14 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.92,
-          "mid": 1.68,
+          "mid": 1.66,
           "high": 7.0,
-          "market": 1.45,
-          "directLow": 1.66
+          "market": 1.44,
+          "directLow": 1.4
         },
         "Normal": {
           "low": 0.06,
-          "mid": 0.28,
+          "mid": 0.29,
           "high": 20.0,
           "market": 0.3,
           "directLow": 0.17
@@ -677,14 +677,14 @@
           "low": 0.1,
           "mid": 0.35,
           "high": 15.23,
-          "market": 0.39,
+          "market": 0.38,
           "directLow": null
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.21,
+          "mid": 0.23,
           "high": 3.5,
-          "market": 0.22,
+          "market": 0.23,
           "directLow": 0.08
         }
       }
@@ -696,17 +696,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.61,
-          "mid": 1.36,
-          "high": 17.39,
-          "market": 1.28,
-          "directLow": 1.64
+          "mid": 1.34,
+          "high": 14.11,
+          "market": 1.27,
+          "directLow": 1.25
         },
         "Holofoil": {
           "low": 0.09,
           "mid": 0.31,
           "high": 25.0,
-          "market": 0.24,
-          "directLow": 0.24
+          "market": 0.31,
+          "directLow": null
         }
       }
     },
@@ -717,17 +717,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.09,
-          "mid": 0.35,
+          "mid": 0.37,
           "high": 36.0,
-          "market": 0.39,
+          "market": 0.38,
           "directLow": null
         },
         "Normal": {
           "low": 0.03,
           "mid": 0.22,
           "high": 19.12,
-          "market": 0.21,
-          "directLow": 0.05
+          "market": 0.22,
+          "directLow": 0.08
         }
       }
     },
@@ -740,12 +740,12 @@
           "low": 0.01,
           "mid": 0.22,
           "high": 19.56,
-          "market": 0.21,
+          "market": 0.19,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.35,
+          "mid": 0.34,
           "high": 15.29,
           "market": 0.34,
           "directLow": null
@@ -759,16 +759,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.32,
+          "mid": 0.33,
           "high": 17.43,
-          "market": 0.31,
+          "market": 0.32,
           "directLow": 0.2
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.2,
+          "mid": 0.21,
           "high": 18.6,
-          "market": 0.19,
+          "market": 0.2,
           "directLow": null
         }
       }
@@ -780,10 +780,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.8,
-          "mid": 2.15,
+          "mid": 2.18,
           "high": 64.0,
-          "market": 2.24,
-          "directLow": 4.0
+          "market": 2.22,
+          "directLow": 4.44
         }
       }
     },
@@ -794,17 +794,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.15,
-          "mid": 0.45,
+          "mid": 0.46,
           "high": 19.06,
-          "market": 0.54,
-          "directLow": 0.39
+          "market": 0.5,
+          "directLow": null
         },
         "Normal": {
           "low": 0.03,
           "mid": 0.22,
           "high": 18.94,
-          "market": 0.18,
-          "directLow": 0.09
+          "market": 0.19,
+          "directLow": null
         }
       }
     },
@@ -815,10 +815,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.4,
-          "mid": 1.26,
+          "mid": 1.28,
           "high": 80.0,
-          "market": 1.16,
-          "directLow": 2.42
+          "market": 1.14,
+          "directLow": 2.45
         }
       }
     },
@@ -829,9 +829,9 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.18,
+          "mid": 0.2,
           "high": 20.0,
-          "market": 0.16,
+          "market": 0.2,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
@@ -852,15 +852,15 @@
           "low": 0.03,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.18,
+          "market": 0.17,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.31,
+          "mid": 0.32,
           "high": 17.57,
-          "market": 0.33,
-          "directLow": 0.25
+          "market": 0.34,
+          "directLow": 0.26
         }
       }
     },
@@ -871,16 +871,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.34,
+          "mid": 0.33,
           "high": 17.03,
-          "market": 0.34,
+          "market": 0.32,
           "directLow": 0.25
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.17,
+          "market": 0.19,
           "directLow": 0.05
         }
       }
@@ -892,7 +892,7 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.24,
+          "mid": 0.22,
           "high": 19.56,
           "market": 0.22,
           "directLow": 0.07
@@ -901,8 +901,8 @@
           "low": 0.1,
           "mid": 0.3,
           "high": 40.0,
-          "market": 0.29,
-          "directLow": 0.25
+          "market": 0.28,
+          "directLow": 0.26
         }
       }
     },
@@ -913,17 +913,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.4,
-          "mid": 0.81,
+          "mid": 0.8,
           "high": 50.0,
-          "market": 0.75,
-          "directLow": 0.66
+          "market": 0.73,
+          "directLow": 0.74
         },
         "Holofoil": {
           "low": 0.03,
-          "mid": 0.29,
+          "mid": 0.3,
           "high": 15.79,
-          "market": 0.29,
-          "directLow": 0.16
+          "market": 0.31,
+          "directLow": 0.19
         }
       }
     },
@@ -934,16 +934,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.29,
+          "mid": 0.28,
           "high": 3.69,
-          "market": 0.29,
+          "market": 0.28,
           "directLow": 0.1
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.19,
+          "mid": 0.2,
           "high": 25.0,
-          "market": 0.18,
+          "market": 0.2,
           "directLow": 0.05
         }
       }
@@ -954,10 +954,10 @@
       "numeroNormalizado": "47",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.05,
+          "low": 0.07,
           "mid": 0.28,
           "high": 5.0,
-          "market": 0.27,
+          "market": 0.26,
           "directLow": 0.24
         },
         "Normal": {
@@ -976,16 +976,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.07,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 19.56,
-          "market": 0.3,
+          "market": 0.32,
           "directLow": null
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.22,
+          "mid": 0.21,
           "high": 19.56,
-          "market": 0.21,
+          "market": 0.19,
           "directLow": 0.05
         }
       }
@@ -996,18 +996,18 @@
       "numeroNormalizado": "49",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.1,
+          "low": 0.14,
           "mid": 0.35,
           "high": 18.72,
-          "market": 0.35,
-          "directLow": 0.3
+          "market": 0.32,
+          "directLow": null
         },
         "Normal": {
           "low": 0.02,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 2.08,
-          "market": 0.24,
-          "directLow": 0.09
+          "market": 0.22,
+          "directLow": 0.1
         }
       }
     },
@@ -1018,16 +1018,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.08,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 15.23,
-          "market": 0.31,
+          "market": 0.32,
           "directLow": null
         },
         "Normal": {
           "low": 0.02,
           "mid": 0.19,
           "high": 17.69,
-          "market": 0.17,
+          "market": 0.15,
           "directLow": 0.05
         }
       }
@@ -1039,14 +1039,14 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.21,
+          "mid": 0.22,
           "high": 19.12,
-          "market": 0.22,
+          "market": 0.21,
           "directLow": null
         },
         "Reverse Holofoil": {
-          "low": 0.06,
-          "mid": 0.33,
+          "low": 0.07,
+          "mid": 0.34,
           "high": 19.56,
           "market": 0.34,
           "directLow": null
@@ -1062,14 +1062,14 @@
           "low": 0.01,
           "mid": 0.22,
           "high": 20.0,
-          "market": 0.22,
+          "market": 0.21,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.09,
-          "mid": 0.33,
+          "mid": 0.32,
           "high": 19.56,
-          "market": 0.33,
+          "market": 0.28,
           "directLow": null
         }
       }
@@ -1081,14 +1081,14 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.31,
+          "mid": 0.32,
           "high": 25.0,
           "market": 0.32,
           "directLow": null
         },
         "Normal": {
           "low": 0.03,
-          "mid": 0.23,
+          "mid": 0.21,
           "high": 30.0,
           "market": 0.2,
           "directLow": null
@@ -1104,7 +1104,7 @@
           "low": 0.16,
           "mid": 0.53,
           "high": 17.41,
-          "market": 0.51,
+          "market": 0.53,
           "directLow": null
         },
         "Normal": {
@@ -1129,11 +1129,11 @@
           "directLow": 0.07
         },
         "Reverse Holofoil": {
-          "low": 0.06,
-          "mid": 0.29,
+          "low": 0.09,
+          "mid": 0.3,
           "high": 15.26,
           "market": 0.28,
-          "directLow": 0.25
+          "directLow": 0.26
         }
       }
     },
@@ -1146,14 +1146,14 @@
           "low": 0.01,
           "mid": 0.19,
           "high": 19.56,
-          "market": 0.18,
+          "market": 0.17,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.09,
           "mid": 0.31,
           "high": 15.22,
-          "market": 0.32,
+          "market": 0.28,
           "directLow": null
         }
       }
@@ -1165,16 +1165,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.03,
-          "mid": 0.31,
+          "mid": 0.32,
           "high": 25.0,
           "market": 0.32,
-          "directLow": 0.24
+          "directLow": 0.25
         },
         "Normal": {
           "low": 0.02,
-          "mid": 0.21,
+          "mid": 0.22,
           "high": 20.0,
-          "market": 0.23,
+          "market": 0.22,
           "directLow": 0.05
         }
       }
@@ -1186,16 +1186,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.32,
+          "mid": 0.33,
           "high": 18.92,
           "market": 0.33,
           "directLow": 0.29
         },
         "Normal": {
           "low": 0.03,
-          "mid": 0.25,
+          "mid": 0.23,
           "high": 19.56,
-          "market": 0.24,
+          "market": 0.22,
           "directLow": null
         }
       }
@@ -1209,8 +1209,8 @@
           "low": 0.04,
           "mid": 0.26,
           "high": 19.56,
-          "market": 0.28,
-          "directLow": 0.1
+          "market": 0.26,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.09,
@@ -1230,7 +1230,7 @@
           "low": 0.02,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.13,
+          "market": 0.15,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
@@ -1249,16 +1249,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.94,
-          "mid": 1.61,
+          "mid": 1.59,
           "high": 94.9,
-          "market": 1.43,
+          "market": 1.34,
           "directLow": 1.1
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.24,
           "high": 24.0,
-          "market": 0.19,
+          "market": 0.21,
           "directLow": null
         }
       }
@@ -1272,14 +1272,14 @@
           "low": 0.03,
           "mid": 0.21,
           "high": 18.44,
-          "market": 0.2,
+          "market": 0.18,
           "directLow": 0.08
         },
         "Reverse Holofoil": {
-          "low": 0.1,
+          "low": 0.09,
           "mid": 0.32,
           "high": 25.0,
-          "market": 0.33,
+          "market": 0.31,
           "directLow": 0.29
         }
       }
@@ -1291,16 +1291,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.35,
+          "mid": 0.36,
           "high": 41.0,
-          "market": 0.37,
+          "market": 0.4,
           "directLow": null
         },
         "Normal": {
           "low": 0.02,
           "mid": 0.21,
           "high": 1.99,
-          "market": 0.23,
+          "market": 0.21,
           "directLow": 0.07
         }
       }
@@ -1312,17 +1312,17 @@
       "variantes": {
         "Normal": {
           "low": 0.04,
-          "mid": 0.23,
+          "mid": 0.24,
           "high": 19.56,
-          "market": 0.24,
+          "market": 0.22,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.1,
           "mid": 0.34,
           "high": 19.56,
-          "market": 0.35,
-          "directLow": 0.32
+          "market": 0.34,
+          "directLow": 0.33
         }
       }
     },
@@ -1333,10 +1333,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.93,
-          "mid": 2.0,
+          "mid": 2.07,
           "high": 16.05,
-          "market": 2.06,
-          "directLow": 3.65
+          "market": 2.09,
+          "directLow": 4.97
         }
       }
     },
@@ -1349,15 +1349,15 @@
           "low": 0.03,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.2,
+          "market": 0.19,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.07,
-          "mid": 0.3,
+          "mid": 0.32,
           "high": 15.24,
-          "market": 0.3,
-          "directLow": 0.27
+          "market": 0.31,
+          "directLow": 0.3
         }
       }
     },
@@ -1368,16 +1368,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.09,
-          "mid": 0.37,
+          "mid": 0.38,
           "high": 19.56,
-          "market": 0.38,
-          "directLow": 0.28
+          "market": 0.39,
+          "directLow": null
         },
         "Normal": {
           "low": 0.04,
           "mid": 0.2,
           "high": 17.33,
-          "market": 0.19,
+          "market": 0.18,
           "directLow": null
         }
       }
@@ -1389,17 +1389,17 @@
       "variantes": {
         "Holofoil": {
           "low": 0.05,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 60.0,
-          "market": 0.27,
-          "directLow": 0.25
+          "market": 0.31,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.4,
           "mid": 0.77,
           "high": 50.0,
           "market": 0.7,
-          "directLow": 0.7
+          "directLow": null
         }
       }
     },
@@ -1412,8 +1412,8 @@
           "low": 0.01,
           "mid": 0.29,
           "high": 15.24,
-          "market": 0.26,
-          "directLow": 0.25
+          "market": 0.27,
+          "directLow": 0.26
         },
         "Normal": {
           "low": 0.01,
@@ -1438,10 +1438,10 @@
         },
         "Reverse Holofoil": {
           "low": 0.8,
-          "mid": 1.44,
+          "mid": 1.42,
           "high": 102.92,
-          "market": 1.1,
-          "directLow": 1.09
+          "market": 1.07,
+          "directLow": 1.0
         }
       }
     },
@@ -1452,7 +1452,7 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.33,
+          "mid": 0.35,
           "high": 19.56,
           "market": 0.36,
           "directLow": null
@@ -1461,7 +1461,7 @@
           "low": 0.03,
           "mid": 0.22,
           "high": 19.56,
-          "market": 0.22,
+          "market": 0.23,
           "directLow": 0.08
         }
       }
@@ -1475,15 +1475,15 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 24.0,
-          "market": 0.14,
+          "market": 0.18,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.28,
+          "mid": 0.29,
           "high": 15.2,
-          "market": 0.26,
-          "directLow": 0.22
+          "market": 0.28,
+          "directLow": 0.24
         }
       }
     },
@@ -1494,10 +1494,10 @@
       "variantes": {
         "Holofoil": {
           "low": 3.67,
-          "mid": 7.5,
+          "mid": 7.67,
           "high": 96.95,
-          "market": 6.27,
-          "directLow": 8.53
+          "market": 6.69,
+          "directLow": 8.99
         }
       }
     },
@@ -1511,14 +1511,14 @@
           "mid": 0.2,
           "high": 1.89,
           "market": 0.17,
-          "directLow": 0.05
+          "directLow": 0.07
         },
         "Reverse Holofoil": {
           "low": 0.08,
-          "mid": 0.29,
+          "mid": 0.3,
           "high": 40.0,
-          "market": 0.27,
-          "directLow": 0.24
+          "market": 0.3,
+          "directLow": null
         }
       }
     },
@@ -1531,15 +1531,15 @@
           "low": 0.02,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.21,
+          "market": 0.22,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.01,
           "mid": 0.29,
           "high": 40.0,
-          "market": 0.28,
-          "directLow": 0.14
+          "market": 0.29,
+          "directLow": null
         }
       }
     },
@@ -1552,14 +1552,14 @@
           "low": 0.01,
           "mid": 0.19,
           "high": 4.99,
-          "market": 0.15,
+          "market": 0.16,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
-          "low": 0.1,
-          "mid": 0.3,
+          "low": 0.09,
+          "mid": 0.29,
           "high": 15.25,
-          "market": 0.3,
+          "market": 0.29,
           "directLow": 0.22
         }
       }
@@ -1573,15 +1573,15 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.17,
+          "market": 0.16,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.06,
-          "mid": 0.31,
+          "mid": 0.3,
           "high": 15.22,
-          "market": 0.31,
-          "directLow": 0.22
+          "market": 0.3,
+          "directLow": null
         }
       }
     },
@@ -1592,7 +1592,7 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.08,
-          "mid": 0.31,
+          "mid": 0.32,
           "high": 40.0,
           "market": 0.32,
           "directLow": null
@@ -1613,10 +1613,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.25,
-          "mid": 1.11,
+          "mid": 1.1,
           "high": 60.0,
-          "market": 1.02,
-          "directLow": 1.15
+          "market": 1.01,
+          "directLow": 1.29
         }
       }
     },
@@ -1627,17 +1627,17 @@
       "variantes": {
         "Holofoil": {
           "low": 0.07,
-          "mid": 0.35,
+          "mid": 0.36,
           "high": 60.0,
-          "market": 0.32,
-          "directLow": 0.29
+          "market": 0.35,
+          "directLow": 0.25
         },
         "Reverse Holofoil": {
           "low": 0.34,
-          "mid": 1.3,
+          "mid": 1.45,
           "high": 12.16,
-          "market": 1.55,
-          "directLow": 1.38
+          "market": 1.62,
+          "directLow": null
         }
       }
     },
@@ -1648,9 +1648,9 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.19,
+          "mid": 0.2,
           "high": 3.51,
-          "market": 0.18,
+          "market": 0.19,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
@@ -1658,7 +1658,7 @@
           "mid": 0.29,
           "high": 19.56,
           "market": 0.28,
-          "directLow": 0.17
+          "directLow": 0.19
         }
       }
     },
@@ -1671,7 +1671,7 @@
           "low": 0.24,
           "mid": 1.03,
           "high": 75.0,
-          "market": 0.87,
+          "market": 0.88,
           "directLow": 1.18
         }
       }
@@ -1686,7 +1686,7 @@
           "mid": 0.29,
           "high": 5.0,
           "market": 0.27,
-          "directLow": 0.17
+          "directLow": 0.18
         },
         "Normal": {
           "low": 0.02,
@@ -1713,7 +1713,7 @@
           "low": 0.1,
           "mid": 0.28,
           "high": 15.21,
-          "market": 0.26,
+          "market": 0.27,
           "directLow": 0.24
         }
       }
@@ -1725,7 +1725,7 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.22,
+          "mid": 0.24,
           "high": 50.0,
           "market": 0.25,
           "directLow": null
@@ -1734,7 +1734,7 @@
           "low": 0.08,
           "mid": 0.31,
           "high": 17.17,
-          "market": 0.32,
+          "market": 0.29,
           "directLow": null
         }
       }
@@ -1746,16 +1746,16 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.24,
+          "mid": 0.23,
           "high": 20.0,
-          "market": 0.24,
+          "market": 0.23,
           "directLow": 0.07
         },
         "Reverse Holofoil": {
           "low": 0.04,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 15.25,
-          "market": 0.32,
+          "market": 0.29,
           "directLow": null
         }
       }
@@ -1768,16 +1768,16 @@
         "Normal": {
           "low": 0.01,
           "mid": 0.21,
-          "high": 18.19,
-          "market": 0.19,
+          "high": 18.15,
+          "market": 0.18,
           "directLow": 0.09
         },
         "Reverse Holofoil": {
-          "low": 0.1,
+          "low": 0.09,
           "mid": 0.36,
           "high": 25.0,
           "market": 0.34,
-          "directLow": 0.3
+          "directLow": null
         }
       }
     },
@@ -1790,14 +1790,14 @@
           "low": 0.04,
           "mid": 0.23,
           "high": 18.62,
-          "market": 0.18,
-          "directLow": 0.17
+          "market": 0.21,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.13,
-          "mid": 0.37,
+          "mid": 0.36,
           "high": 17.71,
-          "market": 0.34,
+          "market": 0.32,
           "directLow": null
         }
       }
@@ -1808,18 +1808,18 @@
       "numeroNormalizado": "79",
       "variantes": {
         "Normal": {
-          "low": 0.04,
+          "low": 0.03,
           "mid": 0.25,
           "high": 20.0,
           "market": 0.26,
-          "directLow": 0.14
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.13,
           "mid": 0.4,
           "high": 18.13,
-          "market": 0.39,
-          "directLow": 0.3
+          "market": 0.4,
+          "directLow": 0.39
         }
       }
     },
@@ -1833,13 +1833,13 @@
           "mid": 0.24,
           "high": 19.56,
           "market": 0.23,
-          "directLow": 0.1
+          "directLow": 0.11
         },
         "Reverse Holofoil": {
-          "low": 0.15,
-          "mid": 0.33,
+          "low": 0.14,
+          "mid": 0.35,
           "high": 70.0,
-          "market": 0.33,
+          "market": 0.36,
           "directLow": 0.28
         }
       }
@@ -1854,14 +1854,14 @@
           "mid": 0.32,
           "high": 16.97,
           "market": 0.31,
-          "directLow": 0.25
+          "directLow": null
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.2,
-          "directLow": 0.05
+          "market": 0.19,
+          "directLow": 0.06
         }
       }
     },
@@ -1874,14 +1874,14 @@
           "low": 0.02,
           "mid": 0.2,
           "high": 3.5,
-          "market": 0.21,
+          "market": 0.19,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 15.23,
-          "market": 0.32,
+          "market": 0.29,
           "directLow": 0.22
         }
       }
@@ -1893,17 +1893,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.2,
-          "mid": 0.66,
+          "mid": 0.68,
           "high": 21.5,
-          "market": 0.52,
-          "directLow": 0.52
+          "market": 0.54,
+          "directLow": 0.55
         },
         "Holofoil": {
           "low": 0.05,
-          "mid": 0.28,
+          "mid": 0.27,
           "high": 40.0,
-          "market": 0.27,
-          "directLow": 0.22
+          "market": 0.29,
+          "directLow": null
         }
       }
     },
@@ -1914,16 +1914,16 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.2,
+          "mid": 0.21,
           "high": 35.0,
-          "market": 0.2,
+          "market": 0.23,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.1,
           "mid": 0.3,
           "high": 15.26,
-          "market": 0.3,
+          "market": 0.31,
           "directLow": null
         }
       }
@@ -1935,16 +1935,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.31,
+          "mid": 0.3,
           "high": 40.0,
-          "market": 0.31,
-          "directLow": 0.24
+          "market": 0.28,
+          "directLow": null
         },
         "Normal": {
           "low": 0.02,
           "mid": 0.2,
           "high": 1.99,
-          "market": 0.2,
+          "market": 0.19,
           "directLow": 0.07
         }
       }
@@ -1963,9 +1963,9 @@
         },
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.31,
+          "mid": 0.32,
           "high": 15.26,
-          "market": 0.31,
+          "market": 0.32,
           "directLow": null
         }
       }
@@ -1977,17 +1977,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.04,
-          "mid": 0.3,
+          "mid": 0.31,
           "high": 50.0,
           "market": 0.31,
-          "directLow": 0.24
+          "directLow": 0.25
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.17,
-          "directLow": 0.05
+          "market": 0.19,
+          "directLow": null
         }
       }
     },
@@ -2000,14 +2000,14 @@
           "low": 0.05,
           "mid": 0.3,
           "high": 5.0,
-          "market": 0.31,
-          "directLow": 0.2
+          "market": 0.32,
+          "directLow": 0.22
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.19,
           "high": 18.5,
-          "market": 0.16,
+          "market": 0.17,
           "directLow": 0.05
         }
       }
@@ -2019,16 +2019,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.05,
-          "mid": 0.32,
+          "mid": 0.31,
           "high": 6.29,
-          "market": 0.33,
-          "directLow": 0.25
+          "market": 0.3,
+          "directLow": 0.28
         },
         "Normal": {
           "low": 0.03,
-          "mid": 0.21,
+          "mid": 0.2,
           "high": 19.56,
-          "market": 0.18,
+          "market": 0.16,
           "directLow": 0.08
         }
       }
@@ -2040,16 +2040,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.41,
+          "mid": 0.4,
           "high": 19.56,
-          "market": 0.38,
+          "market": 0.36,
           "directLow": null
         },
         "Normal": {
           "low": 0.04,
           "mid": 0.25,
           "high": 19.2,
-          "market": 0.27,
+          "market": 0.25,
           "directLow": null
         }
       }
@@ -2063,14 +2063,14 @@
           "low": 0.2,
           "mid": 0.54,
           "high": 60.0,
-          "market": 0.48,
+          "market": 0.52,
           "directLow": null
         },
         "Normal": {
           "low": 0.1,
-          "mid": 0.25,
+          "mid": 0.26,
           "high": 19.56,
-          "market": 0.27,
+          "market": 0.28,
           "directLow": null
         }
       }
@@ -2081,18 +2081,18 @@
       "numeroNormalizado": "94",
       "variantes": {
         "Holofoil": {
-          "low": 0.27,
+          "low": 1.25,
           "mid": 3.0,
           "high": 100.0,
-          "market": 2.63,
-          "directLow": 2.5
+          "market": 2.7,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 5.43,
           "mid": 9.27,
           "high": 96.95,
-          "market": 9.08,
-          "directLow": 9.0
+          "market": 9.18,
+          "directLow": 9.39
         }
       }
     },
@@ -2103,17 +2103,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.27,
-          "mid": 1.2,
+          "mid": 1.15,
           "high": 40.0,
-          "market": 1.0,
-          "directLow": 1.07
+          "market": 0.94,
+          "directLow": 1.0
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.24,
+          "mid": 0.25,
           "high": 20.0,
-          "market": 0.27,
-          "directLow": 0.05
+          "market": 0.25,
+          "directLow": 0.06
         }
       }
     },
@@ -2126,15 +2126,15 @@
           "low": 0.01,
           "mid": 0.19,
           "high": 19.56,
-          "market": 0.13,
+          "market": 0.15,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.08,
           "mid": 0.31,
           "high": 5.0,
-          "market": 0.32,
-          "directLow": 0.17
+          "market": 0.31,
+          "directLow": 0.19
         }
       }
     },
@@ -2144,18 +2144,18 @@
       "numeroNormalizado": "97",
       "variantes": {
         "Normal": {
-          "low": 0.03,
-          "mid": 0.22,
+          "low": 0.01,
+          "mid": 0.21,
           "high": 16.21,
           "market": 0.2,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.14,
-          "mid": 0.99,
+          "mid": 0.95,
           "high": 50.0,
-          "market": 0.72,
-          "directLow": 0.86
+          "market": 0.68,
+          "directLow": 0.71
         }
       }
     },
@@ -2166,16 +2166,16 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.21,
+          "mid": 0.2,
           "high": 1.99,
           "market": 0.2,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.32,
+          "mid": 0.34,
           "high": 15.24,
-          "market": 0.37,
+          "market": 0.38,
           "directLow": null
         }
       }
@@ -2187,17 +2187,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.39,
-          "mid": 0.99,
+          "mid": 0.96,
           "high": 10.79,
           "market": 0.79,
-          "directLow": 0.79
+          "directLow": 0.78
         },
         "Normal": {
           "low": 0.05,
           "mid": 0.21,
           "high": 3.54,
-          "market": 0.16,
-          "directLow": 0.05
+          "market": 0.18,
+          "directLow": null
         }
       }
     },
@@ -2210,14 +2210,14 @@
           "low": 0.01,
           "mid": 0.19,
           "high": 16.81,
-          "market": 0.17,
+          "market": 0.18,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.05,
           "mid": 0.28,
           "high": 20.0,
-          "market": 0.26,
+          "market": 0.25,
           "directLow": 0.23
         }
       }
@@ -2229,17 +2229,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.49,
-          "mid": 1.29,
+          "mid": 1.25,
           "high": 50.0,
-          "market": 1.05,
-          "directLow": 1.52
+          "market": 1.04,
+          "directLow": 1.05
         },
         "Holofoil": {
           "low": 0.01,
           "mid": 0.25,
           "high": 12.98,
           "market": 0.25,
-          "directLow": 0.11
+          "directLow": 0.12
         }
       }
     },
@@ -2252,12 +2252,12 @@
           "low": 0.08,
           "mid": 0.3,
           "high": 15.23,
-          "market": 0.3,
+          "market": 0.29,
           "directLow": 0.18
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.18,
+          "mid": 0.19,
           "high": 3.52,
           "market": 0.17,
           "directLow": 0.05
@@ -2271,17 +2271,17 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.21,
+          "mid": 0.22,
           "high": 17.87,
-          "market": 0.19,
+          "market": 0.21,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.25,
-          "mid": 1.0,
+          "mid": 0.99,
           "high": 6.21,
           "market": 0.85,
-          "directLow": 0.67
+          "directLow": 0.89
         }
       }
     },
@@ -2292,17 +2292,17 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 20.0,
-          "market": 0.24,
+          "market": 0.22,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.38,
+          "mid": 0.37,
           "high": 20.0,
-          "market": 0.38,
-          "directLow": 0.32
+          "market": 0.36,
+          "directLow": null
         }
       }
     },
@@ -2313,17 +2313,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.4,
-          "mid": 0.78,
+          "mid": 0.77,
           "high": 50.0,
-          "market": 0.62,
-          "directLow": 0.64
+          "market": 0.61,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.02,
-          "mid": 0.28,
+          "mid": 0.29,
           "high": 18.09,
-          "market": 0.28,
-          "directLow": 0.13
+          "market": 0.29,
+          "directLow": null
         }
       }
     },
@@ -2334,10 +2334,10 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.49,
-          "mid": 1.13,
+          "mid": 1.12,
           "high": 18.32,
-          "market": 1.02,
-          "directLow": 1.12
+          "market": 0.99,
+          "directLow": null
         },
         "Normal": {
           "low": 0.04,
@@ -2355,9 +2355,9 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 19.56,
-          "market": 0.25,
+          "market": 0.22,
           "directLow": 0.1
         },
         "Reverse Holofoil": {
@@ -2365,7 +2365,7 @@
           "mid": 0.96,
           "high": 50.0,
           "market": 0.76,
-          "directLow": 0.92
+          "directLow": 0.81
         }
       }
     },
@@ -2375,18 +2375,18 @@
       "numeroNormalizado": "108",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.04,
-          "mid": 0.35,
+          "low": 0.08,
+          "mid": 0.33,
           "high": 40.0,
-          "market": 0.35,
+          "market": 0.32,
           "directLow": 0.29
         },
         "Normal": {
-          "low": 0.04,
+          "low": 0.03,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.18,
-          "directLow": 0.05
+          "market": 0.2,
+          "directLow": null
         }
       }
     },
@@ -2399,14 +2399,14 @@
           "low": 0.1,
           "mid": 0.31,
           "high": 19.56,
-          "market": 0.3,
+          "market": 0.29,
           "directLow": 0.25
         },
         "Normal": {
           "low": 0.03,
           "mid": 0.22,
           "high": 19.56,
-          "market": 0.22,
+          "market": 0.2,
           "directLow": 0.05
         }
       }
@@ -2417,18 +2417,18 @@
       "numeroNormalizado": "110",
       "variantes": {
         "Holofoil": {
-          "low": 0.05,
+          "low": 0.04,
           "mid": 0.26,
           "high": 38.0,
-          "market": 0.23,
+          "market": 0.22,
           "directLow": 0.14
         },
         "Reverse Holofoil": {
           "low": 0.49,
           "mid": 1.0,
           "high": 40.0,
-          "market": 0.87,
-          "directLow": 0.79
+          "market": 0.85,
+          "directLow": 0.83
         }
       }
     },
@@ -2441,7 +2441,7 @@
           "low": 0.1,
           "mid": 0.28,
           "high": 4.25,
-          "market": 0.28,
+          "market": 0.27,
           "directLow": 0.19
         },
         "Normal": {
@@ -2460,16 +2460,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.39,
-          "mid": 1.2,
+          "mid": 1.21,
           "high": 16.34,
-          "market": 1.12,
-          "directLow": 1.01
+          "market": 1.08,
+          "directLow": null
         },
         "Normal": {
           "low": 0.03,
-          "mid": 0.24,
+          "mid": 0.25,
           "high": 4.99,
-          "market": 0.25,
+          "market": 0.26,
           "directLow": 0.08
         }
       }
@@ -2490,7 +2490,7 @@
           "low": 0.03,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.21,
+          "market": 0.18,
           "directLow": 0.05
         }
       }
@@ -2502,16 +2502,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.36,
-          "mid": 0.75,
+          "mid": 0.76,
           "high": 50.0,
-          "market": 0.68,
+          "market": 0.73,
           "directLow": null
         },
         "Holofoil": {
           "low": 0.08,
           "mid": 0.29,
           "high": 18.09,
-          "market": 0.26,
+          "market": 0.29,
           "directLow": null
         }
       }
@@ -2522,18 +2522,18 @@
       "numeroNormalizado": "122",
       "variantes": {
         "Holofoil": {
-          "low": 0.05,
-          "mid": 0.28,
-          "high": 18.5,
-          "market": 0.25,
-          "directLow": 0.13
+          "low": 0.04,
+          "mid": 0.27,
+          "high": 18.46,
+          "market": 0.26,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.27,
-          "mid": 0.77,
+          "mid": 0.78,
           "high": 50.0,
-          "market": 0.73,
-          "directLow": 0.88
+          "market": 0.75,
+          "directLow": 0.8
         }
       }
     },
@@ -2543,18 +2543,18 @@
       "numeroNormalizado": "123",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.25,
-          "mid": 1.63,
+          "low": 0.65,
+          "mid": 1.59,
           "high": 100.0,
-          "market": 1.32,
-          "directLow": 1.76
+          "market": 1.22,
+          "directLow": 1.3
         },
         "Normal": {
           "low": 0.02,
-          "mid": 0.23,
+          "mid": 0.24,
           "high": 19.56,
-          "market": 0.2,
-          "directLow": 0.14
+          "market": 0.22,
+          "directLow": null
         }
       }
     },
@@ -2565,9 +2565,9 @@
       "variantes": {
         "Holofoil": {
           "low": 0.6,
-          "mid": 1.25,
+          "mid": 1.24,
           "high": 19.99,
-          "market": 0.96,
+          "market": 0.99,
           "directLow": 1.57
         }
       }
@@ -2580,16 +2580,16 @@
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
-          "high": 16.77,
-          "market": 0.2,
+          "high": 16.73,
+          "market": 0.19,
           "directLow": 0.09
         },
         "Reverse Holofoil": {
           "low": 0.25,
-          "mid": 0.55,
+          "mid": 0.53,
           "high": 15.64,
-          "market": 0.44,
-          "directLow": 0.44
+          "market": 0.41,
+          "directLow": 0.42
         }
       }
     },
@@ -2602,15 +2602,15 @@
           "low": 0.01,
           "mid": 0.25,
           "high": 20.0,
-          "market": 0.26,
-          "directLow": 0.05
+          "market": 0.25,
+          "directLow": 0.07
         },
         "Reverse Holofoil": {
           "low": 0.5,
           "mid": 1.08,
           "high": 50.0,
           "market": 0.96,
-          "directLow": 1.05
+          "directLow": 0.95
         }
       }
     },
@@ -2621,17 +2621,17 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.2,
+          "mid": 0.22,
           "high": 17.05,
-          "market": 0.21,
-          "directLow": 0.01
+          "market": 0.23,
+          "directLow": 0.08
         },
         "Reverse Holofoil": {
           "low": 0.44,
-          "mid": 0.87,
-          "high": 13.6,
-          "market": 0.66,
-          "directLow": 0.8
+          "mid": 0.88,
+          "high": 13.58,
+          "market": 0.72,
+          "directLow": 0.65
         }
       }
     },
@@ -2642,17 +2642,17 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.2,
+          "mid": 0.21,
           "high": 19.56,
-          "market": 0.21,
+          "market": 0.2,
           "directLow": 0.08
         },
         "Reverse Holofoil": {
-          "low": 0.25,
-          "mid": 0.85,
+          "low": 0.24,
+          "mid": 0.83,
           "high": 50.0,
-          "market": 0.65,
-          "directLow": 0.58
+          "market": 0.63,
+          "directLow": null
         }
       }
     },
@@ -2663,17 +2663,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.37,
+          "mid": 0.39,
           "high": 15.27,
-          "market": 0.41,
-          "directLow": 0.3
+          "market": 0.4,
+          "directLow": null
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.24,
           "high": 19.56,
-          "market": 0.26,
-          "directLow": 0.09
+          "market": 0.22,
+          "directLow": 0.1
         }
       }
     },
@@ -2686,15 +2686,15 @@
           "low": 0.5,
           "mid": 1.5,
           "high": 50.0,
-          "market": 1.36,
-          "directLow": 1.5
+          "market": 1.32,
+          "directLow": 1.49
         },
         "Holofoil": {
           "low": 0.05,
-          "mid": 0.35,
+          "mid": 0.36,
           "high": 100.0,
-          "market": 0.34,
-          "directLow": 0.31
+          "market": 0.35,
+          "directLow": 0.24
         }
       }
     },
@@ -2705,17 +2705,17 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.24,
+          "mid": 0.25,
           "high": 20.0,
-          "market": 0.25,
+          "market": 0.26,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 1.0,
-          "mid": 1.73,
+          "mid": 1.72,
           "high": 12.84,
-          "market": 1.58,
-          "directLow": 2.1
+          "market": 1.51,
+          "directLow": 1.55
         }
       }
     },
@@ -2725,11 +2725,11 @@
       "numeroNormalizado": "132",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.75,
-          "mid": 1.5,
+          "low": 0.79,
+          "mid": 1.49,
           "high": 85.0,
-          "market": 1.16,
-          "directLow": 1.31
+          "market": 1.18,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.15,
@@ -2747,16 +2747,16 @@
       "variantes": {
         "Normal": {
           "low": 0.02,
-          "mid": 0.26,
+          "mid": 0.28,
           "high": 20.0,
           "market": 0.28,
-          "directLow": 0.19
+          "directLow": 0.18
         },
         "Reverse Holofoil": {
           "low": 0.1,
           "mid": 0.49,
           "high": 19.04,
-          "market": 0.49,
+          "market": 0.5,
           "directLow": 0.49
         }
       }
@@ -2768,16 +2768,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.38,
-          "mid": 1.7,
+          "mid": 1.78,
           "high": 37.63,
-          "market": 1.7,
-          "directLow": 1.71
+          "market": 1.63,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.1,
           "mid": 0.42,
           "high": 46.0,
-          "market": 0.4,
+          "market": 0.35,
           "directLow": null
         }
       }
@@ -2788,17 +2788,17 @@
       "numeroNormalizado": "135",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.99,
-          "mid": 1.75,
+          "low": 0.98,
+          "mid": 1.74,
           "high": 23.91,
-          "market": 1.51,
-          "directLow": 1.52
+          "market": 1.43,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.1,
-          "mid": 0.35,
+          "mid": 0.34,
           "high": 15.28,
-          "market": 0.28,
+          "market": 0.29,
           "directLow": null
         }
       }
@@ -2810,17 +2810,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.7,
-          "mid": 1.4,
+          "mid": 1.39,
           "high": 19.12,
-          "market": 1.13,
-          "directLow": 1.29
+          "market": 1.12,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.1,
-          "mid": 0.35,
+          "mid": 0.37,
           "high": 80.0,
-          "market": 0.34,
-          "directLow": 0.3
+          "market": 0.37,
+          "directLow": 0.24
         }
       }
     },
@@ -2833,14 +2833,14 @@
           "low": 0.03,
           "mid": 0.2,
           "high": 17.37,
-          "market": 0.18,
+          "market": 0.15,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
           "low": 0.05,
           "mid": 0.31,
-          "high": 17.71,
-          "market": 0.31,
+          "high": 17.67,
+          "market": 0.3,
           "directLow": 0.05
         }
       }
@@ -2852,16 +2852,16 @@
       "variantes": {
         "Normal": {
           "low": 0.03,
-          "mid": 0.21,
+          "mid": 0.22,
           "high": 20.0,
           "market": 0.2,
-          "directLow": 0.13
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 0.46,
-          "mid": 1.19,
+          "mid": 1.17,
           "high": 16.03,
-          "market": 1.04,
+          "market": 1.02,
           "directLow": null
         }
       }
@@ -2876,11 +2876,11 @@
           "mid": 0.98,
           "high": 65.0,
           "market": 0.89,
-          "directLow": 0.99
+          "directLow": 0.8
         },
         "Holofoil": {
           "low": 0.01,
-          "mid": 0.31,
+          "mid": 0.3,
           "high": 60.0,
           "market": 0.33,
           "directLow": null
@@ -2894,17 +2894,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.54,
-          "mid": 1.25,
+          "mid": 1.13,
           "high": 18.52,
-          "market": 0.76,
-          "directLow": 0.8
+          "market": 0.79,
+          "directLow": 0.74
         },
         "Normal": {
           "low": 0.02,
-          "mid": 0.21,
+          "mid": 0.23,
           "high": 20.0,
-          "market": 0.21,
-          "directLow": 0.14
+          "market": 0.24,
+          "directLow": null
         }
       }
     },
@@ -2917,15 +2917,15 @@
           "low": 0.39,
           "mid": 1.2,
           "high": 19.2,
-          "market": 0.97,
-          "directLow": 1.18
+          "market": 1.02,
+          "directLow": 0.98
         },
         "Holofoil": {
           "low": 0.05,
-          "mid": 0.31,
-          "high": 16.29,
-          "market": 0.33,
-          "directLow": 0.18
+          "mid": 0.32,
+          "high": 16.27,
+          "market": 0.37,
+          "directLow": null
         }
       }
     },
@@ -2936,16 +2936,16 @@
       "variantes": {
         "Holofoil": {
           "low": 0.1,
-          "mid": 0.36,
+          "mid": 0.37,
           "high": 15.3,
-          "market": 0.32,
-          "directLow": 0.34
+          "market": 0.33,
+          "directLow": null
         },
         "Reverse Holofoil": {
-          "low": 0.35,
-          "mid": 1.09,
+          "low": 0.34,
+          "mid": 1.08,
           "high": 19.99,
-          "market": 0.88,
+          "market": 0.89,
           "directLow": null
         }
       }
@@ -2957,17 +2957,17 @@
       "variantes": {
         "Normal": {
           "low": 0.08,
-          "mid": 0.29,
+          "mid": 0.3,
           "high": 19.26,
-          "market": 0.26,
+          "market": 0.3,
           "directLow": null
         },
         "Reverse Holofoil": {
           "low": 1.81,
-          "mid": 4.12,
-          "high": 98.82,
-          "market": 4.12,
-          "directLow": 2.99
+          "mid": 4.21,
+          "high": 96.89,
+          "market": 4.01,
+          "directLow": 2.66
         }
       }
     },
@@ -2978,17 +2978,17 @@
       "variantes": {
         "Holofoil": {
           "low": 0.1,
-          "mid": 0.35,
+          "mid": 0.34,
           "high": 15.55,
-          "market": 0.34,
-          "directLow": 0.31
+          "market": 0.32,
+          "directLow": null
         },
         "Reverse Holofoil": {
-          "low": 0.25,
+          "low": 0.34,
           "mid": 0.99,
-          "high": 12.26,
-          "market": 0.82,
-          "directLow": 0.95
+          "high": 12.24,
+          "market": 0.79,
+          "directLow": null
         }
       }
     },
@@ -2999,10 +2999,10 @@
       "variantes": {
         "Holofoil": {
           "low": 0.25,
-          "mid": 1.64,
+          "mid": 1.68,
           "high": 16.0,
-          "market": 1.44,
-          "directLow": 2.0
+          "market": 1.57,
+          "directLow": 3.97
         }
       }
     },
@@ -3013,17 +3013,17 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.25,
-          "mid": 1.14,
+          "mid": 1.16,
           "high": 100.0,
-          "market": 1.05,
-          "directLow": 1.19
+          "market": 1.08,
+          "directLow": 0.98
         },
         "Holofoil": {
-          "low": 0.1,
-          "mid": 0.32,
-          "high": 16.91,
-          "market": 0.3,
-          "directLow": 0.23
+          "low": 0.11,
+          "mid": 0.33,
+          "high": 16.89,
+          "market": 0.31,
+          "directLow": 0.24
         }
       }
     },
@@ -3041,9 +3041,9 @@
         },
         "Reverse Holofoil": {
           "low": 0.01,
-          "mid": 0.38,
+          "mid": 0.39,
           "high": 16.37,
-          "market": 0.37,
+          "market": 0.4,
           "directLow": null
         }
       }
@@ -3055,16 +3055,16 @@
       "variantes": {
         "Normal": {
           "low": 0.04,
-          "mid": 0.27,
+          "mid": 0.26,
           "high": 3.53,
-          "market": 0.27,
-          "directLow": 0.24
+          "market": 0.26,
+          "directLow": 0.23
         },
         "Reverse Holofoil": {
           "low": 0.75,
-          "mid": 2.2,
+          "mid": 2.09,
           "high": 96.95,
-          "market": 1.98,
+          "market": 1.63,
           "directLow": 2.12
         }
       }
@@ -3076,17 +3076,17 @@
       "variantes": {
         "Holofoil": {
           "low": 0.5,
-          "mid": 1.44,
+          "mid": 1.42,
           "high": 16.0,
-          "market": 1.23,
-          "directLow": 1.25
+          "market": 1.27,
+          "directLow": null
         },
         "Reverse Holofoil": {
           "low": 1.25,
-          "mid": 2.99,
-          "high": 24.71,
-          "market": 3.33,
-          "directLow": 2.14
+          "mid": 3.05,
+          "high": 24.69,
+          "market": 3.13,
+          "directLow": 3.77
         }
       }
     },
@@ -3097,16 +3097,16 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 1.99,
-          "mid": 3.81,
+          "mid": 3.88,
           "high": 96.95,
-          "market": 3.4,
-          "directLow": 4.49
+          "market": 3.52,
+          "directLow": null
         },
         "Holofoil": {
           "low": 0.69,
-          "mid": 2.24,
+          "mid": 2.17,
           "high": 348.0,
-          "market": 2.07,
+          "market": 1.81,
           "directLow": null
         }
       }
@@ -3121,13 +3121,13 @@
           "mid": 0.24,
           "high": 20.0,
           "market": 0.21,
-          "directLow": 0.1
+          "directLow": 0.11
         },
         "Reverse Holofoil": {
           "low": 0.1,
           "mid": 0.75,
           "high": 55.59,
-          "market": 0.57,
+          "market": 0.63,
           "directLow": 0.58
         }
       }
@@ -3139,13 +3139,13 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.1,
-          "mid": 0.85,
-          "high": 7971.12,
-          "market": 0.72,
+          "mid": 0.84,
+          "high": 7971.08,
+          "market": 0.69,
           "directLow": 0.7
         },
         "Normal": {
-          "low": 0.03,
+          "low": 0.04,
           "mid": 0.23,
           "high": 40.0,
           "market": 0.18,
@@ -3162,15 +3162,15 @@
           "low": 0.39,
           "mid": 0.69,
           "high": 25.0,
-          "market": 0.58,
-          "directLow": 0.55
+          "market": 0.59,
+          "directLow": null
         },
         "Normal": {
           "low": 0.03,
           "mid": 0.25,
           "high": 18.72,
           "market": 0.26,
-          "directLow": 0.19
+          "directLow": 0.2
         }
       }
     },
@@ -3183,14 +3183,14 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 1.99,
-          "market": 0.18,
-          "directLow": 0.09
+          "market": 0.19,
+          "directLow": 0.1
         },
         "Reverse Holofoil": {
           "low": 0.24,
-          "mid": 0.56,
+          "mid": 0.55,
           "high": 5000.32,
-          "market": 0.46,
+          "market": 0.43,
           "directLow": 0.3
         }
       }
@@ -3202,7 +3202,7 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.27,
-          "mid": 0.51,
+          "mid": 0.5,
           "high": 12.0,
           "market": 0.44,
           "directLow": 0.42
@@ -3210,8 +3210,8 @@
         "Normal": {
           "low": 0.03,
           "mid": 0.2,
-          "high": 13.56,
-          "market": 0.17,
+          "high": 13.52,
+          "market": 0.16,
           "directLow": 0.05
         }
       }
@@ -3222,7 +3222,7 @@
       "numeroNormalizado": "157",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.2,
+          "low": 0.4,
           "mid": 0.58,
           "high": 25.0,
           "market": 0.5,
@@ -3232,7 +3232,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.2,
+          "market": 0.19,
           "directLow": 0.09
         }
       }
@@ -3243,17 +3243,17 @@
       "numeroNormalizado": "158",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.24,
-          "mid": 0.57,
+          "low": 0.3,
+          "mid": 0.56,
           "high": 19.18,
-          "market": 0.48,
+          "market": 0.5,
           "directLow": null
         },
         "Normal": {
           "low": 0.01,
           "mid": 0.2,
           "high": 19.56,
-          "market": 0.19,
+          "market": 0.17,
           "directLow": 0.05
         }
       }
@@ -3264,10 +3264,10 @@
       "numeroNormalizado": "159",
       "variantes": {
         "Reverse Holofoil": {
-          "low": 0.38,
-          "mid": 0.68,
+          "low": 0.35,
+          "mid": 0.69,
           "high": 25.0,
-          "market": 0.55,
+          "market": 0.53,
           "directLow": 0.5
         },
         "Normal": {
@@ -3288,7 +3288,7 @@
           "low": 0.01,
           "mid": 0.25,
           "high": 15.57,
-          "market": 0.24,
+          "market": 0.25,
           "directLow": 0.09
         },
         "Reverse Holofoil": {
@@ -3306,18 +3306,18 @@
       "numeroNormalizado": "161",
       "variantes": {
         "Normal": {
-          "low": 0.02,
+          "low": 0.04,
           "mid": 0.23,
           "high": 18.03,
-          "market": 0.21,
+          "market": 0.2,
           "directLow": 0.09
         },
         "Reverse Holofoil": {
-          "low": 0.41,
-          "mid": 0.8,
+          "low": 0.4,
+          "mid": 0.79,
           "high": 25.0,
-          "market": 0.59,
-          "directLow": 0.75
+          "market": 0.6,
+          "directLow": 0.61
         }
       }
     },
@@ -3329,16 +3329,16 @@
         "Normal": {
           "low": 0.05,
           "mid": 0.25,
-          "high": 16.47,
-          "market": 0.25,
-          "directLow": 0.05
+          "high": 16.43,
+          "market": 0.24,
+          "directLow": 0.19
         },
         "Reverse Holofoil": {
           "low": 0.2,
-          "mid": 0.79,
+          "mid": 0.78,
           "high": 16.02,
           "market": 0.63,
-          "directLow": 0.44
+          "directLow": 0.45
         }
       }
     },
@@ -3348,15 +3348,15 @@
       "numeroNormalizado": "163",
       "variantes": {
         "Normal": {
-          "low": 0.01,
+          "low": 0.02,
           "mid": 0.22,
           "high": 16.51,
-          "market": 0.23,
-          "directLow": 0.09
+          "market": 0.21,
+          "directLow": 0.1
         },
         "Reverse Holofoil": {
           "low": 0.25,
-          "mid": 0.59,
+          "mid": 0.58,
           "high": 17.69,
           "market": 0.5,
           "directLow": 0.5
@@ -3370,17 +3370,17 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.25,
+          "mid": 0.26,
           "high": 16.03,
-          "market": 0.23,
-          "directLow": 0.19
+          "market": 0.25,
+          "directLow": 0.2
         },
         "Reverse Holofoil": {
           "low": 0.3,
-          "mid": 0.6,
+          "mid": 0.59,
           "high": 17.13,
-          "market": 0.52,
-          "directLow": 0.51
+          "market": 0.49,
+          "directLow": null
         }
       }
     },
@@ -3393,12 +3393,12 @@
           "low": 0.01,
           "mid": 0.23,
           "high": 19.56,
-          "market": 0.22,
-          "directLow": 0.09
+          "market": 0.2,
+          "directLow": 0.1
         },
         "Reverse Holofoil": {
           "low": 0.33,
-          "mid": 0.71,
+          "mid": 0.7,
           "high": 96.83,
           "market": 0.59,
           "directLow": 0.6
@@ -3412,10 +3412,10 @@
       "variantes": {
         "Holofoil": {
           "low": 46.13,
-          "mid": 66.84,
+          "mid": 65.16,
           "high": 225.0,
-          "market": 58.05,
-          "directLow": 74.92
+          "market": 56.49,
+          "directLow": 74.31
         }
       }
     },
@@ -3426,10 +3426,10 @@
       "variantes": {
         "Holofoil": {
           "low": 32.0,
-          "mid": 42.0,
+          "mid": 40.81,
           "high": 453.18,
-          "market": 39.39,
-          "directLow": 48.24
+          "market": 37.7,
+          "directLow": 51.5
         }
       }
     },
@@ -3442,8 +3442,8 @@
           "low": 6.0,
           "mid": 9.52,
           "high": 138.08,
-          "market": 8.13,
-          "directLow": 10.68
+          "market": 8.12,
+          "directLow": 9.99
         }
       }
     },
@@ -3453,11 +3453,11 @@
       "numeroNormalizado": "185",
       "variantes": {
         "Holofoil": {
-          "low": 4.25,
-          "mid": 6.74,
+          "low": 4.09,
+          "mid": 6.75,
           "high": 139.8,
-          "market": 5.8,
-          "directLow": 7.98
+          "market": 5.97,
+          "directLow": 7.97
         }
       }
     },
@@ -3467,11 +3467,11 @@
       "numeroNormalizado": "184",
       "variantes": {
         "Holofoil": {
-          "low": 14.31,
-          "mid": 19.66,
+          "low": 13.69,
+          "mid": 19.75,
           "high": 1000.0,
-          "market": 17.63,
-          "directLow": 22.96
+          "market": 18.0,
+          "directLow": 24.97
         }
       }
     },
@@ -3481,11 +3481,11 @@
       "numeroNormalizado": "172",
       "variantes": {
         "Holofoil": {
-          "low": 13.8,
-          "mid": 17.66,
+          "low": 13.21,
+          "mid": 17.84,
           "high": 1000.0,
-          "market": 16.5,
-          "directLow": 15.51
+          "market": 16.7,
+          "directLow": 22.69
         }
       }
     },
@@ -3495,11 +3495,11 @@
       "numeroNormalizado": "183",
       "variantes": {
         "Holofoil": {
-          "low": 26.91,
-          "mid": 35.92,
+          "low": 25.75,
+          "mid": 35.93,
           "high": 250.0,
-          "market": 29.86,
-          "directLow": 31.64
+          "market": 30.51,
+          "directLow": 35.16
         }
       }
     },
@@ -3512,8 +3512,8 @@
           "low": 43.99,
           "mid": 56.0,
           "high": 4321.0,
-          "market": 48.73,
-          "directLow": 55.24
+          "market": 50.06,
+          "directLow": 74.12
         }
       }
     },
@@ -3526,8 +3526,8 @@
           "low": 32.0,
           "mid": 39.64,
           "high": 1700.0,
-          "market": 35.63,
-          "directLow": 40.25
+          "market": 35.85,
+          "directLow": 40.97
         }
       }
     },
@@ -3538,7 +3538,7 @@
       "variantes": {
         "Holofoil": {
           "low": 2.99,
-          "mid": 6.56,
+          "mid": 6.57,
           "high": 100.0,
           "market": 5.48,
           "directLow": 5.45
@@ -3552,9 +3552,9 @@
       "variantes": {
         "Holofoil": {
           "low": 3.5,
-          "mid": 5.69,
+          "mid": 5.68,
           "high": 96.95,
-          "market": 4.89,
+          "market": 5.05,
           "directLow": 6.69
         }
       }
@@ -3566,9 +3566,9 @@
       "variantes": {
         "Holofoil": {
           "low": 3.75,
-          "mid": 6.29,
+          "mid": 6.28,
           "high": 100.0,
-          "market": 5.68,
+          "market": 5.66,
           "directLow": 4.79
         }
       }
@@ -3579,10 +3579,10 @@
       "numeroNormalizado": "177",
       "variantes": {
         "Holofoil": {
-          "low": 14.98,
-          "mid": 19.99,
+          "low": 14.15,
+          "mid": 19.98,
           "high": 250.0,
-          "market": 17.01,
+          "market": 16.99,
           "directLow": 15.49
         }
       }
@@ -3594,10 +3594,10 @@
       "variantes": {
         "Holofoil": {
           "low": 23.74,
-          "mid": 35.97,
+          "mid": 35.95,
           "high": 357.98,
-          "market": 31.76,
-          "directLow": 33.28
+          "market": 31.53,
+          "directLow": 38.25
         }
       }
     },
@@ -3608,9 +3608,9 @@
       "variantes": {
         "Holofoil": {
           "low": 9.99,
-          "mid": 14.57,
+          "mid": 14.51,
           "high": 109.07,
-          "market": 13.95,
+          "market": 14.05,
           "directLow": 29.49
         }
       }
@@ -3621,10 +3621,10 @@
       "numeroNormalizado": "174",
       "variantes": {
         "Holofoil": {
-          "low": 12.69,
-          "mid": 17.8,
+          "low": 13.0,
+          "mid": 17.47,
           "high": 197.55,
-          "market": 16.91,
+          "market": 15.88,
           "directLow": 19.99
         }
       }
@@ -3635,10 +3635,10 @@
       "numeroNormalizado": "186",
       "variantes": {
         "Holofoil": {
-          "low": 9.0,
-          "mid": 13.38,
+          "low": 9.08,
+          "mid": 13.26,
           "high": 178.6,
-          "market": 11.67,
+          "market": 11.56,
           "directLow": 14.99
         }
       }
@@ -3649,10 +3649,10 @@
       "numeroNormalizado": "180",
       "variantes": {
         "Holofoil": {
-          "low": 6.43,
-          "mid": 13.28,
+          "low": 8.89,
+          "mid": 13.17,
           "high": 155.07,
-          "market": 12.84,
+          "market": 12.41,
           "directLow": 15.25
         }
       }
@@ -3664,14 +3664,14 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.15,
-          "mid": 0.72,
+          "mid": 0.77,
           "high": 75.0,
-          "market": 0.73,
+          "market": 0.79,
           "directLow": 0.44
         },
         "Normal": {
           "low": 0.05,
-          "mid": 0.31,
+          "mid": 0.3,
           "high": 19.56,
           "market": 0.3,
           "directLow": 0.27
@@ -3684,11 +3684,11 @@
       "numeroNormalizado": "176",
       "variantes": {
         "Holofoil": {
-          "low": 29.36,
-          "mid": 38.03,
+          "low": 28.65,
+          "mid": 38.62,
           "high": 356.15,
-          "market": 35.26,
-          "directLow": 42.25
+          "market": 36.23,
+          "directLow": 43.99
         }
       }
     },
@@ -3698,11 +3698,11 @@
       "numeroNormalizado": "175",
       "variantes": {
         "Holofoil": {
-          "low": 43.0,
-          "mid": 57.47,
+          "low": 43.49,
+          "mid": 57.4,
           "high": 5000.0,
-          "market": 51.01,
-          "directLow": 60.25
+          "market": 51.61,
+          "directLow": 89.99
         }
       }
     },
@@ -3713,10 +3713,10 @@
       "variantes": {
         "Holofoil": {
           "low": 9.52,
-          "mid": 13.4,
+          "mid": 13.57,
           "high": 140.34,
-          "market": 11.87,
-          "directLow": 14.7
+          "market": 12.09,
+          "directLow": 15.22
         }
       }
     },
@@ -3726,10 +3726,10 @@
       "numeroNormalizado": "182",
       "variantes": {
         "Holofoil": {
-          "low": 8.3,
+          "low": 8.87,
           "mid": 13.0,
           "high": 142.49,
-          "market": 10.27,
+          "market": 10.51,
           "directLow": 12.85
         }
       }
@@ -3741,10 +3741,10 @@
       "variantes": {
         "Holofoil": {
           "low": 35.09,
-          "mid": 51.63,
+          "mid": 51.22,
           "high": 320.0,
-          "market": 46.05,
-          "directLow": 50.18
+          "market": 45.28,
+          "directLow": 53.99
         }
       }
     },
@@ -3754,11 +3754,11 @@
       "numeroNormalizado": "187",
       "variantes": {
         "Holofoil": {
-          "low": 4.99,
-          "mid": 8.07,
+          "low": 5.0,
+          "mid": 8.47,
           "high": 100.0,
-          "market": 8.15,
-          "directLow": 10.97
+          "market": 8.47,
+          "directLow": 13.98
         }
       }
     },
@@ -3769,9 +3769,9 @@
       "variantes": {
         "Holofoil": {
           "low": 6.99,
-          "mid": 10.6,
+          "mid": 10.64,
           "high": 100.0,
-          "market": 9.67,
+          "market": 9.64,
           "directLow": 12.25
         }
       }
@@ -3783,10 +3783,10 @@
       "variantes": {
         "Holofoil": {
           "low": 1.22,
-          "mid": 2.63,
+          "mid": 2.65,
           "high": 44.5,
-          "market": 2.3,
-          "directLow": 2.11
+          "market": 2.26,
+          "directLow": 3.2
         }
       }
     },
@@ -3799,7 +3799,7 @@
           "low": 0.95,
           "mid": 2.9,
           "high": 75.0,
-          "market": 2.24,
+          "market": 2.26,
           "directLow": 2.99
         }
       }
@@ -3811,10 +3811,10 @@
       "variantes": {
         "Holofoil": {
           "low": 2.0,
-          "mid": 3.99,
-          "high": 40.9,
-          "market": 3.15,
-          "directLow": 2.5
+          "mid": 3.9,
+          "high": 40.86,
+          "market": 3.14,
+          "directLow": 2.67
         }
       }
     },
@@ -3824,10 +3824,10 @@
       "numeroNormalizado": "198",
       "variantes": {
         "Holofoil": {
-          "low": 71.87,
-          "mid": 95.05,
+          "low": 58.91,
+          "mid": 95.15,
           "high": 1232.43,
-          "market": 85.2,
+          "market": 83.41,
           "directLow": 95.25
         }
       }
@@ -3838,11 +3838,11 @@
       "numeroNormalizado": "199",
       "variantes": {
         "Holofoil": {
-          "low": 229.0,
+          "low": 235.0,
           "mid": 337.5,
           "high": 10000.0,
-          "market": 298.81,
-          "directLow": 244.99
+          "market": 299.91,
+          "directLow": 264.55
         }
       }
     },
@@ -3852,10 +3852,10 @@
       "numeroNormalizado": "200",
       "variantes": {
         "Holofoil": {
-          "low": 90.93,
-          "mid": 120.0,
+          "low": 90.0,
+          "mid": 123.02,
           "high": 20000.0,
-          "market": 102.46,
+          "market": 104.22,
           "directLow": null
         }
       }
@@ -3867,9 +3867,9 @@
       "variantes": {
         "Holofoil": {
           "low": 43.21,
-          "mid": 62.56,
+          "mid": 62.87,
           "high": 694.31,
-          "market": 49.91,
+          "market": 50.35,
           "directLow": 60.24
         }
       }
@@ -3880,10 +3880,10 @@
       "numeroNormalizado": "202",
       "variantes": {
         "Holofoil": {
-          "low": 61.0,
-          "mid": 82.5,
+          "low": 60.2,
+          "mid": 82.47,
           "high": 304.99,
-          "market": 72.16,
+          "market": 71.88,
           "directLow": 77.94
         }
       }
@@ -3895,10 +3895,10 @@
       "variantes": {
         "Holofoil": {
           "low": 11.0,
-          "mid": 15.21,
+          "mid": 15.16,
           "high": 180.0,
-          "market": 13.49,
-          "directLow": 17.38
+          "market": 13.28,
+          "directLow": 14.09
         }
       }
     },
@@ -3909,10 +3909,10 @@
       "variantes": {
         "Holofoil": {
           "low": 11.34,
-          "mid": 15.14,
+          "mid": 15.0,
           "high": 205.72,
-          "market": 13.99,
-          "directLow": 19.2
+          "market": 13.65,
+          "directLow": 19.1
         }
       }
     },
@@ -3922,11 +3922,11 @@
       "numeroNormalizado": "205",
       "variantes": {
         "Holofoil": {
-          "low": 19.27,
-          "mid": 27.55,
+          "low": 19.57,
+          "mid": 27.0,
           "high": 129.99,
-          "market": 24.93,
-          "directLow": 30.25
+          "market": 24.02,
+          "directLow": 42.16
         }
       }
     },
@@ -3937,10 +3937,10 @@
       "variantes": {
         "Holofoil": {
           "low": 1.0,
-          "mid": 2.9,
+          "mid": 2.89,
           "high": 21.99,
-          "market": 2.41,
-          "directLow": 3.19
+          "market": 2.35,
+          "directLow": 3.06
         }
       }
     },
@@ -3951,10 +3951,10 @@
       "variantes": {
         "Holofoil": {
           "low": 1.0,
-          "mid": 4.59,
+          "mid": 4.5,
           "high": 56.42,
-          "market": 3.97,
-          "directLow": 3.78
+          "market": 3.88,
+          "directLow": 8.98
         }
       }
     },
@@ -3964,10 +3964,10 @@
       "numeroNormalizado": "196",
       "variantes": {
         "Holofoil": {
-          "low": 4.9,
-          "mid": 7.12,
+          "low": 4.01,
+          "mid": 7.09,
           "high": 160.0,
-          "market": 6.55,
+          "market": 6.51,
           "directLow": 5.56
         }
       }
