@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XYD",
   "tcgplayerGroupId": 23961,
-  "actualizado": "2026-12-14T09:44:22Z",
+  "actualizado": "2026-12-15T15:41:39Z",
   "cartas": [
     {
       "productId": 605175,
@@ -53,7 +53,7 @@
         "Normal": {
           "low": 0.5,
           "mid": 0.5,
-          "high": 1.99,
+          "high": 1.0,
           "market": null,
           "directLow": null
         }
@@ -186,6 +186,20 @@
       }
     },
     {
+      "productId": 605188,
+      "numero": "018/018",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 1.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 605189,
       "numero": "001/018",
       "numeroNormalizado": "1",
@@ -206,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 0.79,
-          "mid": 0.8,
+          "mid": 0.9,
           "high": 3.0,
           "market": 0.8,
           "directLow": null

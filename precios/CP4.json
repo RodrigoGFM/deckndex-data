@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "CP4",
   "tcgplayerGroupId": 23972,
-  "actualizado": "2026-12-14T09:42:25Z",
+  "actualizado": "2026-12-15T15:39:40Z",
   "cartas": [
     {
       "productId": 605498,
@@ -80,8 +80,8 @@
       "variantes": {
         "Holofoil": {
           "low": 14.28,
-          "mid": 14.28,
-          "high": 14.28,
+          "mid": 14.64,
+          "high": 15.0,
           "market": 12.42,
           "directLow": null
         }
@@ -570,8 +570,8 @@
       "variantes": {
         "Normal": {
           "low": 16.99,
-          "mid": 20.52,
-          "high": 999.0,
+          "mid": 19.55,
+          "high": 23.54,
           "market": 18.0,
           "directLow": null
         }
@@ -586,7 +586,7 @@
           "low": 3.99,
           "mid": 5.72,
           "high": 8.99,
-          "market": 3.8,
+          "market": 3.6,
           "directLow": null
         }
       }
@@ -654,7 +654,7 @@
       "variantes": {
         "Holofoil": {
           "low": 14.99,
-          "mid": 29.99,
+          "mid": 22.5,
           "high": 33.0,
           "market": 14.09,
           "directLow": null
@@ -681,8 +681,8 @@
       "numeroNormalizado": "52",
       "variantes": {
         "Normal": {
-          "low": 150.0,
-          "mid": 150.0,
+          "low": 100.0,
+          "mid": 125.0,
           "high": 150.0,
           "market": null,
           "directLow": null
@@ -906,9 +906,9 @@
       "variantes": {
         "Normal": {
           "low": 15.15,
-          "mid": 40.0,
-          "high": 41.59,
-          "market": 37.03,
+          "mid": 27.58,
+          "high": 40.0,
+          "market": 37.94,
           "directLow": null
         }
       }
@@ -1073,7 +1073,7 @@
       "numeroNormalizado": "82",
       "variantes": {
         "Normal": {
-          "low": 2.26,
+          "low": 2.71,
           "mid": 4.49,
           "high": 5.53,
           "market": null,
@@ -1157,7 +1157,7 @@
       "numeroNormalizado": "89",
       "variantes": {
         "Normal": {
-          "low": 6.32,
+          "low": 6.26,
           "mid": 8.95,
           "high": 15.0,
           "market": 8.95,
@@ -1255,24 +1255,10 @@
       "numeroNormalizado": "96",
       "variantes": {
         "Holofoil": {
-          "low": 97.69,
-          "mid": 97.69,
+          "low": 97.19,
+          "mid": 97.44,
           "high": 97.69,
           "market": 12.35,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 605595,
-      "numero": "098/131",
-      "numeroNormalizado": "98",
-      "variantes": {
-        "Holofoil": {
-          "low": 7.0,
-          "mid": 7.0,
-          "high": 7.0,
-          "market": 7.0,
           "directLow": null
         }
       }
@@ -1441,6 +1427,20 @@
           "mid": 8.73,
           "high": 9.19,
           "market": 5.62,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605617,
+      "numero": "120/131",
+      "numeroNormalizado": "120",
+      "variantes": {
+        "Normal": {
+          "low": 4.0,
+          "mid": 4.0,
+          "high": 4.0,
+          "market": 4.0,
           "directLow": null
         }
       }

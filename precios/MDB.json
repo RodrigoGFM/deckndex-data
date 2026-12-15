@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "MDB",
   "tcgplayerGroupId": 23940,
-  "actualizado": "2026-12-14T09:42:39Z",
+  "actualizado": "2026-12-15T15:39:54Z",
   "cartas": [
     {
       "productId": 604785,
@@ -153,20 +153,6 @@
           "mid": 4.4,
           "high": 4.79,
           "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 604799,
-      "numero": "017/046",
-      "numeroNormalizado": "17",
-      "variantes": {
-        "Normal": {
-          "low": 5.99,
-          "mid": 5.99,
-          "high": 5.99,
-          "market": 5.0,
           "directLow": null
         }
       }
@@ -527,10 +513,10 @@
       "numeroNormalizado": "22",
       "variantes": {
         "Normal": {
-          "low": 3.99,
-          "mid": 4.49,
+          "low": 2.99,
+          "mid": 3.99,
           "high": 4.99,
-          "market": null,
+          "market": 3.99,
           "directLow": null
         }
       }
