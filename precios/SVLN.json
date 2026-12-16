@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVLN",
   "tcgplayerGroupId": 23798,
-  "actualizado": "2026-12-15T15:41:27Z",
+  "actualizado": "2026-12-16T09:40:28Z",
   "cartas": [
     {
       "productId": 588538,
@@ -51,8 +51,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Holofoil": {
-          "low": 9.0,
-          "mid": 9.0,
+          "low": 7.5,
+          "mid": 8.25,
           "high": 9.0,
           "market": 6.82,
           "directLow": null
@@ -153,6 +153,20 @@
           "mid": 0.5,
           "high": 0.69,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588551,
+      "numero": "015/022",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": 4.23,
           "directLow": null
         }
       }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SME",
   "tcgplayerGroupId": 23884,
-  "actualizado": "2026-12-15T15:40:50Z",
+  "actualizado": "2026-12-16T09:39:52Z",
   "cartas": [
     {
       "productId": 599043,
@@ -23,8 +23,8 @@
       "numeroNormalizado": "2",
       "variantes": {
         "Normal": {
-          "low": 2.98,
-          "mid": 2.99,
+          "low": 2.97,
+          "mid": 2.98,
           "high": 2.99,
           "market": 2.99,
           "directLow": null
@@ -69,6 +69,20 @@
           "mid": 0.21,
           "high": 0.21,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 599052,
+      "numero": "010/021",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.0,
+          "high": 1.0,
+          "market": 0.99,
           "directLow": null
         }
       }

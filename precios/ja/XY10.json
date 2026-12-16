@@ -1,15 +1,29 @@
 {
   "tcgdexSetId": "XY10",
   "tcgplayerGroupId": 23913,
-  "actualizado": "2026-12-15T15:41:32Z",
+  "actualizado": "2026-12-16T09:40:34Z",
   "cartas": [
+    {
+      "productId": 602885,
+      "numero": "001/078",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "1st Edition": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 4.0,
+          "directLow": null
+        }
+      }
+    },
     {
       "productId": 602886,
       "numero": "002/078",
       "numeroNormalizado": "2",
       "variantes": {
         "1st Edition": {
-          "low": 1.53,
+          "low": 1.49,
           "mid": 1.99,
           "high": 4.99,
           "market": 1.7,
@@ -94,7 +108,7 @@
       "variantes": {
         "1st Edition": {
           "low": 8.99,
-          "mid": 9.96,
+          "mid": 9.98,
           "high": 15.0,
           "market": 7.0,
           "directLow": null
@@ -318,8 +332,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 44.98,
-          "mid": 49.98,
-          "high": 95.0,
+          "mid": 49.99,
+          "high": 100.0,
           "market": 45.45,
           "directLow": null
         }
@@ -348,7 +362,7 @@
           "low": 1.9,
           "mid": 1.93,
           "high": 1.99,
-          "market": 1.93,
+          "market": 1.92,
           "directLow": null
         }
       }
@@ -556,7 +570,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.49,
-          "mid": 1.64,
+          "mid": 1.5,
           "high": 2.69,
           "market": 1.49,
           "directLow": null
@@ -696,7 +710,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.1,
-          "mid": 1.87,
+          "mid": 1.65,
           "high": 2.0,
           "market": 1.25,
           "directLow": null
@@ -886,15 +900,29 @@
       }
     },
     {
+      "productId": 602961,
+      "numero": "077/078",
+      "numeroNormalizado": "77",
+      "variantes": {
+        "Unlimited": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 5.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 602962,
       "numero": "078/078",
       "numeroNormalizado": "78",
       "variantes": {
         "1st Edition": {
-          "low": 2.0,
-          "mid": 4.0,
+          "low": 3.0,
+          "mid": 5.0,
           "high": 7.0,
-          "market": null,
+          "market": 2.0,
           "directLow": null
         }
       }

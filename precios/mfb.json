@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "mfb",
   "tcgplayerGroupId": 23330,
-  "actualizado": "2026-12-15T15:41:42Z",
+  "actualizado": "2026-12-16T09:40:44Z",
   "cartas": [
     {
       "productId": 523985,
@@ -52,7 +52,7 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 3.86,
+          "mid": 3.56,
           "high": 19.56,
           "market": 2.41,
           "directLow": null
@@ -136,7 +136,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.75,
+          "mid": 0.59,
           "high": 19.56,
           "market": 0.52,
           "directLow": null
@@ -149,8 +149,8 @@
       "numeroNormalizado": "28",
       "variantes": {
         "Normal": {
-          "low": 2.61,
-          "mid": 4.5,
+          "low": 2.0,
+          "mid": 3.99,
           "high": 19.56,
           "market": 2.65,
           "directLow": null
@@ -163,10 +163,10 @@
       "numeroNormalizado": "29",
       "variantes": {
         "Normal": {
-          "low": 7.99,
+          "low": 7.0,
           "mid": 9.66,
           "high": 79.9,
-          "market": 9.32,
+          "market": 9.2,
           "directLow": null
         }
       }
@@ -178,7 +178,7 @@
       "variantes": {
         "Normal": {
           "low": 13.32,
-          "mid": 68.95,
+          "mid": 59.48,
           "high": 199.99,
           "market": 13.32,
           "directLow": null
@@ -192,7 +192,7 @@
       "variantes": {
         "Normal": {
           "low": 5.0,
-          "mid": 11.64,
+          "mid": 9.99,
           "high": 51.09,
           "market": 5.54,
           "directLow": null
@@ -234,7 +234,7 @@
       "variantes": {
         "Normal": {
           "low": 0.22,
-          "mid": 0.65,
+          "mid": 0.63,
           "high": 19.56,
           "market": 0.64,
           "directLow": null
@@ -304,7 +304,7 @@
       "variantes": {
         "Normal": {
           "low": 15.0,
-          "mid": 25.68,
+          "mid": 25.0,
           "high": 398.34,
           "market": 9.48,
           "directLow": null
@@ -318,7 +318,7 @@
       "variantes": {
         "Normal": {
           "low": 0.7,
-          "mid": 1.24,
+          "mid": 1.2,
           "high": 19.56,
           "market": 1.02,
           "directLow": null
@@ -331,10 +331,10 @@
       "numeroNormalizado": "11",
       "variantes": {
         "Normal": {
-          "low": 5.0,
+          "low": 4.0,
           "mid": 10.0,
           "high": 62.45,
-          "market": 4.35,
+          "market": 4.6,
           "directLow": null
         }
       }
@@ -345,7 +345,7 @@
       "numeroNormalizado": "12",
       "variantes": {
         "Normal": {
-          "low": 4.5,
+          "low": 14.0,
           "mid": 17.5,
           "high": 79.2,
           "market": 11.06,
@@ -359,10 +359,10 @@
       "numeroNormalizado": "13",
       "variantes": {
         "Normal": {
-          "low": 3.42,
-          "mid": 7.99,
+          "low": 5.0,
+          "mid": 8.68,
           "high": 65.04,
-          "market": 5.79,
+          "market": 5.9,
           "directLow": null
         }
       }
@@ -373,8 +373,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 15.0,
-          "mid": 20.99,
+          "low": 11.99,
+          "mid": 18.72,
           "high": 149.99,
           "market": 13.01,
           "directLow": null
@@ -388,7 +388,7 @@
       "variantes": {
         "Normal": {
           "low": 0.15,
-          "mid": 0.4,
+          "mid": 0.37,
           "high": 19.56,
           "market": 0.32,
           "directLow": null
@@ -436,7 +436,7 @@
       "variantes": {
         "Normal": {
           "low": 0.11,
-          "mid": 0.45,
+          "mid": 0.44,
           "high": 19.56,
           "market": 0.37,
           "directLow": null
@@ -487,6 +487,22 @@
           "mid": 1.33,
           "high": 37.63,
           "market": 1.39,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 532091,
+      "numero": "36",
+      "numeroNormalizado": "36",
+      "nombreProducto": "Basic Water Energy (Blue Border)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": null,
+          "mid": null,
+          "high": null,
+          "market": 1.75,
           "directLow": null
         }
       }
@@ -547,7 +563,7 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 22.23,
+          "low": 15.99,
           "mid": 30.0,
           "high": 996.54,
           "market": 17.16,
@@ -564,9 +580,9 @@
       "variantes": {
         "Normal": {
           "low": 34.29,
-          "mid": 47.99,
+          "mid": 47.49,
           "high": 996.54,
-          "market": 26.49,
+          "market": 26.37,
           "directLow": null
         }
       }
@@ -598,7 +614,7 @@
           "low": 0.1,
           "mid": 0.31,
           "high": 19.56,
-          "market": 0.29,
+          "market": 0.28,
           "directLow": null
         }
       }
