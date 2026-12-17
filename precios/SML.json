@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SML",
   "tcgplayerGroupId": 23870,
-  "actualizado": "2026-12-16T09:39:56Z",
+  "actualizado": "2026-12-17T01:57:27Z",
   "cartas": [
     {
       "productId": 596466,
@@ -193,7 +193,7 @@
         "Holofoil": {
           "low": 2.5,
           "mid": 2.98,
-          "high": 3.58,
+          "high": 3.14,
           "market": 2.98,
           "directLow": null
         }
@@ -488,6 +488,20 @@
           "low": 8.0,
           "mid": 10.0,
           "high": 12.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 708235,
+      "numero": "FIR",
+      "numeroNormalizado": "fir",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
           "market": null,
           "directLow": null
         }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "mee",
   "tcgplayerGroupId": 24461,
-  "actualizado": "2026-12-16T09:36:54Z",
+  "actualizado": "2026-12-17T01:54:29Z",
   "cartas": [
     {
       "productId": 656263,
@@ -10,17 +10,17 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.17,
+          "mid": 0.18,
           "high": 19.56,
-          "market": 0.14,
+          "market": 0.16,
           "directLow": 0.01
         },
         "Reverse Holofoil": {
-          "low": 0.03,
+          "low": 0.01,
           "mid": 0.28,
           "high": 2.0,
           "market": 0.28,
-          "directLow": null
+          "directLow": 0.15
         }
       }
     },
@@ -53,16 +53,16 @@
       "variantes": {
         "Normal": {
           "low": 0.01,
-          "mid": 0.17,
+          "mid": 0.16,
           "high": 40.0,
-          "market": 0.15,
-          "directLow": 0.03
+          "market": 0.14,
+          "directLow": 0.04
         },
         "Reverse Holofoil": {
           "low": 0.01,
           "mid": 0.28,
           "high": 6.2,
-          "market": 0.28,
+          "market": 0.27,
           "directLow": 0.25
         }
       }
@@ -77,11 +77,11 @@
           "mid": 0.24,
           "high": 15.24,
           "market": 0.21,
-          "directLow": 0.2
+          "directLow": 0.15
         },
         "Normal": {
           "low": 0.01,
-          "mid": 0.16,
+          "mid": 0.15,
           "high": 19.56,
           "market": 0.15,
           "directLow": 0.05
@@ -98,7 +98,7 @@
           "low": 0.01,
           "mid": 0.19,
           "high": 19.56,
-          "market": 0.16,
+          "market": 0.17,
           "directLow": 0.05
         },
         "Reverse Holofoil": {
@@ -106,7 +106,7 @@
           "mid": 0.27,
           "high": 2.0,
           "market": 0.26,
-          "directLow": 0.18
+          "directLow": 0.15
         }
       },
       "nombreProducto": "Basic Psychic Energy - 005"
@@ -118,9 +118,9 @@
       "variantes": {
         "Reverse Holofoil": {
           "low": 0.03,
-          "mid": 0.26,
+          "mid": 0.25,
           "high": 19.56,
-          "market": 0.25,
+          "market": 0.24,
           "directLow": 0.15
         },
         "Normal": {
@@ -142,7 +142,7 @@
           "mid": 0.27,
           "high": 19.56,
           "market": 0.26,
-          "directLow": 0.18
+          "directLow": 0.15
         },
         "Normal": {
           "low": 0.01,
@@ -170,7 +170,7 @@
           "low": 0.01,
           "mid": 0.16,
           "high": 19.56,
-          "market": 0.15,
+          "market": 0.16,
           "directLow": 0.05
         }
       }
@@ -184,7 +184,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 15.0,
-          "market": 0.13,
+          "market": 0.15,
           "directLow": 0.14
         }
       }
@@ -199,7 +199,7 @@
           "mid": 0.2,
           "high": 4.95,
           "market": 0.17,
-          "directLow": 0.16
+          "directLow": 0.15
         }
       }
     },
@@ -212,8 +212,8 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 9.98,
-          "market": 0.14,
-          "directLow": 0.13
+          "market": 0.15,
+          "directLow": 0.14
         }
       }
     },
@@ -226,7 +226,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 4.95,
-          "market": 0.16,
+          "market": 0.2,
           "directLow": 0.14
         }
       }
@@ -240,7 +240,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 4.95,
-          "market": 0.14,
+          "market": 0.16,
           "directLow": 0.15
         }
       }
@@ -254,7 +254,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 20.0,
-          "market": 0.18,
+          "market": 0.2,
           "directLow": 0.1
         }
       }
@@ -268,7 +268,7 @@
           "low": 0.01,
           "mid": 0.2,
           "high": 11.0,
-          "market": 0.13,
+          "market": 0.15,
           "directLow": null
         }
       }
@@ -294,7 +294,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.03,
-          "mid": 0.23,
+          "mid": 0.22,
           "high": 4.0,
           "market": 0.13,
           "directLow": null
@@ -309,9 +309,9 @@
       "variantes": {
         "Holofoil": {
           "low": 0.04,
-          "mid": 0.24,
+          "mid": 0.25,
           "high": 4.0,
-          "market": 0.13,
+          "market": 0.14,
           "directLow": null
         }
       },
@@ -326,7 +326,7 @@
           "low": 0.03,
           "mid": 0.2,
           "high": 2.9,
-          "market": 0.12,
+          "market": 0.13,
           "directLow": null
         }
       },
@@ -338,8 +338,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Holofoil": {
-          "low": 0.09,
-          "mid": 0.21,
+          "low": 0.1,
+          "mid": 0.2,
           "high": 2.9,
           "market": 0.13,
           "directLow": null

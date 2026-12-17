@@ -3,7 +3,7 @@
   "esCatalogoCompleto": true,
   "nombre": "Pikachu World Collection Promos",
   "tcgplayerGroupId": 2205,
-  "actualizado": "2026-12-16T09:38:35Z",
+  "actualizado": "2026-12-17T01:56:07Z",
   "cartas": [
     {
       "productId": 161750,
@@ -86,7 +86,7 @@
       "variantes": {
         "Normal": {
           "low": 39.98,
-          "mid": 105.0,
+          "mid": 130.0,
           "high": 198.74,
           "market": 82.21,
           "directLow": null
@@ -107,7 +107,7 @@
       "variantes": {
         "Normal": {
           "low": 49.5,
-          "mid": 68.45,
+          "mid": 67.79,
           "high": 124.78,
           "market": 81.66,
           "directLow": null
@@ -128,7 +128,7 @@
       "variantes": {
         "Normal": {
           "low": 39.99,
-          "mid": 52.49,
+          "mid": 53.03,
           "high": 60.91,
           "market": 58.01,
           "directLow": null
@@ -215,7 +215,15 @@
         "Resistance": "M-20",
         "RetreatCost": "1"
       },
-      "variantes": {}
+      "variantes": {
+        "Holofoil": {
+          "low": 249.22,
+          "mid": 249.22,
+          "high": 249.22,
+          "market": 249.99,
+          "directLow": null
+        }
+      }
     },
     {
       "productId": 215154,
@@ -400,7 +408,7 @@
           "low": 238.47,
           "mid": 240.0,
           "high": 288.49,
-          "market": 125.0,
+          "market": 75.0,
           "directLow": null
         }
       }

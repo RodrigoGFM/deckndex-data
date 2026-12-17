@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMN",
   "tcgplayerGroupId": 23871,
-  "actualizado": "2026-12-16T09:39:57Z",
+  "actualizado": "2026-12-17T01:57:29Z",
   "cartas": [
     {
       "productId": 596529,
@@ -166,7 +166,7 @@
           "low": 1.76,
           "mid": 2.0,
           "high": 3.0,
-          "market": 2.0,
+          "market": 1.88,
           "directLow": null
         }
       }
@@ -223,6 +223,20 @@
           "mid": 2.95,
           "high": 12.0,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 596557,
+      "numero": "019/029",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 1.9,
           "directLow": null
         }
       }

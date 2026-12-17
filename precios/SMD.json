@@ -1,8 +1,22 @@
 {
   "tcgdexSetId": "SMD",
   "tcgplayerGroupId": 23883,
-  "actualizado": "2026-12-16T09:39:51Z",
+  "actualizado": "2026-12-17T01:57:22Z",
   "cartas": [
+    {
+      "productId": 598630,
+      "numero": "001/026",
+      "numeroNormalizado": "1",
+      "variantes": {
+        "Normal": {
+          "low": 199.99,
+          "mid": 199.99,
+          "high": 199.99,
+          "market": 120.0,
+          "directLow": null
+        }
+      }
+    },
     {
       "productId": 598631,
       "numero": "002/026",
@@ -124,7 +138,7 @@
           "low": 300.0,
           "mid": 348.49,
           "high": 350.0,
-          "market": 374.5,
+          "market": 383.0,
           "directLow": null
         }
       }
@@ -178,7 +192,7 @@
       "variantes": {
         "Normal": {
           "low": 5.01,
-          "mid": 30.0,
+          "mid": 35.0,
           "high": 40.0,
           "market": 5.0,
           "directLow": null
