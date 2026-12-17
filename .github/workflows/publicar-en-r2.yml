@@ -1,7 +1,9 @@
 name: Publicar datos en Cloudflare R2
 
-# Copia precios/, precios_historial/, meta/ y tcgdex/ al bucket deckndex-data de Cloudflare R2, que se
-# sirve en https://data.deckndex.app. Las corridas diarias ya suben lo suyo al terminar; esta es
+# Copia precios/, precios_historial/, meta/, tcgdex/ y brillos/ al bucket deckndex-data de
+# Cloudflare R2, que se sirve en https://data.deckndex.app. brillos/ son las máscaras de brillo que
+# la versión de Play de la app baja al usarlas (las copia scripts/publicar_brillos.py del proyecto
+# de la app). Las corridas diarias ya suben lo suyo al terminar; esta es
 # para subir todo a mano (pestaña Actions) o cuando se cambia algo con un push.
 on:
   push:
@@ -11,6 +13,7 @@ on:
       - "precios_historial/**"
       - "meta/**"
       - "tcgdex/**"
+      - "brillos/**"
   workflow_dispatch: {}
 
 concurrency:
@@ -25,6 +28,6 @@ jobs:
       - name: Subir a R2
         uses: ./.github/actions/subir-a-r2
         with:
-          carpetas: precios precios_historial meta tcgdex
+          carpetas: precios precios_historial meta tcgdex brillos
           access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
           secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
