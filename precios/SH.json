@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SH",
   "tcgplayerGroupId": 23865,
-  "actualizado": "2026-12-17T01:56:58Z",
+  "actualizado": "2026-12-18T00:58:39Z",
   "cartas": [
     {
       "productId": 596167,
@@ -25,7 +25,7 @@
       "variantes": {
         "Normal": {
           "low": 0.75,
-          "mid": 2.0,
+          "mid": 2.19,
           "high": 3.0,
           "market": null,
           "directLow": null
@@ -188,8 +188,8 @@
       "variantes": {
         "Normal": {
           "low": 0.75,
-          "mid": 1.25,
-          "high": 1.75,
+          "mid": 0.75,
+          "high": 0.75,
           "market": null,
           "directLow": null
         }
@@ -202,7 +202,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 4.85,
+          "mid": 4.95,
           "high": 5.75,
           "market": null,
           "directLow": null
@@ -216,7 +216,7 @@
       "variantes": {
         "Normal": {
           "low": 3.01,
-          "mid": 3.68,
+          "mid": 3.59,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -230,7 +230,7 @@
       "variantes": {
         "Normal": {
           "low": 0.96,
-          "mid": 1.64,
+          "mid": 1.48,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -244,7 +244,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 3.63,
+          "mid": 3.5,
           "high": 6.0,
           "market": null,
           "directLow": null
@@ -257,8 +257,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Holofoil": {
-          "low": 1.84,
-          "mid": 2.08,
+          "low": 1.83,
+          "mid": 2.0,
           "high": 5.99,
           "market": 1.88,
           "directLow": null
@@ -272,7 +272,7 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 3.03,
+          "mid": 3.02,
           "high": 5.0,
           "market": 2.75,
           "directLow": null
@@ -285,8 +285,8 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.61,
+          "low": 1.61,
+          "mid": 1.67,
           "high": 5.0,
           "market": 1.64,
           "directLow": null
@@ -299,8 +299,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 3.99,
-          "mid": 5.31,
+          "low": 5.04,
+          "mid": 5.48,
           "high": 5.5,
           "market": 5.14,
           "directLow": null
@@ -328,7 +328,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.99,
-          "mid": 1.23,
+          "mid": 1.21,
           "high": 3.99,
           "market": 1.15,
           "directLow": null
@@ -370,7 +370,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 3.5,
+          "mid": 3.54,
           "high": 5.0,
           "market": 3.64,
           "directLow": null
@@ -384,7 +384,7 @@
       "variantes": {
         "Holofoil": {
           "low": 5.68,
-          "mid": 7.19,
+          "mid": 7.1,
           "high": 17.0,
           "market": 7.34,
           "directLow": null
@@ -398,7 +398,7 @@
       "variantes": {
         "Normal": {
           "low": 2.5,
-          "mid": 3.5,
+          "mid": 3.61,
           "high": 5.0,
           "market": 4.5,
           "directLow": null
@@ -425,7 +425,7 @@
       "numeroNormalizado": "17",
       "variantes": {
         "Normal": {
-          "low": 3.45,
+          "low": 3.48,
           "mid": 4.8,
           "high": 5.0,
           "market": 5.0,
@@ -482,7 +482,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 3.77,
+          "mid": 3.89,
           "high": 5.4,
           "market": 3.77,
           "directLow": null
@@ -692,7 +692,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 4.05,
+          "mid": 4.09,
           "high": 7.7,
           "market": 4.37,
           "directLow": null
@@ -1002,20 +1002,6 @@
           "low": 1.04,
           "mid": 1.04,
           "high": 1.04,
-          "market": 0.99,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 701582,
-      "numero": "DAR",
-      "numeroNormalizado": "dar",
-      "variantes": {
-        "Normal": {
-          "low": 1.39,
-          "mid": 1.39,
-          "high": 1.39,
           "market": 0.99,
           "directLow": null
         }

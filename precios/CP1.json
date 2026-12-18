@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "CP1",
   "tcgplayerGroupId": 23964,
-  "actualizado": "2026-12-17T01:56:13Z",
+  "actualizado": "2026-12-18T00:57:54Z",
   "cartas": [
     {
       "productId": 605292,
@@ -9,8 +9,8 @@
       "numeroNormalizado": "1",
       "variantes": {
         "1st Edition": {
-          "low": 18.0,
-          "mid": 18.0,
+          "low": 11.0,
+          "mid": 14.5,
           "high": 18.0,
           "market": 10.0,
           "directLow": null
@@ -360,7 +360,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.2,
-          "mid": 5.18,
+          "mid": 8.85,
           "high": 9.0,
           "market": 9.0,
           "directLow": null
@@ -401,10 +401,10 @@
       "numeroNormalizado": "27",
       "variantes": {
         "1st Edition": {
-          "low": 1.5,
-          "mid": 3.5,
+          "low": 3.5,
+          "mid": 3.75,
           "high": 3.99,
-          "market": null,
+          "market": 1.5,
           "directLow": null
         }
       }
@@ -429,8 +429,8 @@
       "numeroNormalizado": "31",
       "variantes": {
         "1st Edition": {
-          "low": 1.25,
-          "mid": 8.13,
+          "low": 1.0,
+          "mid": 8.0,
           "high": 15.0,
           "market": 2.5,
           "directLow": null
@@ -446,7 +446,7 @@
           "low": 2.75,
           "mid": 2.93,
           "high": 145.24,
-          "market": 1.5,
+          "market": 2.87,
           "directLow": null
         }
       }
