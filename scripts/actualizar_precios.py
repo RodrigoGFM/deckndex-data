@@ -414,6 +414,19 @@ def cargar_historial_existente(set_id):
         return {}
 
 
+def valor_de_variante(variante):
+    """Lo que vale UNA variante, con el mismo criterio que la app (TcgUtils.valorTcgplayer): el
+    precio de mercado (ventas reales) y, si no hubo ventas, lo más barato publicado. Nunca mid ni
+    high, que son lo que piden los vendedores. Un 0 no es un precio real."""
+    def real(v):
+        return v if isinstance(v, (int, float)) and v > 0 else None
+    market = real(variante.get("market"))
+    if market is not None:
+        return market
+    publicados = [v for v in (real(variante.get("low")), real(variante.get("directLow"))) if v is not None]
+    return min(publicados) if publicados else None
+
+
 def actualizar_historial_de_set(set_id, entradas, hoy):
     """Agrega, en precios_historial/<set_id>.json, un punto de precio de HOY por cada número de
     carta distinto de este set -- separado de precios/<set_id>.json a propósito (ver el comentario
@@ -422,13 +435,19 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
     Indexado por `numeroNormalizado`, igual que ya usa la app para cruzar precios/<set_id>.json
     contra el `localId` de TCGdex -- así el lado de la app no necesita ningún cruce nuevo.
 
+    Cada punto lleva "precio" (el representativo, ver precio_representativo: lo que usan las
+    versiones de la app que no conocen el desglose) y, si la carta tiene más de una variante con
+    precio, "variantes": {nombre de TCGplayer ("Normal", "Reverse Holofoil"...): valor} -- desde
+    2026-12-17, para que el gráfico de la app muestre una línea por variante.
+
     Cuando más de un producto de tcgcsv comparte el mismo numeroNormalizado dentro de este set
     (sets viejos con Unlimited/Shadowless/1ra Edición como productos separados, ver
-    "nombreProducto" en procesar_set) se guarda el MAYOR precio representativo entre ellos -- el
-    historial es para graficar una tendencia, no para distinguir esas variantes puntuales."""
+    "nombreProducto" en procesar_set) se guarda el MAYOR precio representativo entre ellos, y en
+    el desglose, el mayor por nombre de variante."""
     historial = cargar_historial_existente(set_id)
 
     precio_por_numero = {}
+    variantes_por_numero = {}
     for entrada in entradas:
         precio = precio_representativo(entrada.get("variantes", {}))
         if precio is None:
@@ -436,19 +455,28 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
         numero = entrada["numeroNormalizado"]
         if precio_por_numero.get(numero) is None or precio > precio_por_numero[numero]:
             precio_por_numero[numero] = precio
+        desglose = variantes_por_numero.setdefault(numero, {})
+        for nombre, datos in entrada.get("variantes", {}).items():
+            valor = valor_de_variante(datos or {})
+            if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
+                desglose[nombre] = valor
 
     if not precio_por_numero:
         return  # ninguna carta de este set tiene precio hoy -- no tocamos su historial
 
     cambio = False
     for numero, precio in precio_por_numero.items():
+        punto = {"fecha": hoy, "precio": precio}
+        desglose = variantes_por_numero.get(numero, {})
+        if len(desglose) > 1:
+            punto["variantes"] = desglose
         puntos = historial.setdefault(numero, [])
         if puntos and puntos[-1]["fecha"] == hoy:
-            if puntos[-1].get("precio") != precio:
-                puntos[-1]["precio"] = precio
+            if puntos[-1] != punto:
+                puntos[-1] = punto
                 cambio = True
             continue
-        puntos.append({"fecha": hoy, "precio": precio})
+        puntos.append(punto)
         if len(puntos) > MAX_PUNTOS_HISTORIAL:
             del puntos[: len(puntos) - MAX_PUNTOS_HISTORIAL]
         cambio = True
