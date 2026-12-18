@@ -414,6 +414,17 @@ def cargar_historial_existente(set_id):
         return {}
 
 
+def clave_de_variante(nombre_variante, nombre_producto):
+    """Nombre con el que una variante va en el desglose del historial: el de TCGplayer
+    ("Holofoil", "1st Edition"...) y, si la carta tiene varios productos (por eso viene
+    "nombreProducto"), lo que va entre paréntesis en el nombre del producto, para no mezclar
+    "Charizard" con "Charizard (Shadowless)" o "Charizard (Black Dot Error)":
+    "Unlimited Holofoil (Shadowless)", "Holofoil (Black Dot Error)". La app arma con esto el
+    nombre que muestra (Holo, Shadowless, Shadowless 1st Edition...)."""
+    agregados = re.findall(r"\([^()]*\)", nombre_producto or "")
+    return " ".join([nombre_variante, *agregados])
+
+
 def valor_de_variante(variante):
     """Lo que vale UNA variante, con el mismo criterio que la app (TcgUtils.valorTcgplayer): el
     precio de mercado (ventas reales) y, si no hubo ventas, lo más barato publicado. Nunca mid ni
@@ -442,8 +453,8 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
 
     Cuando más de un producto de tcgcsv comparte el mismo numeroNormalizado dentro de este set
     (sets viejos con Unlimited/Shadowless/1ra Edición como productos separados, ver
-    "nombreProducto" en procesar_set) se guarda el MAYOR precio representativo entre ellos, y en
-    el desglose, el mayor por nombre de variante."""
+    "nombreProducto" en procesar_set) se guarda el MAYOR precio representativo entre ellos; en el
+    desglose cada producto va por separado (ver clave_de_variante)."""
     historial = cargar_historial_existente(set_id)
 
     precio_por_numero = {}
@@ -456,7 +467,8 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
         if precio_por_numero.get(numero) is None or precio > precio_por_numero[numero]:
             precio_por_numero[numero] = precio
         desglose = variantes_por_numero.setdefault(numero, {})
-        for nombre, datos in entrada.get("variantes", {}).items():
+        for variante, datos in entrada.get("variantes", {}).items():
+            nombre = clave_de_variante(variante, entrada.get("nombreProducto"))
             valor = valor_de_variante(datos or {})
             if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
                 desglose[nombre] = valor

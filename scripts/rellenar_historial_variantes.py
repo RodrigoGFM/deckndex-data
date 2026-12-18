@@ -11,7 +11,8 @@ variante. Los días anteriores solo tenían "precio" (el de la variante más car
     completos, con "precio" calculado igual que el script diario.
 Mismos criterios que actualizar_historial_de_set: precio_representativo para "precio",
 valor_de_variante por variante, "variantes" solo si hay más de una con precio, y si varios
-productos comparten número se queda el mayor.
+productos comparten número, "precio" es el mayor y en el desglose cada producto va aparte
+(clave_de_variante: "Unlimited Holofoil (Shadowless)", "Holofoil (Black Dot Error)").
 
 Reglas de tcgcsv que respeta (ver https://tcgcsv.com/docs, "usage guidelines"):
   - Cada archivo se baja UNA vez: los archivos no cambian. Lo que se saca de cada uno (los precios
@@ -26,6 +27,7 @@ Uso:
   (sin --desde: el último año; sin --hasta: ayer, en UTC)
   --solo base1 sv03.5   limita el relleno a esos archivos de historial (para probar)
   --raiz DIR            raíz del repositorio (por defecto, la carpeta padre de scripts/)
+  --solo-bajar          solo baja y guarda los días en --trabajo, sin tocar el historial
 """
 import argparse
 import gzip
@@ -45,6 +47,7 @@ from actualizar_precios import (  # noqa: E402
     CATEGORIA_POKEMON_JAPON,
     HEADERS,
     MAX_PUNTOS_HISTORIAL,
+    clave_de_variante,
     precio_representativo,
     valor_de_variante,
 )
@@ -62,7 +65,7 @@ ARCHIVOS_POR_TANDA = 80
 # --- Paso 1: qué productos importan y en qué historial van ---
 
 def indice_de_productos(raiz, solo):
-    """productId -> [(archivo de historial relativo, numeroNormalizado)], solo para sets que ya
+    """productId -> [(archivo de historial relativo, numeroNormalizado, nombreProducto)], solo para sets que ya
     tienen historial (precios/X.json -> precios_historial/X.json; precios/ja/X.json -> ja/X.json)."""
     dir_precios = os.path.join(raiz, "precios")
     dir_historial = os.path.join(raiz, "precios_historial")
@@ -84,7 +87,7 @@ def indice_de_productos(raiz, solo):
                 numero = carta.get("numeroNormalizado")
                 product_id = carta.get("productId")
                 if numero and product_id:
-                    indice.setdefault(product_id, []).append((relativo, numero))
+                    indice.setdefault(product_id, []).append((relativo, numero, carta.get("nombreProducto")))
     return indice
 
 
@@ -166,14 +169,15 @@ def precios_del_dia(fecha, dir_trabajo, sesion):
     return precios
 
 
-def punto_del_dia(variantes_por_producto):
-    """(precio, desglose) de una carta a partir de las variantes de cada uno de sus productos."""
-    precios = [p for p in (precio_representativo(v) for v in variantes_por_producto) if p is not None]
+def punto_del_dia(productos):
+    """(precio, desglose) de una carta a partir de [(variantes, nombreProducto)] de sus productos."""
+    precios = [p for p in (precio_representativo(v) for v, _ in productos) if p is not None]
     if not precios:
         return None
     desglose = {}
-    for variantes in variantes_por_producto:
-        for nombre, datos in variantes.items():
+    for variantes, nombre_producto in productos:
+        for variante, datos in variantes.items():
+            nombre = clave_de_variante(variante, nombre_producto)
             valor = valor_de_variante(datos or {})
             if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
                 desglose[nombre] = valor
@@ -214,6 +218,7 @@ def main():
     parser.add_argument("--trabajo", default=".tcgcsv-dias", help="carpeta con lo extraído de cada día")
     parser.add_argument("--raiz", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     parser.add_argument("--solo", nargs="*", default=None)
+    parser.add_argument("--solo-bajar", action="store_true", help="solo baja y guarda los días, sin tocar el historial")
     args = parser.parse_args()
 
     desde = max(args.desde, PRIMER_ARCHIVO)
@@ -223,7 +228,7 @@ def main():
     os.makedirs(args.trabajo, exist_ok=True)
 
     indice = indice_de_productos(args.raiz, set(args.solo) if args.solo else None)
-    archivos = sorted({rel for destinos in indice.values() for rel, _ in destinos})
+    archivos = sorted({rel for destinos in indice.values() for rel, _, _ in destinos})
     print(f"{len(indice)} productos en {len(archivos)} archivos de historial; {len(fechas)} días ({fechas[0]} a {fechas[-1]})")
 
     # Primero se baja lo que falte (una vez por día); después todo sale de --trabajo.
@@ -238,6 +243,10 @@ def main():
         if i % 30 == 0:
             print(f"  {i}/{len(fechas)} días listos")
 
+    if args.solo_bajar:
+        print(f"{len(disponibles)} días guardados en {args.trabajo}.")
+        return
+
     total_agregados = total_desglosados = 0
     dir_historial = os.path.join(args.raiz, "precios_historial")
     for inicio in range(0, len(archivos), ARCHIVOS_POR_TANDA):
@@ -247,9 +256,9 @@ def main():
             precios = precios_del_dia(fecha, args.trabajo, sesion)
             por_carta = {}
             for product_id, variantes in precios.items():
-                for rel, numero in indice.get(product_id, ()):
+                for rel, numero, nombre_producto in indice.get(product_id, ()):
                     if rel in tanda:
-                        por_carta.setdefault((rel, numero), []).append(variantes)
+                        por_carta.setdefault((rel, numero), []).append((variantes, nombre_producto))
             for (rel, numero), lista in por_carta.items():
                 punto = punto_del_dia(lista)
                 if punto is not None:
