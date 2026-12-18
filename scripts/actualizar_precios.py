@@ -36,6 +36,8 @@ from difflib import SequenceMatcher
 
 import requests
 
+import variantes_por_carta  # noqa: E402  (mismo directorio que este script)
+
 # GitHub Actions (runners "ubuntu-latest") no tiene salida IPv6 confiable — api.tcgdex.net
 # publica un registro AAAA además del A, y en algunas corridas el runner intenta conectarse por
 # IPv6 primero y falla con "Network is unreachable" (errno 101) antes de probar IPv4 (mismo
@@ -446,10 +448,9 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
     Indexado por `numeroNormalizado`, igual que ya usa la app para cruzar precios/<set_id>.json
     contra el `localId` de TCGdex -- así el lado de la app no necesita ningún cruce nuevo.
 
-    Cada punto lleva "precio" (el representativo, ver precio_representativo: lo que usan las
-    versiones de la app que no conocen el desglose) y, si la carta tiene más de una variante con
-    precio, "variantes": {nombre de TCGplayer ("Normal", "Reverse Holofoil"...): valor} -- desde
-    2026-12-17, para que el gráfico de la app muestre una línea por variante.
+    Cada punto lleva un solo "precio" (el representativo, ver precio_representativo). El precio de
+    cada variante va aparte, en un archivo por carta (variantes_por_carta.actualizar_set), para
+    que este archivo, que la app baja entero, no crezca.
 
     Cuando más de un producto de tcgcsv comparte el mismo numeroNormalizado dentro de este set
     (sets viejos con Unlimited/Shadowless/1ra Edición como productos separados, ver
@@ -476,19 +477,17 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
     if not precio_por_numero:
         return  # ninguna carta de este set tiene precio hoy -- no tocamos su historial
 
+    variantes_por_carta.actualizar_set(RAIZ, set_id, variantes_por_numero, hoy)
+
     cambio = False
     for numero, precio in precio_por_numero.items():
-        punto = {"fecha": hoy, "precio": precio}
-        desglose = variantes_por_numero.get(numero, {})
-        if len(desglose) > 1:
-            punto["variantes"] = desglose
         puntos = historial.setdefault(numero, [])
         if puntos and puntos[-1]["fecha"] == hoy:
-            if puntos[-1] != punto:
-                puntos[-1] = punto
+            if puntos[-1].get("precio") != precio:
+                puntos[-1]["precio"] = precio
                 cambio = True
             continue
-        puntos.append(punto)
+        puntos.append({"fecha": hoy, "precio": precio})
         if len(puntos) > MAX_PUNTOS_HISTORIAL:
             del puntos[: len(puntos) - MAX_PUNTOS_HISTORIAL]
         cambio = True

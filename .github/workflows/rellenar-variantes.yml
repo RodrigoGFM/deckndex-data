@@ -1,0 +1,148 @@
+name: Rellenar precios por variante
+
+# Arma el año de precio por variante de cada carta (precios_variantes/, ver
+# scripts/variantes_por_carta.py y scripts/rellenar_variantes.py) con los archivos diarios de
+# tcgcsv. Se corre a mano: una vez para arrancar, y de nuevo solo si se perdiera el estado de R2.
+#
+# - Al subir la rama historial-por-variante: corrida de PRUEBA sobre los datos más nuevos de main.
+#   Deja el resultado como artefacto "precios-variantes" para revisarlo. No sube nada a R2.
+# - A mano (pestaña Actions, una vez que este archivo esté en main) con "publicar": lo mezcla con
+#   el estado de R2 y lo sube.
+#
+# tcgcsv pide no bajar dos veces el mismo archivo. Lo extraído de cada día (.tcgcsv-dias) sale, en
+# este orden, de: el release "tcgcsv-dias" del repositorio (tcgcsv-dias.tar, si existe), la caché
+# de Actions y el artefacto de la última corrida de prueba. Solo se baja de tcgcsv lo que falte.
+on:
+  push:
+    branches: [historial-por-variante]
+    paths:
+      - scripts/rellenar_variantes.py
+      - scripts/variantes_por_carta.py
+      - .github/workflows/rellenar-variantes.yml
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: Primer día (AAAA-MM-DD). Vacío = hace un año.
+        required: false
+        default: ""
+      hasta:
+        description: Último día (AAAA-MM-DD). Vacío = ayer.
+        required: false
+        default: ""
+      publicar:
+        description: Subir a R2 (si no, solo deja el artefacto para revisar).
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+# Misma cola que las corridas diarias: nunca dos escrituras del estado a la vez.
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  rellenar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      PUBLICAR: ${{ github.event_name == 'workflow_dispatch' && inputs.publicar && github.ref == 'refs/heads/main' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Usar los datos más nuevos de main (corrida de prueba)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          git fetch --depth 1 origin main
+          git checkout origin/main -- precios precios_historial
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          sudo apt-get install -y p7zip-full
+          pip install requests
+
+      - name: Recuperar los días ya bajados (caché)
+        uses: actions/cache/restore@v4
+        with:
+          path: .tcgcsv-dias
+          key: tcgcsv-dias-${{ github.run_id }}
+          restore-keys: tcgcsv-dias-
+
+      - name: Recuperar los días ya bajados (release y última corrida de prueba)
+        run: |
+          mkdir -p .tcgcsv-dias
+          if gh release download tcgcsv-dias -p tcgcsv-dias.tar -D /tmp 2>/dev/null; then
+            tar -xf /tmp/tcgcsv-dias.tar -C .tcgcsv-dias --skip-old-files
+          fi
+          id=$(gh run list --workflow rellenar-variantes.yml --branch historial-por-variante \
+                 --status success --limit 1 --json databaseId -q '.[0].databaseId' 2>/dev/null || true)
+          if [ -n "$id" ]; then
+            gh run download "$id" -n tcgcsv-dias -D /tmp/dias-prueba 2>/dev/null \
+              && cp -n /tmp/dias-prueba/* .tcgcsv-dias/ || true
+          fi
+          echo "Días ya extraídos: $(ls .tcgcsv-dias | wc -l)"
+
+      - name: Bajar el estado de R2
+        if: env.PUBLICAR == 'true'
+        uses: ./.github/actions/estado-variantes
+        with:
+          accion: bajar
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
+      - name: Rellenar
+        run: |
+          args=()
+          [ -n "${{ inputs.desde }}" ] && args+=(--desde "${{ inputs.desde }}")
+          [ -n "${{ inputs.hasta }}" ] && args+=(--hasta "${{ inputs.hasta }}")
+          python scripts/rellenar_variantes.py --trabajo .tcgcsv-dias "${args[@]}"
+
+      - name: Guardar los días bajados (caché)
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .tcgcsv-dias
+          key: tcgcsv-dias-${{ github.run_id }}
+
+      - name: Guardar los días bajados (artefacto)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tcgcsv-dias
+          path: .tcgcsv-dias
+          retention-days: 90
+          compression-level: 0
+
+      - name: Resumen
+        run: |
+          {
+            echo "### Precio por variante de cada carta"
+            echo
+            echo "Archivos de carta: $(find precios_variantes -name '*.json' | wc -l)"
+            echo "Tamaño: $(du -sh precios_variantes | cut -f1)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Dejar el resultado para revisar
+        if: env.PUBLICAR != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: precios-variantes
+          path: precios_variantes
+          retention-days: 14
+
+      - name: Publicar en R2
+        if: env.PUBLICAR == 'true'
+        uses: ./.github/actions/estado-variantes
+        with:
+          accion: subir
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}

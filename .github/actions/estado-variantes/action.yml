@@ -1,0 +1,69 @@
+name: Estado de precios por variante
+description: >
+  Baja de R2 o sube a R2 precios_variantes/ (un archivo por carta, ver scripts/variantes_por_carta.py).
+  Esa carpeta no está en git: su copia completa vive en R2 como estado/precios_variantes.tar.gz.
+
+# bajar: deja precios_variantes/ SOLO si pudo bajar el estado completo. Si no (sin secrets, todavía
+#        sin relleno, R2 caído), no crea la carpeta y el script diario no toca las variantes ese día:
+#        así nunca se arranca un estado vacío que después pise el de R2.
+# subir: si existe precios_variantes/, sube el estado y sincroniza los archivos de carta (solo los
+#        que cambiaron, por MD5) a r2:deckndex-data/precios_variantes/, que es lo que lee la app.
+inputs:
+  accion:
+    description: bajar o subir
+    required: true
+  access-key-id:
+    required: false
+    default: ""
+  secret-access-key:
+    required: false
+    default: ""
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        RCLONE_CONFIG_R2_TYPE: s3
+        RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+        RCLONE_CONFIG_R2_ENDPOINT: https://d8f3ef8776712c0beafee5f1d0e73e71.r2.cloudflarestorage.com
+        RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ inputs.access-key-id }}
+        RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ inputs.secret-access-key }}
+        RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+        ACCION: ${{ inputs.accion }}
+      run: |
+        export RCLONE_CONFIG_R2_ACCESS_KEY_ID="$(printf '%s' "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" | tr -d '[:space:]')"
+        export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$(printf '%s' "$RCLONE_CONFIG_R2_SECRET_ACCESS_KEY" | tr -d '[:space:]')"
+        if [ -z "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ]; then
+          echo "Faltan los secrets de R2; no se toca el estado de variantes."
+          exit 0
+        fi
+        command -v rclone >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq rclone; }
+        estado="r2:deckndex-data/estado/precios_variantes.tar.gz"
+        case "$ACCION" in
+          bajar)
+            tmp="$(mktemp -d)"
+            if rclone copyto "$estado" "$tmp/estado.tar.gz" && tar -xzf "$tmp/estado.tar.gz" -C "$tmp" \
+                && [ -d "$tmp/precios_variantes" ]; then
+              rm -rf precios_variantes
+              mv "$tmp/precios_variantes" precios_variantes
+              echo "Estado de variantes: $(find precios_variantes -name '*.json' | wc -l) cartas."
+            else
+              echo "::warning::No se pudo bajar el estado de variantes; hoy no se actualizan."
+            fi
+            rm -rf "$tmp"
+            ;;
+          subir)
+            if [ ! -d precios_variantes ]; then
+              echo "Sin precios_variantes/; no se sube nada."
+              exit 0
+            fi
+            tar -czf /tmp/estado.tar.gz precios_variantes
+            rclone sync precios_variantes "r2:deckndex-data/precios_variantes" \
+              --checksum --transfers 32 --stats-one-line --stats 30s \
+              --header-upload "Cache-Control: public, max-age=600"
+            rclone copyto /tmp/estado.tar.gz "$estado"
+            ;;
+          *)
+            echo "accion debe ser bajar o subir"; exit 1 ;;
+        esac

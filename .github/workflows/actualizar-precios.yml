@@ -34,6 +34,13 @@ jobs:
       - name: Instalar dependencias
         run: pip install requests
 
+      - name: Bajar el precio por variante de cada carta (estado en R2)
+        uses: ./.github/actions/estado-variantes
+        with:
+          accion: bajar
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
       - name: Descargar y procesar precios
         run: python scripts/actualizar_precios.py
 
@@ -55,5 +62,12 @@ jobs:
         uses: ./.github/actions/subir-a-r2
         with:
           carpetas: precios precios_historial
+          access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
+      - name: Publicar el precio por variante de cada carta en R2
+        uses: ./.github/actions/estado-variantes
+        with:
+          accion: subir
           access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
           secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}

@@ -1,18 +1,13 @@
 """
-Relleno, UNA sola vez, del historial de precios por variante (precios_historial/<set>.json) con los
-archivos diarios de precios de tcgcsv.com (https://tcgcsv.com/archive/tcgplayer/prices-YYYY-MM-DD.ppmd.7z,
-hay desde 2024-02-08).
+Relleno del precio por variante de cada carta (precios_variantes/<set>/<numero>.json, ver
+variantes_por_carta.py) con los archivos diarios de precios de tcgcsv.com
+(https://tcgcsv.com/archive/tcgplayer/prices-YYYY-MM-DD.ppmd.7z, hay desde 2024-02-08).
 
-Por qué existe: desde 2026-12-17 actualizar_precios.py guarda en cada punto del historial, además
-de "precio", el precio de cada variante ("variantes"), para que la app dibuje una línea por
-variante. Los días anteriores solo tenían "precio" (el de la variante más cara). Este script:
-  - a los puntos que ya existen les agrega "variantes" (sin tocar "precio");
-  - los días que no tenían punto (antes de que existiera el historial, 2026-09-04) los agrega
-    completos, con "precio" calculado igual que el script diario.
-Mismos criterios que actualizar_historial_de_set: precio_representativo para "precio",
-valor_de_variante por variante, "variantes" solo si hay más de una con precio, y si varios
-productos comparten número, "precio" es el mayor y en el desglose cada producto va aparte
-(clave_de_variante: "Unlimited Holofoil (Shadowless)", "Holofoil (Black Dot Error)").
+Por qué existe: el script diario (actualizar_precios.py) agrega a esos archivos el día de hoy; este
+arma el año anterior de una vez, y sirve para rearmarlos si se pierde el estado de R2. Mismos
+criterios que el diario: valor_de_variante por variante y, si varios productos comparten número,
+cada uno va aparte (clave_de_variante: "Unlimited Holofoil (Shadowless)", "Holofoil (Black Dot
+Error)"). Se mezcla con lo que ya haya en precios_variantes/ (el estado bajado de R2).
 
 Reglas de tcgcsv que respeta (ver https://tcgcsv.com/docs, "usage guidelines"):
   - Cada archivo se baja UNA vez: los archivos no cambian. Lo que se saca de cada uno (los precios
@@ -23,11 +18,12 @@ Reglas de tcgcsv que respeta (ver https://tcgcsv.com/docs, "usage guidelines"):
   - Es un relleno manual, no una tarea programada: no hay descargas día tras día.
 
 Uso:
-  python scripts/rellenar_historial_variantes.py --desde 2025-12-17 --hasta 2026-12-16
+  python scripts/rellenar_variantes.py --desde 2025-12-18 --hasta 2026-12-17
   (sin --desde: el último año; sin --hasta: ayer, en UTC)
-  --solo base1 sv03.5   limita el relleno a esos archivos de historial (para probar)
-  --raiz DIR            raíz del repositorio (por defecto, la carpeta padre de scripts/)
-  --solo-bajar          solo baja y guarda los días en --trabajo, sin tocar el historial
+  --solo base1 sv03.5   limita el relleno a esos sets (para probar)
+  --raiz DIR            raíz del repositorio (por defecto, la carpeta padre de scripts/); lee
+                        precios/ y precios_historial/ y escribe en precios_variantes/
+  --solo-bajar          solo baja y guarda los días en --trabajo
 """
 import argparse
 import gzip
@@ -46,11 +42,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from actualizar_precios import (  # noqa: E402
     CATEGORIA_POKEMON_JAPON,
     HEADERS,
-    MAX_PUNTOS_HISTORIAL,
     clave_de_variante,
-    precio_representativo,
     valor_de_variante,
 )
+import variantes_por_carta  # noqa: E402
 
 URL_ARCHIVO = "https://tcgcsv.com/archive/tcgplayer/prices-{fecha}.ppmd.7z"
 PRIMER_ARCHIVO = date(2024, 2, 8)
@@ -169,11 +164,8 @@ def precios_del_dia(fecha, dir_trabajo, sesion):
     return precios
 
 
-def punto_del_dia(productos):
-    """(precio, desglose) de una carta a partir de [(variantes, nombreProducto)] de sus productos."""
-    precios = [p for p in (precio_representativo(v) for v, _ in productos) if p is not None]
-    if not precios:
-        return None
+def desglose_del_dia(productos):
+    """{variante: valor} de una carta a partir de [(variantes, nombreProducto)] de sus productos."""
     desglose = {}
     for variantes, nombre_producto in productos:
         for variante, datos in variantes.items():
@@ -181,33 +173,7 @@ def punto_del_dia(productos):
             valor = valor_de_variante(datos or {})
             if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
                 desglose[nombre] = valor
-    return max(precios), desglose
-
-
-# --- Paso 3: aplicar los días a cada archivo de historial ---
-
-def aplicar(historial, puntos_nuevos):
-    """Mezcla [puntos_nuevos] ({numero: [(fecha, precio, desglose)]}) en [historial]. Devuelve
-    (puntos agregados, puntos a los que se les agregó el desglose)."""
-    agregados = desglosados = 0
-    for numero, nuevos in puntos_nuevos.items():
-        por_fecha = {p["fecha"]: p for p in historial.get(numero, [])}
-        for fecha, precio, desglose in nuevos:
-            existente = por_fecha.get(fecha)
-            if existente is not None:
-                if len(desglose) > 1 and "variantes" not in existente:
-                    existente["variantes"] = desglose
-                    desglosados += 1
-                continue
-            punto = {"fecha": fecha, "precio": precio}
-            if len(desglose) > 1:
-                punto["variantes"] = desglose
-                desglosados += 1
-            por_fecha[fecha] = punto
-            agregados += 1
-        puntos = [por_fecha[f] for f in sorted(por_fecha)]
-        historial[numero] = puntos[-MAX_PUNTOS_HISTORIAL:]
-    return agregados, desglosados
+    return desglose
 
 
 def main():
@@ -218,7 +184,7 @@ def main():
     parser.add_argument("--trabajo", default=".tcgcsv-dias", help="carpeta con lo extraído de cada día")
     parser.add_argument("--raiz", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     parser.add_argument("--solo", nargs="*", default=None)
-    parser.add_argument("--solo-bajar", action="store_true", help="solo baja y guarda los días, sin tocar el historial")
+    parser.add_argument("--solo-bajar", action="store_true", help="solo baja y guarda los días")
     args = parser.parse_args()
 
     desde = max(args.desde, PRIMER_ARCHIVO)
@@ -229,7 +195,7 @@ def main():
 
     indice = indice_de_productos(args.raiz, set(args.solo) if args.solo else None)
     archivos = sorted({rel for destinos in indice.values() for rel, _, _ in destinos})
-    print(f"{len(indice)} productos en {len(archivos)} archivos de historial; {len(fechas)} días ({fechas[0]} a {fechas[-1]})")
+    print(f"{len(indice)} productos en {len(archivos)} sets; {len(fechas)} días ({fechas[0]} a {fechas[-1]})")
 
     # Primero se baja lo que falte (una vez por día); después todo sale de --trabajo.
     sesion = requests.Session()
@@ -247,39 +213,26 @@ def main():
         print(f"{len(disponibles)} días guardados en {args.trabajo}.")
         return
 
-    total_agregados = total_desglosados = 0
-    dir_historial = os.path.join(args.raiz, "precios_historial")
+    escritos = 0
     for inicio in range(0, len(archivos), ARCHIVOS_POR_TANDA):
         tanda = set(archivos[inicio:inicio + ARCHIVOS_POR_TANDA])
-        nuevos = {rel: {} for rel in tanda}  # rel -> numero -> [(fecha, precio, desglose)]
+        dias_por_carta = {}  # (set_id, numero) -> {fecha: desglose}
         for fecha in disponibles:
             precios = precios_del_dia(fecha, args.trabajo, sesion)
             por_carta = {}
             for product_id, variantes in precios.items():
                 for rel, numero, nombre_producto in indice.get(product_id, ()):
                     if rel in tanda:
-                        por_carta.setdefault((rel, numero), []).append((variantes, nombre_producto))
-            for (rel, numero), lista in por_carta.items():
-                punto = punto_del_dia(lista)
-                if punto is not None:
-                    nuevos[rel].setdefault(numero, []).append((fecha, *punto))
-        for rel in sorted(tanda):
-            if not nuevos[rel]:
-                continue
-            ruta = os.path.join(dir_historial, rel)
-            with open(ruta, "r", encoding="utf-8") as f:
-                historial = json.load(f)
-            agregados, desglosados = aplicar(historial, nuevos[rel])
-            if agregados or desglosados:
-                with open(ruta, "w", encoding="utf-8") as f:
-                    json.dump(historial, f, ensure_ascii=False, indent=2, sort_keys=True)
-                    f.write("\n")
-                total_agregados += agregados
-                total_desglosados += desglosados
-        print(f"  {min(inicio + ARCHIVOS_POR_TANDA, len(archivos))}/{len(archivos)} archivos de historial listos")
+                        por_carta.setdefault((rel[:-5], numero), []).append((variantes, nombre_producto))
+            for carta, lista in por_carta.items():
+                desglose = desglose_del_dia(lista)
+                if desglose:
+                    dias_por_carta.setdefault(carta, {})[fecha] = desglose
+        for (set_id, numero), dias in sorted(dias_por_carta.items()):
+            escritos += variantes_por_carta.actualizar_carta(args.raiz, set_id, numero, dias, args.hasta)
+        print(f"  {min(inicio + ARCHIVOS_POR_TANDA, len(archivos))}/{len(archivos)} sets listos")
 
-    print(f"Listo: {total_agregados} puntos nuevos, {total_desglosados} puntos con desglose por variante.")
-
+    print(f"Listo: {escritos} archivos de carta escritos en {variantes_por_carta.CARPETA}/.")
 
 if __name__ == "__main__":
     main()
