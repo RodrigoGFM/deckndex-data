@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMI",
   "tcgplayerGroupId": 23875,
-  "actualizado": "2026-12-18T00:59:07Z",
+  "actualizado": "2026-12-19T00:54:50Z",
   "cartas": [
     {
       "productId": 596671,
@@ -325,7 +325,7 @@
       "variantes": {
         "Normal": {
           "low": 0.49,
-          "mid": 0.75,
+          "mid": 1.0,
           "high": 4.99,
           "market": null,
           "directLow": null
@@ -340,7 +340,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.75,
+          "mid": 1.0,
           "high": 4.99,
           "market": null,
           "directLow": null
@@ -384,8 +384,8 @@
       "numeroNormalizado": "28",
       "variantes": {
         "Normal": {
-          "low": 0.68,
-          "mid": 1.0,
+          "low": 0.25,
+          "mid": 0.9,
           "high": 4.99,
           "market": null,
           "directLow": null

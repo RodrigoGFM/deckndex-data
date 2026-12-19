@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM2L",
   "tcgplayerGroupId": 23678,
-  "actualizado": "2026-12-18T00:58:50Z",
+  "actualizado": "2026-12-19T00:54:33Z",
   "cartas": [
     {
       "productId": 571841,
@@ -205,8 +205,8 @@
       "numeroNormalizado": "15",
       "variantes": {
         "Normal": {
-          "low": 1.85,
-          "mid": 3.47,
+          "low": 3.25,
+          "mid": 3.5,
           "high": 5.0,
           "market": 3.25,
           "directLow": null
@@ -626,7 +626,7 @@
       "variantes": {
         "Normal": {
           "low": 0.99,
-          "mid": 1.96,
+          "mid": 1.98,
           "high": 5.0,
           "market": 1.99,
           "directLow": null
@@ -741,20 +741,6 @@
           "mid": 400.0,
           "high": 400.0,
           "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 571896,
-      "numero": "056/050",
-      "numeroNormalizado": "56",
-      "variantes": {
-        "Holofoil": {
-          "low": 18.0,
-          "mid": 18.0,
-          "high": 18.0,
-          "market": 7.5,
           "directLow": null
         }
       }

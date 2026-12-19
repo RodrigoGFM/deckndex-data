@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM5S",
   "tcgplayerGroupId": 23683,
-  "actualizado": "2026-12-18T00:58:54Z",
+  "actualizado": "2026-12-19T00:54:37Z",
   "cartas": [
     {
       "productId": 572060,
@@ -191,8 +191,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Holofoil": {
-          "low": 8.3,
-          "mid": 18.98,
+          "low": 8.0,
+          "mid": 15.0,
           "high": 26.97,
           "market": 23.98,
           "directLow": null
@@ -234,7 +234,7 @@
       "variantes": {
         "Normal": {
           "low": 0.74,
-          "mid": 0.85,
+          "mid": 0.88,
           "high": 0.99,
           "market": 0.85,
           "directLow": null
@@ -403,7 +403,7 @@
         "Normal": {
           "low": 0.15,
           "mid": 0.33,
-          "high": 0.34,
+          "high": 0.41,
           "market": 0.34,
           "directLow": null
         }
@@ -416,7 +416,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.36,
+          "mid": 0.38,
           "high": 1.19,
           "market": null,
           "directLow": null
@@ -472,7 +472,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.41,
+          "mid": 0.36,
           "high": 3.0,
           "market": 0.32,
           "directLow": null
@@ -486,7 +486,7 @@
       "variantes": {
         "Normal": {
           "low": 0.35,
-          "mid": 0.4,
+          "mid": 0.41,
           "high": 1.18,
           "market": 0.4,
           "directLow": null
@@ -514,7 +514,7 @@
       "variantes": {
         "Normal": {
           "low": 0.68,
-          "mid": 1.03,
+          "mid": 1.09,
           "high": 5.0,
           "market": 1.0,
           "directLow": null
@@ -598,23 +598,9 @@
       "variantes": {
         "Holofoil": {
           "low": 2.63,
-          "mid": 3.0,
+          "mid": 3.1,
           "high": 5.99,
           "market": 2.79,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 572104,
-      "numero": "045/066",
-      "numeroNormalizado": "45",
-      "variantes": {
-        "Holofoil": {
-          "low": 5.99,
-          "mid": 6.53,
-          "high": 9.0,
-          "market": 5.68,
           "directLow": null
         }
       }
@@ -668,7 +654,7 @@
       "variantes": {
         "Normal": {
           "low": 1.25,
-          "mid": 1.96,
+          "mid": 1.94,
           "high": 1.99,
           "market": 1.81,
           "directLow": null
@@ -684,7 +670,7 @@
           "low": 2.5,
           "mid": 4.12,
           "high": 4.47,
-          "market": 4.29,
+          "market": 4.11,
           "directLow": null
         }
       }

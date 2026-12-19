@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM5M",
   "tcgplayerGroupId": 23684,
-  "actualizado": "2026-12-18T00:58:54Z",
+  "actualizado": "2026-12-19T00:54:37Z",
   "cartas": [
     {
       "productId": 572255,
@@ -38,7 +38,7 @@
       "variantes": {
         "Normal": {
           "low": 5.0,
-          "mid": 6.82,
+          "mid": 6.0,
           "high": 9.95,
           "market": 6.48,
           "directLow": null
@@ -52,9 +52,9 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 4.48,
+          "mid": 3.75,
           "high": 4.49,
-          "market": 4.34,
+          "market": 4.37,
           "directLow": null
         }
       }
@@ -164,7 +164,7 @@
       "variantes": {
         "Normal": {
           "low": 0.9,
-          "mid": 1.68,
+          "mid": 1.86,
           "high": 6.0,
           "market": 1.86,
           "directLow": null
@@ -415,8 +415,8 @@
       "numeroNormalizado": "31",
       "variantes": {
         "Holofoil": {
-          "low": 2.69,
-          "mid": 2.9,
+          "low": 2.0,
+          "mid": 2.87,
           "high": 9.0,
           "market": 2.69,
           "directLow": null
@@ -626,7 +626,7 @@
       "variantes": {
         "Normal": {
           "low": 1.55,
-          "mid": 2.05,
+          "mid": 2.2,
           "high": 2.99,
           "market": 2.2,
           "directLow": null
@@ -951,6 +951,20 @@
           "mid": 16.0,
           "high": 16.0,
           "market": 15.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 572327,
+      "numero": "073/066",
+      "numeroNormalizado": "73",
+      "variantes": {
+        "Holofoil": {
+          "low": 88.0,
+          "mid": 88.0,
+          "high": 88.0,
+          "market": null,
           "directLow": null
         }
       }
