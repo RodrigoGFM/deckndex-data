@@ -36,8 +36,15 @@ runs:
         fi
         command -v rclone >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq rclone; }
         for carpeta in $CARPETAS; do
+          origen="$carpeta"
+          if [ "$carpeta" = precios_historial ]; then
+            # En git queda un punto por día; a la app se le manda una copia con los días viejos
+            # espaciados (menos de 100 puntos por año, ver scripts/espaciar_puntos.py).
+            origen="$(mktemp -d)"
+            python3 scripts/aligerar_historial.py "$carpeta" "$origen"
+          fi
           # --checksum: compara por MD5, porque el checkout le pone fecha nueva a todos los archivos.
-          rclone sync "$carpeta" "r2:deckndex-data/$carpeta" \
+          rclone sync "$origen" "r2:deckndex-data/$carpeta" \
             --checksum --transfers 16 --stats-one-line --stats 30s \
             --header-upload "Cache-Control: public, max-age=600"
         done

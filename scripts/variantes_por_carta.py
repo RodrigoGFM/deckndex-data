@@ -9,8 +9,8 @@ el dashboard lo necesitan así). El desglose por variante ("Holofoil", "Reverse 
 
 La app lo pide solo al abrir el gráfico de esa carta (unos 3 KB comprimido). Hay archivo solo para
 las cartas que alguna vez tuvieron más de una variante con precio: las demás ya tienen su única
-línea en precios_historial. Igual que TCGplayer con los rangos largos, lo viejo va agrupado: los
-últimos DIAS_DIARIOS días uno por día y el resto del año, uno por semana (el último de cada semana).
+línea en precios_historial. Trae el último año en menos de 100 puntos: lo reciente día por día y lo
+viejo cada vez más espaciado (ver espaciar_puntos.py).
 
 Estos archivos NO van en git (crecerían 16.000 archivos por día): son el estado. El workflow diario
 los baja de R2 (estado/precios_variantes.tar.gz), les agrega el día y los vuelve a subir. Si se
@@ -21,9 +21,9 @@ import json
 import os
 from datetime import date, timedelta
 
+from espaciar_puntos import DIAS_UN_ANIO, fechas_a_conservar
+
 CARPETA = "precios_variantes"
-DIAS_DIARIOS = 90
-DIAS_TOTALES = 366
 
 
 def nombre_de_archivo(numero):
@@ -57,26 +57,11 @@ def cargar(ruta):
 
 
 def reducir(por_fecha, hoy):
-    """Lo que se guarda: el último año, día por día los últimos DIAS_DIARIOS y antes uno por
-    semana (el último día con datos de cada semana ISO). Aplicarlo dos veces da lo mismo, así que
-    el archivo del día anterior sirve de estado."""
-    inicio = hoy - timedelta(days=DIAS_TOTALES - 1)
-    corte = hoy - timedelta(days=DIAS_DIARIOS - 1)
-    resultado = {}
-    ultima_de_semana = {}
-    for fecha in sorted(por_fecha):
-        if not por_fecha[fecha]:
-            continue
-        dia = date.fromisoformat(fecha)
-        if dia < inicio:
-            continue
-        if dia >= corte:
-            resultado[fecha] = por_fecha[fecha]
-        else:
-            ultima_de_semana[dia.isocalendar()[:2]] = fecha
-    for fecha in ultima_de_semana.values():
-        resultado[fecha] = por_fecha[fecha]
-    return resultado
+    """Lo que se guarda: el último año, con los días viejos espaciados. Aplicarlo dos veces da lo
+    mismo, así que el archivo del día anterior sirve de estado."""
+    inicio = (hoy - timedelta(days=DIAS_UN_ANIO - 1)).isoformat()
+    con_datos = [f for f, desglose in por_fecha.items() if desglose and f >= inicio]
+    return {f: por_fecha[f] for f in fechas_a_conservar(con_datos, hoy)}
 
 
 def serializar(por_fecha):

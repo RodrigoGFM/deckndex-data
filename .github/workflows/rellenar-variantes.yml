@@ -18,6 +18,7 @@ on:
     paths:
       - scripts/rellenar_variantes.py
       - scripts/variantes_por_carta.py
+      - scripts/espaciar_puntos.py
       - .github/workflows/rellenar-variantes.yml
   workflow_dispatch:
     inputs:
