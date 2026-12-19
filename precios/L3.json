@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-17T01:56:19Z",
+  "actualizado": "2026-12-19T00:53:44Z",
   "cartas": [
     {
       "productId": 608377,
@@ -55,7 +55,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 2.13,
+          "mid": 2.0,
           "high": 2.79,
           "market": 2.5,
           "directLow": null
@@ -115,7 +115,7 @@
       "variantes": {
         "1st Edition": {
           "low": 3.0,
-          "mid": 4.45,
+          "mid": 4.23,
           "high": 5.5,
           "market": 5.5,
           "directLow": null
@@ -137,6 +137,21 @@
         }
       },
       "nombreProducto": "Kricketune"
+    },
+    {
+      "productId": 608386,
+      "numero": "010/080",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "1st Edition": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 2.25,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ponyta"
     },
     {
       "productId": 608387,
@@ -162,7 +177,7 @@
           "low": 2.95,
           "mid": 4.2,
           "high": 5.0,
-          "market": 3.75,
+          "market": 3.0,
           "directLow": null
         }
       },
@@ -250,7 +265,7 @@
       "variantes": {
         "1st Edition": {
           "low": 4.0,
-          "mid": 7.0,
+          "mid": 5.52,
           "high": 7.5,
           "market": 7.33,
           "directLow": null
@@ -297,7 +312,7 @@
           "low": 8.99,
           "mid": 9.73,
           "high": 10.47,
-          "market": 12.99,
+          "market": 5.99,
           "directLow": null
         }
       },
@@ -452,7 +467,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.25,
-          "mid": 1.73,
+          "mid": 1.5,
           "high": 5.0,
           "market": 3.0,
           "directLow": null
@@ -541,8 +556,8 @@
       "numeroNormalizado": "38",
       "variantes": {
         "1st Edition": {
-          "low": 2.0,
-          "mid": 3.49,
+          "low": 1.99,
+          "mid": 3.24,
           "high": 4.95,
           "market": 5.0,
           "directLow": null
@@ -587,9 +602,9 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 19.99,
-          "mid": 39.58,
+          "mid": 39.98,
           "high": 999.0,
-          "market": 16.34,
+          "market": 39.15,
           "directLow": null
         }
       },
@@ -602,7 +617,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.65,
+          "mid": 1.5,
           "high": 2.0,
           "market": 1.4,
           "directLow": null
@@ -617,7 +632,7 @@
       "variantes": {
         "1st Edition": {
           "low": 2.0,
-          "mid": 2.99,
+          "mid": 2.97,
           "high": 3.5,
           "market": 1.43,
           "directLow": null
@@ -743,8 +758,8 @@
       "numeroNormalizado": "51",
       "variantes": {
         "1st Edition": {
-          "low": 4.29,
-          "mid": 4.62,
+          "low": 3.99,
+          "mid": 4.29,
           "high": 4.95,
           "market": 5.5,
           "directLow": null
@@ -763,6 +778,13 @@
           "high": 25.0,
           "market": 0.99,
           "directLow": null
+        },
+        "Unlimited Holofoil": {
+          "low": 8.0,
+          "mid": 8.0,
+          "high": 8.0,
+          "market": null,
+          "directLow": null
         }
       },
       "nombreProducto": "Drapion"
@@ -773,10 +795,10 @@
       "numeroNormalizado": "53",
       "variantes": {
         "1st Edition": {
-          "low": 2.0,
-          "mid": 2.5,
+          "low": 1.0,
+          "mid": 2.49,
           "high": 6.29,
-          "market": 4.25,
+          "market": 4.16,
           "directLow": null
         }
       },
@@ -848,8 +870,8 @@
       "numeroNormalizado": "60",
       "variantes": {
         "1st Edition": {
-          "low": 3.99,
-          "mid": 5.99,
+          "low": 7.99,
+          "mid": 7.99,
           "high": 7.99,
           "market": 7.79,
           "directLow": null
@@ -879,7 +901,7 @@
       "variantes": {
         "1st Edition": {
           "low": 2.5,
-          "mid": 2.95,
+          "mid": 2.94,
           "high": 3.5,
           "market": 3.5,
           "directLow": null
@@ -923,9 +945,9 @@
       "numeroNormalizado": "65",
       "variantes": {
         "1st Edition": {
-          "low": 2.0,
-          "mid": 3.0,
-          "high": 4.0,
+          "low": 4.0,
+          "mid": 4.25,
+          "high": 4.5,
           "market": 5.0,
           "directLow": null
         }
@@ -939,8 +961,8 @@
       "variantes": {
         "1st Edition": {
           "low": 2.75,
-          "mid": 4.99,
-          "high": 5.0,
+          "mid": 5.0,
+          "high": 5.03,
           "market": 5.08,
           "directLow": null
         }
@@ -1050,7 +1072,7 @@
         },
         "Unlimited Holofoil": {
           "low": 99.99,
-          "mid": 440.63,
+          "mid": 445.32,
           "high": 450.0,
           "market": null,
           "directLow": null
@@ -1094,8 +1116,8 @@
       "numeroNormalizado": "78",
       "variantes": {
         "1st Edition": {
-          "low": 5.0,
-          "mid": 5.49,
+          "low": 5.49,
+          "mid": 5.5,
           "high": 5.5,
           "market": 5.0,
           "directLow": null
@@ -1372,21 +1394,6 @@
         }
       },
       "nombreProducto": "Grumpig (Mirror Holofoil)"
-    },
-    {
-      "productId": 608499,
-      "numero": "042/080",
-      "numeroNormalizado": "42",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 15.0,
-          "mid": 15.0,
-          "high": 15.0,
-          "market": 0.35,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Machop (Mirror Holofoil)"
     },
     {
       "productId": 608506,

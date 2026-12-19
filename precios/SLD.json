@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SLD",
   "tcgplayerGroupId": 23866,
-  "actualizado": "2026-12-17T01:57:00Z",
+  "actualizado": "2026-12-19T00:54:24Z",
   "cartas": [
     {
       "productId": 596220,
@@ -38,7 +38,7 @@
       "variantes": {
         "Normal": {
           "low": 0.1,
-          "mid": 0.54,
+          "mid": 0.25,
           "high": 0.97,
           "market": null,
           "directLow": null
@@ -52,8 +52,8 @@
       "variantes": {
         "Normal": {
           "low": 0.1,
-          "mid": 0.47,
-          "high": 3.0,
+          "mid": 0.17,
+          "high": 0.47,
           "market": 0.1,
           "directLow": null
         }
@@ -65,7 +65,7 @@
       "numeroNormalizado": "12",
       "variantes": {
         "Normal": {
-          "low": 0.47,
+          "low": 0.25,
           "mid": 0.47,
           "high": 1.89,
           "market": null,
@@ -93,8 +93,8 @@
       "numeroNormalizado": "19",
       "variantes": {
         "Normal": {
-          "low": 0.21,
-          "mid": 0.47,
+          "low": 0.2,
+          "mid": 0.34,
           "high": 0.88,
           "market": null,
           "directLow": null
@@ -192,7 +192,7 @@
       "variantes": {
         "Normal": {
           "low": 0.29,
-          "mid": 3.29,
+          "mid": 3.15,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -234,9 +234,9 @@
       "variantes": {
         "Holofoil": {
           "low": 1.95,
-          "mid": 3.99,
+          "mid": 3.98,
           "high": 6.5,
-          "market": 4.01,
+          "market": 3.74,
           "directLow": null
         }
       }
@@ -248,9 +248,9 @@
       "variantes": {
         "Holofoil": {
           "low": 1.91,
-          "mid": 2.21,
+          "mid": 2.19,
           "high": 4.89,
-          "market": 2.27,
+          "market": 2.23,
           "directLow": null
         }
       }
@@ -262,7 +262,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 3.95,
+          "mid": 3.0,
           "high": 5.0,
           "market": 0.09,
           "directLow": null

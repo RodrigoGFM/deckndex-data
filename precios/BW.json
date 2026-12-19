@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BW",
   "tcgplayerGroupId": 24514,
-  "actualizado": "2026-12-17T01:56:12Z",
+  "actualizado": "2026-12-19T00:53:37Z",
   "cartas": [
     {
       "productId": 660440,
@@ -107,8 +107,8 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 9.99,
-          "mid": 10.0,
+          "low": 7.0,
+          "mid": 8.5,
           "high": 10.0,
           "market": null,
           "directLow": null
@@ -172,20 +172,6 @@
       }
     },
     {
-      "productId": 660462,
-      "numero": "023/048",
-      "numeroNormalizado": "23",
-      "variantes": {
-        "Normal": {
-          "low": 0.99,
-          "mid": 0.99,
-          "high": 0.99,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 660475,
       "numero": "036/048",
       "numeroNormalizado": "36",
@@ -195,20 +181,6 @@
           "mid": 20.0,
           "high": 20.0,
           "market": 15.0,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 660476,
-      "numero": "037/048",
-      "numeroNormalizado": "37",
-      "variantes": {
-        "Normal": {
-          "low": 6.0,
-          "mid": 6.0,
-          "high": 6.0,
-          "market": null,
           "directLow": null
         }
       }
