@@ -39,7 +39,7 @@ runs:
           origen="$carpeta"
           if [ "$carpeta" = precios_historial ]; then
             # En git queda un punto por día; a la app se le manda una copia con los días viejos
-            # espaciados (menos de 100 puntos por año, ver scripts/espaciar_puntos.py).
+            # espaciados (unos 130 puntos por año, ver scripts/espaciar_puntos.py).
             origen="$(mktemp -d)"
             python3 scripts/aligerar_historial.py "$carpeta" "$origen"
           fi

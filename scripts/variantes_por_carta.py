@@ -9,7 +9,7 @@ el dashboard lo necesitan así). El desglose por variante ("Holofoil", "Reverse 
 
 La app lo pide solo al abrir el gráfico de esa carta (unos 3 KB comprimido). Hay archivo solo para
 las cartas que alguna vez tuvieron más de una variante con precio: las demás ya tienen su única
-línea en precios_historial. Trae el último año en menos de 100 puntos: lo reciente día por día y lo
+línea en precios_historial. Trae el último año en unos 130 puntos: lo reciente día por día y lo
 viejo cada vez más espaciado (ver espaciar_puntos.py).
 
 Estos archivos NO van en git (crecerían 16.000 archivos por día): son el estado. El workflow diario

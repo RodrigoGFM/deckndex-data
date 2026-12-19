@@ -2,7 +2,7 @@
 
 En git queda el historial completo, un punto por día. La app baja el archivo entero de un set para
 graficar una carta, y con un año de datos serían 365 puntos por carta; acá se escribe una copia con
-los puntos espaciados (ver espaciar_puntos.py: menos de 100 por año). La usa .github/actions/subir-a-r2.
+los puntos espaciados (ver espaciar_puntos.py: unos 130 por año). La usa .github/actions/subir-a-r2.
 
 Uso: python scripts/aligerar_historial.py ORIGEN DESTINO
 """
