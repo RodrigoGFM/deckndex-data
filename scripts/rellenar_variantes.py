@@ -158,6 +158,8 @@ def precios_del_dia(fecha, dir_trabajo, sesion):
                         "market": fila.get("marketPrice"),
                         "directLow": fila.get("directLowPrice"),
                     }
+    if not precios:
+        raise RuntimeError(f"El archivo de {fecha} no trae precios de Pokémon: ¿cambió el formato?")
     with gzip.open(ruta_dia + ".tmp", "wt", encoding="utf-8") as f:
         json.dump(precios, f, separators=(",", ":"))
     os.replace(ruta_dia + ".tmp", ruta_dia)

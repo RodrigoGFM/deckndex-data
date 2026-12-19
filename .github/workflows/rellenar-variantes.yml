@@ -30,6 +30,10 @@ on:
         description: Último día (AAAA-MM-DD). Vacío = ayer.
         required: false
         default: ""
+      desde_cero:
+        description: Armar todo de nuevo aunque no se pueda bajar el estado de R2 (solo si se perdió).
+        type: boolean
+        default: false
       publicar:
         description: Subir a R2 (si no, solo deja el artefacto para revisar).
         type: boolean
@@ -99,6 +103,15 @@ jobs:
           accion: bajar
           access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
           secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+
+      - name: No seguir sin el estado de R2
+        # Con solo unos días y sin el estado, se publicaría un historial casi vacío.
+        if: env.PUBLICAR == 'true' && !inputs.desde_cero
+        run: |
+          if [ ! -d precios_variantes ]; then
+            echo "::error::No se pudo bajar el estado de R2. Si se perdió, correr con desde_cero y sin fechas."
+            exit 1
+          fi
 
       - name: Rellenar
         run: |

@@ -59,8 +59,10 @@ runs:
               exit 0
             fi
             tar -czf /tmp/estado.tar.gz precios_variantes
+            # --max-delete: si faltaran muchas cartas es que algo salió mal; falla antes de borrarlas
+            # de R2 y de pisar el estado.
             rclone sync precios_variantes "r2:deckndex-data/precios_variantes" \
-              --checksum --transfers 32 --stats-one-line --stats 30s \
+              --max-delete 500 --checksum --transfers 32 --stats-one-line --stats 30s \
               --header-upload "Cache-Control: public, max-age=600"
             rclone copyto /tmp/estado.tar.gz "$estado"
             ;;
