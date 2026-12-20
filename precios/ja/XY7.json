@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XY7",
   "tcgplayerGroupId": 23924,
-  "actualizado": "2026-12-19T17:46:12Z",
+  "actualizado": "2026-12-20T00:03:09Z",
   "cartas": [
     {
       "productId": 603898,
@@ -40,7 +40,7 @@
           "low": 57.74,
           "mid": 57.74,
           "high": 57.74,
-          "market": 33.33,
+          "market": 35.0,
           "directLow": null
         }
       }
@@ -94,7 +94,7 @@
       "variantes": {
         "1st Edition": {
           "low": 0.7,
-          "mid": 1.0,
+          "mid": 1.05,
           "high": 1.65,
           "market": 1.0,
           "directLow": null
@@ -150,8 +150,8 @@
       "variantes": {
         "Unlimited": {
           "low": 4.0,
-          "mid": 6.85,
-          "high": 9.69,
+          "mid": 7.75,
+          "high": 11.49,
           "market": 4.0,
           "directLow": null
         },
@@ -290,15 +290,15 @@
       "variantes": {
         "Unlimited": {
           "low": 4.0,
-          "mid": 6.15,
+          "mid": 5.8,
           "high": 7.7,
           "market": 7.0,
           "directLow": null
         },
         "1st Edition": {
           "low": 3.19,
-          "mid": 4.95,
-          "high": 9.0,
+          "mid": 4.9,
+          "high": 7.24,
           "market": 5.0,
           "directLow": null
         }
@@ -388,7 +388,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.45,
-          "mid": 1.93,
+          "mid": 1.88,
           "high": 2.0,
           "market": 1.9,
           "directLow": null
@@ -433,6 +433,13 @@
           "mid": 26.25,
           "high": 26.25,
           "market": 25.0,
+          "directLow": null
+        },
+        "1st Edition Holofoil": {
+          "low": 25.0,
+          "mid": 25.0,
+          "high": 25.0,
+          "market": 24.04,
           "directLow": null
         }
       }
@@ -605,7 +612,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.25,
-          "mid": 2.28,
+          "mid": 2.39,
           "high": 5.0,
           "market": 2.28,
           "directLow": null
@@ -774,27 +781,13 @@
       }
     },
     {
-      "productId": 603947,
-      "numero": "088/081",
-      "numeroNormalizado": "88",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 140.0,
-          "mid": 140.0,
-          "high": 140.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 603948,
       "numero": "019/081",
       "numeroNormalizado": "19",
       "variantes": {
         "1st Edition": {
           "low": 2.95,
-          "mid": 3.2,
+          "mid": 3.45,
           "high": 5.0,
           "market": 4.05,
           "directLow": null
@@ -1220,8 +1213,8 @@
       "numeroNormalizado": "83",
       "variantes": {
         "1st Edition Holofoil": {
-          "low": 300.0,
-          "mid": 350.0,
+          "low": 399.99,
+          "mid": 399.99,
           "high": 399.99,
           "market": null,
           "directLow": null
@@ -1243,20 +1236,6 @@
       }
     },
     {
-      "productId": 603975,
-      "numero": "082/081",
-      "numeroNormalizado": "82",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 150.0,
-          "mid": 150.0,
-          "high": 150.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 603976,
       "numero": "073/081",
       "numeroNormalizado": "73",
@@ -1269,7 +1248,7 @@
           "directLow": null
         },
         "1st Edition": {
-          "low": 1.95,
+          "low": 1.99,
           "mid": 2.0,
           "high": 2.0,
           "market": 2.0,
@@ -1565,7 +1544,7 @@
         "1st Edition": {
           "low": 3.99,
           "mid": 8.0,
-          "high": 9.0,
+          "high": 8.0,
           "market": 8.5,
           "directLow": null
         }

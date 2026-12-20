@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "S5I",
   "tcgplayerGroupId": 23621,
-  "actualizado": "2026-12-19T17:44:39Z",
+  "actualizado": "2026-12-20T00:01:43Z",
   "cartas": [
     {
       "productId": 568949,
@@ -38,7 +38,7 @@
       "variantes": {
         "Normal": {
           "low": 0.12,
-          "mid": 0.2,
+          "mid": 0.22,
           "high": 0.88,
           "market": 0.2,
           "directLow": null
@@ -191,7 +191,7 @@
       "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 0.2,
+          "low": 0.19,
           "mid": 0.2,
           "high": 0.27,
           "market": 0.2,
@@ -206,7 +206,7 @@
       "variantes": {
         "Normal": {
           "low": 0.18,
-          "mid": 0.25,
+          "mid": 0.26,
           "high": 0.88,
           "market": 0.28,
           "directLow": null
@@ -304,7 +304,7 @@
       "variantes": {
         "Normal": {
           "low": 0.18,
-          "mid": 0.28,
+          "mid": 0.27,
           "high": 0.79,
           "market": 0.27,
           "directLow": null
@@ -346,7 +346,7 @@
       "variantes": {
         "Normal": {
           "low": 1.21,
-          "mid": 2.0,
+          "mid": 1.81,
           "high": 2.26,
           "market": 1.61,
           "directLow": null
@@ -373,8 +373,8 @@
       "numeroNormalizado": "27",
       "variantes": {
         "Holofoil": {
-          "low": 3.13,
-          "mid": 4.04,
+          "low": 4.94,
+          "mid": 4.94,
           "high": 4.94,
           "market": 2.85,
           "directLow": null
@@ -402,7 +402,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.49,
+          "mid": 0.46,
           "high": 0.79,
           "market": 0.46,
           "directLow": null
@@ -472,7 +472,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.39,
-          "mid": 0.47,
+          "mid": 0.45,
           "high": 1.99,
           "market": 0.42,
           "directLow": null
@@ -502,7 +502,7 @@
           "low": 0.29,
           "mid": 0.5,
           "high": 1.82,
-          "market": 0.4,
+          "market": 0.39,
           "directLow": null
         }
       }
@@ -569,8 +569,8 @@
       "numeroNormalizado": "41",
       "variantes": {
         "Normal": {
-          "low": 0.95,
-          "mid": 1.47,
+          "low": 0.78,
+          "mid": 0.95,
           "high": 1.98,
           "market": 0.76,
           "directLow": null
@@ -640,7 +640,7 @@
       "variantes": {
         "Holofoil": {
           "low": 0.5,
-          "mid": 1.27,
+          "mid": 1.29,
           "high": 3.13,
           "market": 1.29,
           "directLow": null
@@ -710,7 +710,7 @@
       "variantes": {
         "Normal": {
           "low": 0.1,
-          "mid": 0.25,
+          "mid": 0.24,
           "high": 0.88,
           "market": 0.22,
           "directLow": null
@@ -738,7 +738,7 @@
       "variantes": {
         "Normal": {
           "low": 0.1,
-          "mid": 0.2,
+          "mid": 0.21,
           "high": 0.79,
           "market": 0.05,
           "directLow": null
@@ -1060,9 +1060,9 @@
       "variantes": {
         "Holofoil": {
           "low": 2.31,
-          "mid": 3.8,
+          "mid": 3.99,
           "high": 5.45,
-          "market": 2.43,
+          "market": 2.59,
           "directLow": null
         }
       }
@@ -1087,8 +1087,8 @@
       "numeroNormalizado": "80",
       "variantes": {
         "Holofoil": {
-          "low": 21.62,
-          "mid": 24.67,
+          "low": 23.02,
+          "mid": 23.02,
           "high": 27.67,
           "market": 23.02,
           "directLow": null
@@ -1203,6 +1203,20 @@
           "mid": 4.0,
           "high": 5.21,
           "market": 5.51,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 569038,
+      "numero": "089/070",
+      "numeroNormalizado": "89",
+      "variantes": {
+        "Holofoil": {
+          "low": 39.99,
+          "mid": 39.99,
+          "high": 39.99,
+          "market": 41.33,
           "directLow": null
         }
       }

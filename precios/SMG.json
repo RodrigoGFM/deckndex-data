@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMG",
   "tcgplayerGroupId": 23886,
-  "actualizado": "2026-12-19T17:45:23Z",
+  "actualizado": "2026-12-20T00:02:24Z",
   "cartas": [
     {
       "productId": 599089,
@@ -12,6 +12,20 @@
           "low": 3.69,
           "mid": 3.69,
           "high": 3.69,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 599091,
+      "numero": "005/041",
+      "numeroNormalizado": "5",
+      "variantes": {
+        "Normal": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
           "market": null,
           "directLow": null
         }
