@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "PPD",
   "tcgplayerGroupId": 23945,
-  "actualizado": "2026-12-20T00:01:31Z",
+  "actualizado": "2026-12-21T00:40:35Z",
   "cartas": [
     {
       "productId": 604921,
@@ -27,6 +27,20 @@
           "mid": 5.0,
           "high": 6.89,
           "market": 5.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604923,
+      "numero": "013/017",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Normal": {
+          "low": 7.77,
+          "mid": 7.77,
+          "high": 7.77,
+          "market": null,
           "directLow": null
         }
       }

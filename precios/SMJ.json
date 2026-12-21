@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMJ",
   "tcgplayerGroupId": 23873,
-  "actualizado": "2026-12-20T00:02:26Z",
+  "actualizado": "2026-12-21T00:41:30Z",
   "cartas": [
     {
       "productId": 596614,
@@ -88,20 +88,6 @@
       }
     },
     {
-      "productId": 596623,
-      "numero": "026/035",
-      "numeroNormalizado": "26",
-      "variantes": {
-        "Normal": {
-          "low": 0.25,
-          "mid": 0.25,
-          "high": 0.25,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 596627,
       "numero": "025/035",
       "numeroNormalizado": "25",
@@ -164,7 +150,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 2.5,
+          "mid": 2.0,
           "high": 2.99,
           "market": 1.0,
           "directLow": null
@@ -206,7 +192,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 10.0,
+          "mid": 7.5,
           "high": 12.0,
           "market": null,
           "directLow": null
@@ -233,9 +219,9 @@
       "numeroNormalizado": "6",
       "variantes": {
         "Normal": {
-          "low": 2.99,
-          "mid": 3.5,
-          "high": 4.0,
+          "low": 4.0,
+          "mid": 4.5,
+          "high": 5.0,
           "market": null,
           "directLow": null
         }
@@ -290,8 +276,8 @@
       "variantes": {
         "Normal": {
           "low": 12.0,
-          "mid": 13.5,
-          "high": 15.0,
+          "mid": 12.0,
+          "high": 12.0,
           "market": 15.0,
           "directLow": null
         }
@@ -321,20 +307,6 @@
           "mid": 12.5,
           "high": 15.0,
           "market": 12.5,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596647,
-      "numero": "016/035",
-      "numeroNormalizado": "16",
-      "variantes": {
-        "Normal": {
-          "low": 0.1,
-          "mid": 0.1,
-          "high": 0.1,
-          "market": null,
           "directLow": null
         }
       }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVI",
   "tcgplayerGroupId": 23822,
-  "actualizado": "2026-12-20T00:02:57Z",
+  "actualizado": "2026-12-21T00:42:02Z",
   "cartas": [
     {
       "productId": 593363,
@@ -520,8 +520,8 @@
       "numeroNormalizado": "44",
       "variantes": {
         "Normal": {
-          "low": 1.5,
-          "mid": 2.13,
+          "low": 2.75,
+          "mid": 2.75,
           "high": 2.75,
           "market": 2.0,
           "directLow": null
@@ -538,6 +538,20 @@
           "mid": 6.23,
           "high": 6.23,
           "market": 6.23,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 593408,
+      "numero": "046/066",
+      "numeroNormalizado": "46",
+      "variantes": {
+        "Normal": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 20.0,
+          "market": 19.0,
           "directLow": null
         }
       }
@@ -744,9 +758,9 @@
       "numeroNormalizado": "gra",
       "variantes": {
         "Normal": {
-          "low": 0.91,
-          "mid": 0.91,
-          "high": 0.91,
+          "low": 0.7,
+          "mid": 0.7,
+          "high": 0.7,
           "market": 0.25,
           "directLow": null
         }

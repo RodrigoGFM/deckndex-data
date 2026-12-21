@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BKB",
   "tcgplayerGroupId": 23946,
-  "actualizado": "2026-12-20T00:01:07Z",
+  "actualizado": "2026-12-21T00:40:11Z",
   "cartas": [
     {
       "productId": 604942,
@@ -23,8 +23,8 @@
       "numeroNormalizado": "15",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 2.49,
+          "low": 2.0,
+          "mid": 3.0,
           "high": 4.0,
           "market": 1.0,
           "directLow": null
@@ -55,6 +55,20 @@
           "mid": 0.76,
           "high": 2.5,
           "market": 1.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604947,
+      "numero": "010/018",
+      "numeroNormalizado": "10",
+      "variantes": {
+        "Normal": {
+          "low": 1.0,
+          "mid": 1.0,
+          "high": 1.0,
+          "market": null,
           "directLow": null
         }
       }
