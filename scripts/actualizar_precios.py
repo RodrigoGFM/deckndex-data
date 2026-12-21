@@ -440,6 +440,21 @@ def valor_de_variante(variante):
     return min(publicados) if publicados else None
 
 
+def agregar_al_desglose(desglose, variantes, nombre_producto):
+    """Suma a [desglose] ({clave: valor}) cada variante de un producto de tcgcsv. Si dos productos
+    dan la misma clave, queda el mayor valor."""
+    for variante, datos in variantes.items():
+        nombre = clave_de_variante(variante, nombre_producto)
+        valor = valor_de_variante(datos or {})
+        if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
+            desglose[nombre] = valor
+
+
+# Desglose por variante de hoy de cada set procesado ({set_id: {numero: {clave: valor}}}), para
+# combinarlo con las versiones aparte de cada carta (agregar_extras_a_variantes).
+_desgloses_de_hoy = {}
+
+
 def actualizar_historial_de_set(set_id, entradas, hoy):
     """Agrega, en precios_historial/<set_id>.json, un punto de precio de HOY por cada número de
     carta distinto de este set -- separado de precios/<set_id>.json a propósito (ver el comentario
@@ -459,7 +474,6 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
     historial = cargar_historial_existente(set_id)
 
     precio_por_numero = {}
-    variantes_por_numero = {}
     for entrada in entradas:
         precio = precio_representativo(entrada.get("variantes", {}))
         if precio is None:
@@ -467,16 +481,22 @@ def actualizar_historial_de_set(set_id, entradas, hoy):
         numero = entrada["numeroNormalizado"]
         if precio_por_numero.get(numero) is None or precio > precio_por_numero[numero]:
             precio_por_numero[numero] = precio
-        desglose = variantes_por_numero.setdefault(numero, {})
-        for variante, datos in entrada.get("variantes", {}).items():
-            nombre = clave_de_variante(variante, entrada.get("nombreProducto"))
-            valor = valor_de_variante(datos or {})
-            if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
-                desglose[nombre] = valor
 
     if not precio_por_numero:
         return  # ninguna carta de este set tiene precio hoy -- no tocamos su historial
 
+    variantes_por_numero = {}
+    for entrada in entradas:
+        agregar_al_desglose(
+            variantes_por_numero.setdefault(entrada["numeroNormalizado"], {}),
+            entrada.get("variantes", {}),
+            entrada.get("nombreProducto"),
+        )
+    # Las versiones aparte (variantes-extra.json) se suman al final del día, en
+    # agregar_extras_a_variantes: acá solo se guarda lo del set para combinarlo con ellas.
+    # Un set puede pasar por acá más de una vez en el día (cartas agregadas a mano): se combinan.
+    for numero, desglose in variantes_por_numero.items():
+        _desgloses_de_hoy.setdefault(set_id, {}).setdefault(numero, {}).update(desglose)
     variantes_por_carta.actualizar_set(RAIZ, set_id, variantes_por_numero, hoy)
 
     cambio = False
@@ -858,6 +878,69 @@ def procesar_prize_pack(sets_tcgdex):
 ARCHIVO_VARIANTES_EXTRA = os.path.join(RAIZ, "variantes-extra.json")
 
 
+def versiones_extra_por_carta(raiz):
+    """Versiones aparte de variantes-extra.json que van en el gráfico por variante de su carta:
+    {(set_id, numeroNormalizado): [(productId, nombre, impresion)]}. Quedan afuera las que no
+    tienen producto de TCGplayer, las de sets sin historial y las cuyo producto ya es de esa misma
+    carta en precios/<set>.json (esas ya tienen su línea). El nombre es el que muestra la app
+    ("Holo (Play! Pokémon – Pokémon Day 2026)"), y la app lo deja igual en la leyenda."""
+    with open(os.path.join(raiz, "variantes-extra.json"), "r", encoding="utf-8") as f:
+        por_carta = json.load(f)
+    propios_por_set = {}
+    resultado = {}
+    for card_id, versiones in sorted(por_carta.items()):
+        set_id, _, local_id = card_id.rpartition("-")
+        if set_id not in propios_por_set:
+            propios = None
+            ruta = os.path.join(raiz, "precios", f"{set_id}.json")
+            if os.path.exists(os.path.join(raiz, "precios_historial", f"{set_id}.json")) and os.path.exists(ruta):
+                propios = {}
+                with open(ruta, "r", encoding="utf-8") as f:
+                    for carta in json.load(f).get("cartas", []):
+                        propios.setdefault(carta.get("numeroNormalizado"), set()).add(carta.get("productId"))
+            propios_por_set[set_id] = propios
+        propios = propios_por_set[set_id]
+        if propios is None:
+            continue
+        numero = normalizar_numero(local_id)
+        for v in versiones:
+            product_id = v.get("productId")
+            if product_id and v.get("nombre") and product_id not in propios.get(numero, ()):
+                resultado.setdefault((set_id, numero), []).append((product_id, v["nombre"], v.get("impresion")))
+    return resultado
+
+
+def valor_de_version_extra(variantes, impresion):
+    """Lo que vale una versión aparte, como en la app (TcgCsvPricing.variantesExtra): la variante
+    de su impresión o, si no viene, la primera."""
+    datos = variantes.get(impresion) if impresion in variantes else next(iter(variantes.values()), None)
+    return valor_de_variante(datos or {})
+
+
+def agregar_extras_al_desglose(desglose, extras, precios):
+    """Suma a [desglose] de una carta sus versiones aparte ([(productId, nombre, impresion)]) con
+    [precios] ({productId: {subTypeName: {...}}}). Nunca pisa una variante propia del set."""
+    propias = set(desglose)
+    for product_id, nombre, impresion in extras:
+        valor = valor_de_version_extra(precios.get(product_id) or {}, impresion)
+        if valor is not None and nombre not in propias and (desglose.get(nombre) is None or valor > desglose[nombre]):
+            desglose[nombre] = valor
+
+
+def agregar_extras_a_variantes(salida_extra, hoy):
+    """Punto de hoy de las versiones aparte en el gráfico por variante de cada carta, junto con
+    las variantes del set (si el set se procesó hoy): así una carta con una sola variante propia
+    y una versión aparte también tiene su archivo."""
+    precios = {e["productId"]: e.get("variantes") or {} for e in salida_extra["cartas"] if e.get("productId")}
+    por_set = {}
+    for (set_id, numero), extras in versiones_extra_por_carta(RAIZ).items():
+        desglose = dict(_desgloses_de_hoy.get(set_id, {}).get(numero, {}))
+        agregar_extras_al_desglose(desglose, extras, precios)
+        if desglose:
+            por_set.setdefault(set_id, {})[numero] = desglose
+    return sum(variantes_por_carta.actualizar_set(RAIZ, s, d, hoy) for s, d in sorted(por_set.items()))
+
+
 def procesar_variantes_extra():
     """Arma precios/variantes_extra.json: cada versión de variantes-extra.json con su precio de hoy
     (los precios de tcgcsv vienen por grupo, así que se pide cada grupo una sola vez). Las versiones
@@ -1146,6 +1229,7 @@ def main():
             json.dump(salida, f, ensure_ascii=False, separators=(",", ":"))
             f.write("\n")
         print(f"  {len(salida['cartas'])} versiones.")
+        print(f"  {agregar_extras_a_variantes(salida, hoy)} archivos de precio por variante con versiones aparte.")
     except Exception as e:  # noqa: BLE001
         print(f"  ERROR armando las otras versiones: {e}")
 

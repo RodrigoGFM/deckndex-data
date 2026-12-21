@@ -7,7 +7,9 @@ Por qué existe: el script diario (actualizar_precios.py) agrega a esos archivos
 arma el año anterior de una vez, y sirve para rearmarlos si se pierde el estado de R2. Mismos
 criterios que el diario: valor_de_variante por variante y, si varios productos comparten número,
 cada uno va aparte (clave_de_variante: "Unlimited Holofoil (Shadowless)", "Holofoil (Black Dot
-Error)"). Se mezcla con lo que ya haya en precios_variantes/ (el estado bajado de R2).
+Error)"). También van las versiones aparte de cada carta (sellos, Play! Pokémon...: las de
+variantes-extra.json con producto de TCGplayer), con el nombre que muestra la app. Se mezcla con lo
+que ya haya en precios_variantes/ (el estado bajado de R2).
 
 Reglas de tcgcsv que respeta (ver https://tcgcsv.com/docs, "usage guidelines"):
   - Cada archivo se baja UNA vez: los archivos no cambian. Lo que se saca de cada uno (los precios
@@ -42,8 +44,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from actualizar_precios import (  # noqa: E402
     CATEGORIA_POKEMON_JAPON,
     HEADERS,
-    clave_de_variante,
-    valor_de_variante,
+    agregar_al_desglose,
+    agregar_extras_al_desglose,
+    versiones_extra_por_carta,
 )
 import variantes_por_carta  # noqa: E402
 
@@ -60,8 +63,8 @@ ARCHIVOS_POR_TANDA = 80
 # --- Paso 1: qué productos importan y en qué historial van ---
 
 def indice_de_productos(raiz, solo):
-    """productId -> [(archivo de historial relativo, numeroNormalizado, nombreProducto)], solo para sets que ya
-    tienen historial (precios/X.json -> precios_historial/X.json; precios/ja/X.json -> ja/X.json)."""
+    """productId -> [(archivo de historial relativo, numeroNormalizado, nombreProducto, extra)], solo para sets que ya
+    tienen historial (extra: (productId, nombre, impresion) si es una versión aparte, si no None) (precios/X.json -> precios_historial/X.json; precios/ja/X.json -> ja/X.json)."""
     dir_precios = os.path.join(raiz, "precios")
     dir_historial = os.path.join(raiz, "precios_historial")
     indice = {}
@@ -82,7 +85,14 @@ def indice_de_productos(raiz, solo):
                 numero = carta.get("numeroNormalizado")
                 product_id = carta.get("productId")
                 if numero and product_id:
-                    indice.setdefault(product_id, []).append((relativo, numero, carta.get("nombreProducto")))
+                    indice.setdefault(product_id, []).append((relativo, numero, carta.get("nombreProducto"), None))
+    # Versiones aparte (sellos, Play! Pokémon...: variantes-extra.json), con su nombre e impresión.
+    if os.path.exists(os.path.join(raiz, "variantes-extra.json")):
+        for (set_id, numero), extras in versiones_extra_por_carta(raiz).items():
+            if solo and set_id not in solo:
+                continue
+            for product_id, nombre, impresion in extras:
+                indice.setdefault(product_id, []).append((set_id + ".json", numero, None, (product_id, nombre, impresion)))
     return indice
 
 
@@ -166,15 +176,14 @@ def precios_del_dia(fecha, dir_trabajo, sesion):
     return precios
 
 
-def desglose_del_dia(productos):
-    """{variante: valor} de una carta a partir de [(variantes, nombreProducto)] de sus productos."""
+def desglose_del_dia(productos, precios):
+    """{variante: valor} de una carta a partir de [(variantes, nombreProducto, extra)] de sus
+    productos: primero los del set y después las versiones aparte, que no pisan a los del set."""
     desglose = {}
-    for variantes, nombre_producto in productos:
-        for variante, datos in variantes.items():
-            nombre = clave_de_variante(variante, nombre_producto)
-            valor = valor_de_variante(datos or {})
-            if valor is not None and (desglose.get(nombre) is None or valor > desglose[nombre]):
-                desglose[nombre] = valor
+    for variantes, nombre_producto, extra in productos:
+        if extra is None:
+            agregar_al_desglose(desglose, variantes, nombre_producto)
+    agregar_extras_al_desglose(desglose, [e for _, _, e in productos if e is not None], precios)
     return desglose
 
 
@@ -196,7 +205,7 @@ def main():
     os.makedirs(args.trabajo, exist_ok=True)
 
     indice = indice_de_productos(args.raiz, set(args.solo) if args.solo else None)
-    archivos = sorted({rel for destinos in indice.values() for rel, _, _ in destinos})
+    archivos = sorted({destino[0] for destinos in indice.values() for destino in destinos})
     print(f"{len(indice)} productos en {len(archivos)} sets; {len(fechas)} días ({fechas[0]} a {fechas[-1]})")
 
     # Primero se baja lo que falte (una vez por día); después todo sale de --trabajo.
@@ -223,11 +232,11 @@ def main():
             precios = precios_del_dia(fecha, args.trabajo, sesion)
             por_carta = {}
             for product_id, variantes in precios.items():
-                for rel, numero, nombre_producto in indice.get(product_id, ()):
+                for rel, numero, nombre_producto, extra in indice.get(product_id, ()):
                     if rel in tanda:
-                        por_carta.setdefault((rel[:-5], numero), []).append((variantes, nombre_producto))
+                        por_carta.setdefault((rel[:-5], numero), []).append((variantes, nombre_producto, extra))
             for carta, lista in por_carta.items():
-                desglose = desglose_del_dia(lista)
+                desglose = desglose_del_dia(lista, precios)
                 if desglose:
                     dias_por_carta.setdefault(carta, {})[fecha] = desglose
         for (set_id, numero), dias in sorted(dias_por_carta.items()):
