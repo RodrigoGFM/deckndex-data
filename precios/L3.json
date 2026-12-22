@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-22T02:53:24Z",
+  "actualizado": "2026-12-22T22:33:36Z",
   "cartas": [
     {
       "productId": 608377,
@@ -55,7 +55,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.52,
+          "mid": 2.0,
           "high": 2.25,
           "market": 2.5,
           "directLow": null
@@ -115,7 +115,7 @@
       "variantes": {
         "1st Edition": {
           "low": 3.0,
-          "mid": 4.23,
+          "mid": 4.45,
           "high": 5.5,
           "market": 5.5,
           "directLow": null
@@ -250,7 +250,7 @@
       "variantes": {
         "1st Edition": {
           "low": 4.0,
-          "mid": 5.52,
+          "mid": 7.0,
           "high": 7.5,
           "market": 7.33,
           "directLow": null
@@ -452,7 +452,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.25,
-          "mid": 1.5,
+          "mid": 1.73,
           "high": 5.0,
           "market": 3.0,
           "directLow": null
@@ -527,8 +527,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 40.66,
-          "mid": 48.0,
-          "high": 49.99,
+          "mid": 44.33,
+          "high": 48.0,
           "market": 34.99,
           "directLow": null
         }
@@ -602,7 +602,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.5,
+          "mid": 1.65,
           "high": 2.0,
           "market": 1.4,
           "directLow": null
@@ -762,13 +762,6 @@
           "mid": 22.5,
           "high": 25.0,
           "market": 0.99,
-          "directLow": null
-        },
-        "Unlimited Holofoil": {
-          "low": 8.0,
-          "mid": 8.0,
-          "high": 8.0,
-          "market": null,
           "directLow": null
         }
       },
@@ -953,6 +946,21 @@
         }
       },
       "nombreProducto": "Porygon2"
+    },
+    {
+      "productId": 608443,
+      "numero": "067/080",
+      "numeroNormalizado": "67",
+      "variantes": {
+        "1st Edition Holofoil": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Porygon-Z"
     },
     {
       "productId": 608444,
@@ -1312,8 +1320,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 19.99,
-          "mid": 20.99,
-          "high": 21.99,
+          "mid": 21.49,
+          "high": 22.99,
           "market": null,
           "directLow": null
         }

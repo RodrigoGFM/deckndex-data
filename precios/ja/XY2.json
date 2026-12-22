@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XY2",
   "tcgplayerGroupId": 23918,
-  "actualizado": "2026-12-22T02:55:14Z",
+  "actualizado": "2026-12-22T22:35:24Z",
   "cartas": [
     {
       "productId": 603326,
@@ -30,10 +30,10 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 0.5,
-          "mid": 0.5,
-          "high": 0.5,
-          "market": 1.43,
+          "low": 1.55,
+          "mid": 1.55,
+          "high": 1.55,
+          "market": null,
           "directLow": null
         }
       }
@@ -45,7 +45,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.89,
+          "mid": 2.0,
           "high": 2.5,
           "market": null,
           "directLow": null
@@ -325,7 +325,7 @@
       "variantes": {
         "1st Edition": {
           "low": 0.55,
-          "mid": 1.09,
+          "mid": 1.1,
           "high": 7.0,
           "market": 1.0,
           "directLow": null
@@ -355,7 +355,7 @@
           "low": 1.0,
           "mid": 1.38,
           "high": 12.0,
-          "market": 1.5,
+          "market": 1.25,
           "directLow": null
         }
       }
@@ -404,6 +404,13 @@
           "low": 3.0,
           "mid": 4.45,
           "high": 12.0,
+          "market": null,
+          "directLow": null
+        },
+        "Unlimited": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
           "market": null,
           "directLow": null
         }
@@ -516,7 +523,7 @@
           "low": 11.99,
           "mid": 16.0,
           "high": 29.95,
-          "market": 11.25,
+          "market": 11.49,
           "directLow": null
         }
       }
@@ -589,6 +596,13 @@
       "numero": "071/080",
       "numeroNormalizado": "71",
       "variantes": {
+        "Unlimited": {
+          "low": 1.99,
+          "mid": 1.99,
+          "high": 1.99,
+          "market": null,
+          "directLow": null
+        },
         "1st Edition": {
           "low": 1.5,
           "mid": 2.82,
@@ -962,7 +976,7 @@
       "variantes": {
         "1st Edition": {
           "low": 2.0,
-          "mid": 4.25,
+          "mid": 6.0,
           "high": 8.0,
           "market": 6.99,
           "directLow": null
@@ -990,7 +1004,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.98,
-          "mid": 3.12,
+          "mid": 3.19,
           "high": 3.78,
           "market": null,
           "directLow": null
@@ -1018,7 +1032,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.99,
-          "mid": 3.0,
+          "mid": 3.5,
           "high": 4.25,
           "market": null,
           "directLow": null
