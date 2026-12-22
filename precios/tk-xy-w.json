@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "tk-xy-w",
   "tcgplayerGroupId": 1533,
-  "actualizado": "2026-12-21T00:42:20Z",
+  "actualizado": "2026-12-22T02:55:24Z",
   "cartas": [
     {
       "productId": 98147,
@@ -99,14 +99,29 @@
       "numeroNormalizado": "11",
       "variantes": {
         "Normal": {
-          "low": 0.63,
+          "low": 0.55,
           "mid": 14.0,
           "high": 20.97,
-          "market": 0.63,
+          "market": 0.55,
           "directLow": null
         }
       },
       "nombreProducto": "Honedge (#11)"
+    },
+    {
+      "productId": 98161,
+      "numero": "12/30",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 198.88,
+          "mid": 198.88,
+          "high": 198.88,
+          "market": 7.65,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Bidoof"
     },
     {
       "productId": 98162,
@@ -205,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 0.75,
-          "mid": 1.36,
+          "mid": 1.29,
           "high": 37.54,
           "market": 1.74,
           "directLow": null
@@ -235,7 +250,7 @@
       "variantes": {
         "Normal": {
           "low": 0.49,
-          "mid": 3.99,
+          "mid": 3.14,
           "high": 79.2,
           "market": 0.23,
           "directLow": null
@@ -460,9 +475,9 @@
       "variantes": {
         "Normal": {
           "low": 1.5,
-          "mid": 1.69,
+          "mid": 1.76,
           "high": 29.05,
-          "market": 1.82,
+          "market": 1.76,
           "directLow": null
         }
       },
@@ -537,7 +552,7 @@
           "low": 0.25,
           "mid": 0.35,
           "high": 19.56,
-          "market": 0.79,
+          "market": null,
           "directLow": null
         }
       },
@@ -579,8 +594,8 @@
       "numeroNormalizado": "19",
       "variantes": {
         "Normal": {
-          "low": 3.39,
-          "mid": 16.7,
+          "low": 5.74,
+          "mid": 17.87,
           "high": 30.0,
           "market": 12.25,
           "directLow": null
@@ -595,7 +610,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 4.67,
+          "mid": 4.5,
           "high": 60.56,
           "market": 6.03,
           "directLow": null
@@ -671,7 +686,7 @@
         "Normal": {
           "low": 4.5,
           "mid": 5.29,
-          "high": 9.11,
+          "high": 8.2,
           "market": 5.19,
           "directLow": null
         }
@@ -692,22 +707,6 @@
         }
       },
       "nombreProducto": "Wigglytuff (#30 Holo)"
-    },
-    {
-      "productId": 98192,
-      "numero": "12",
-      "numeroNormalizado": "12",
-      "nombreProducto": "Jigglypuff (#12)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 3.03,
-          "mid": 3.03,
-          "high": 3.03,
-          "market": 17.5,
-          "directLow": null
-        }
-      }
     },
     {
       "productId": 98182,
