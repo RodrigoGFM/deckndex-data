@@ -876,6 +876,7 @@ def procesar_prize_pack(sets_tcgdex):
 # permiso) junto con el producto de TCGplayer de cada una: "<cardId>": [{"nombre": "Holo (Cosmos)",
 # "productId", "groupId", "impresion": "Holofoil"}]. Se arma a mano (no cambia todos los días).
 ARCHIVO_VARIANTES_EXTRA = os.path.join(RAIZ, "variantes-extra.json")
+ARCHIVO_ORDEN_VERSIONES = os.path.join(RAIZ, "orden-versiones.json")
 
 
 def versiones_extra_por_carta(raiz):
@@ -966,7 +967,7 @@ def procesar_variantes_extra():
                     "market": fila.get("marketPrice"),
                     "directLow": fila.get("directLowPrice"),
                 }
-            entradas.append({
+            entrada = {
                 "productId": v.get("productId") or 0,
                 "cardId": card_id,
                 "numero": "",
@@ -974,11 +975,21 @@ def procesar_variantes_extra():
                 "nombreVariante": v["nombre"],
                 "impresion": v.get("impresion"),
                 "variantes": variantes,
-            })
+            }
+            # Nombres de TCGdex o viejos que son esta misma versión: la app no los muestra aparte.
+            if v.get("reemplaza"):
+                entrada["reemplaza"] = v["reemplaza"]
+            entradas.append(entrada)
+    # Orden de las versiones de cada carta en TCG Collector (solo las que no siguen el de la app).
+    orden = {}
+    if os.path.exists(ARCHIVO_ORDEN_VERSIONES):
+        with open(ARCHIVO_ORDEN_VERSIONES, "r", encoding="utf-8") as f:
+            orden = json.load(f)
     return {
         "tcgdexSetId": "variantes_extra",
         "actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "cartas": entradas,
+        "ordenVersiones": orden,
     }
 
 
