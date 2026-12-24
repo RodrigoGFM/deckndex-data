@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM5M",
   "tcgplayerGroupId": 23684,
-  "actualizado": "2026-12-23T01:41:18Z",
+  "actualizado": "2026-12-24T01:48:27Z",
   "cartas": [
     {
       "productId": 572255,
@@ -150,7 +150,7 @@
       "variantes": {
         "Holofoil": {
           "low": 8.99,
-          "mid": 11.0,
+          "mid": 11.48,
           "high": 12.23,
           "market": 10.75,
           "directLow": null
@@ -262,7 +262,7 @@
       "variantes": {
         "Normal": {
           "low": 0.38,
-          "mid": 0.84,
+          "mid": 1.19,
           "high": 3.0,
           "market": 0.38,
           "directLow": null
@@ -275,8 +275,8 @@
       "numeroNormalizado": "20",
       "variantes": {
         "Holofoil": {
-          "low": 5.25,
-          "mid": 9.97,
+          "low": 4.0,
+          "mid": 8.23,
           "high": 14.99,
           "market": 5.25,
           "directLow": null
@@ -289,7 +289,7 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 2.99,
+          "low": 3.29,
           "mid": 3.5,
           "high": 4.31,
           "market": 3.99,
@@ -333,7 +333,7 @@
         "Normal": {
           "low": 0.3,
           "mid": 3.96,
-          "high": 3.97,
+          "high": 4.28,
           "market": null,
           "directLow": null
         }
@@ -374,7 +374,7 @@
       "variantes": {
         "Normal": {
           "low": 0.88,
-          "mid": 1.86,
+          "mid": 1.88,
           "high": 3.0,
           "market": null,
           "directLow": null
@@ -429,8 +429,8 @@
       "numeroNormalizado": "32",
       "variantes": {
         "Holofoil": {
-          "low": 14.99,
-          "mid": 14.99,
+          "low": 13.0,
+          "mid": 14.0,
           "high": 14.99,
           "market": 5.99,
           "directLow": null
@@ -541,8 +541,8 @@
       "numeroNormalizado": "40",
       "variantes": {
         "Normal": {
-          "low": 0.3,
-          "mid": 0.79,
+          "low": 0.62,
+          "mid": 0.95,
           "high": 0.95,
           "market": 0.95,
           "directLow": null
@@ -936,6 +936,20 @@
           "low": 75.16,
           "mid": 75.16,
           "high": 75.16,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 572327,
+      "numero": "073/066",
+      "numeroNormalizado": "73",
+      "variantes": {
+        "Holofoil": {
+          "low": 88.0,
+          "mid": 88.0,
+          "high": 88.0,
           "market": null,
           "directLow": null
         }

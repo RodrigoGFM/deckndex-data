@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMH",
   "tcgplayerGroupId": 23888,
-  "actualizado": "2026-12-23T01:41:31Z",
+  "actualizado": "2026-12-24T01:48:41Z",
   "cartas": [
     {
       "productId": 599215,
@@ -555,8 +555,8 @@
       "numeroNormalizado": "42",
       "variantes": {
         "Normal": {
-          "low": 8.0,
-          "mid": 10.0,
+          "low": 6.0,
+          "mid": 9.99,
           "high": 14.95,
           "market": 10.0,
           "directLow": null
@@ -682,8 +682,8 @@
       "variantes": {
         "Normal": {
           "low": 10.0,
-          "mid": 12.5,
-          "high": 14.99,
+          "mid": 14.99,
+          "high": 20.0,
           "market": 9.99,
           "directLow": null
         }
@@ -1102,8 +1102,8 @@
       "variantes": {
         "Normal": {
           "low": 2.55,
-          "mid": 3.0,
-          "high": 4.0,
+          "mid": 3.5,
+          "high": 4.03,
           "market": null,
           "directLow": null
         }
@@ -1203,20 +1203,6 @@
           "mid": 4.49,
           "high": 4.99,
           "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 599307,
-      "numero": "091/131",
-      "numeroNormalizado": "91",
-      "variantes": {
-        "Normal": {
-          "low": 4.0,
-          "mid": 4.0,
-          "high": 4.0,
-          "market": 5.0,
           "directLow": null
         }
       }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XY9",
   "tcgplayerGroupId": 23927,
-  "actualizado": "2026-12-23T01:42:15Z",
+  "actualizado": "2026-12-24T01:49:27Z",
   "cartas": [
     {
       "productId": 604127,
@@ -80,8 +80,8 @@
         },
         "Unlimited": {
           "low": 3.0,
-          "mid": 3.19,
-          "high": 3.37,
+          "mid": 3.23,
+          "high": 3.45,
           "market": null,
           "directLow": null
         }
@@ -178,7 +178,7 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 1.49,
-          "mid": 3.45,
+          "mid": 3.48,
           "high": 4.18,
           "market": 3.0,
           "directLow": null
@@ -417,20 +417,6 @@
       }
     },
     {
-      "productId": 604158,
-      "numero": "030/080",
-      "numeroNormalizado": "30",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 15.0,
-          "mid": 15.0,
-          "high": 15.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 604159,
       "numero": "019/080",
       "numeroNormalizado": "19",
@@ -565,7 +551,7 @@
           "low": 1.0,
           "mid": 1.05,
           "high": 1.98,
-          "market": null,
+          "market": 1.98,
           "directLow": null
         }
       }

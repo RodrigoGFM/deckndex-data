@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM7",
   "tcgplayerGroupId": 23686,
-  "actualizado": "2026-12-23T01:41:21Z",
+  "actualizado": "2026-12-24T01:48:30Z",
   "cartas": [
     {
       "productId": 573290,
@@ -808,7 +808,7 @@
       "variantes": {
         "Holofoil": {
           "low": 3.99,
-          "mid": 4.62,
+          "mid": 4.68,
           "high": 5.78,
           "market": 4.82,
           "directLow": null
@@ -822,7 +822,7 @@
       "variantes": {
         "Holofoil": {
           "low": 5.0,
-          "mid": 6.5,
+          "mid": 6.95,
           "high": 7.8,
           "market": 6.5,
           "directLow": null
@@ -886,14 +886,28 @@
       }
     },
     {
+      "productId": 573354,
+      "numero": "066/096",
+      "numeroNormalizado": "66",
+      "variantes": {
+        "Holofoil": {
+          "low": 20.0,
+          "mid": 20.0,
+          "high": 20.0,
+          "market": 6.78,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 573355,
       "numero": "067/096",
       "numeroNormalizado": "67",
       "variantes": {
         "Holofoil": {
           "low": 15.0,
-          "mid": 22.0,
-          "high": 23.19,
+          "mid": 20.0,
+          "high": 22.0,
           "market": 9.88,
           "directLow": null
         }
@@ -906,7 +920,7 @@
       "variantes": {
         "Holofoil": {
           "low": 12.99,
-          "mid": 15.75,
+          "mid": 15.16,
           "high": 20.0,
           "market": 14.57,
           "directLow": null
@@ -1367,7 +1381,7 @@
       "numeroNormalizado": "107",
       "variantes": {
         "Holofoil": {
-          "low": 14.98,
+          "low": 13.83,
           "mid": 14.98,
           "high": 14.99,
           "market": null,

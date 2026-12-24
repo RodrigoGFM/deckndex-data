@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-23T01:40:25Z",
+  "actualizado": "2026-12-24T01:47:30Z",
   "cartas": [
     {
       "productId": 608377,
@@ -10,8 +10,8 @@
       "variantes": {
         "1st Edition": {
           "low": 1.5,
-          "mid": 2.5,
-          "high": 3.95,
+          "mid": 2.0,
+          "high": 6.0,
           "market": 6.0,
           "directLow": null
         }
@@ -137,21 +137,6 @@
         }
       },
       "nombreProducto": "Kricketune"
-    },
-    {
-      "productId": 608386,
-      "numero": "010/080",
-      "numeroNormalizado": "10",
-      "variantes": {
-        "1st Edition": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 2.25,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Ponyta"
     },
     {
       "productId": 608387,
@@ -295,8 +280,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 4.99,
-          "mid": 5.08,
-          "high": 5.16,
+          "mid": 4.99,
+          "high": 4.99,
           "market": 5.99,
           "directLow": null
         }
@@ -588,7 +573,7 @@
         "1st Edition Holofoil": {
           "low": 19.99,
           "mid": 39.98,
-          "high": 999.0,
+          "high": 39.99,
           "market": 39.15,
           "directLow": null
         }
@@ -602,7 +587,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.65,
+          "mid": 1.8,
           "high": 2.0,
           "market": 1.4,
           "directLow": null
@@ -804,8 +789,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 9.99,
-          "mid": 9.99,
-          "high": 9.99,
+          "mid": 19.99,
+          "high": 29.99,
           "market": 14.99,
           "directLow": null
         }
@@ -939,8 +924,8 @@
       "variantes": {
         "1st Edition": {
           "low": 2.75,
-          "mid": 5.0,
-          "high": 5.03,
+          "mid": 5.02,
+          "high": 5.04,
           "market": 5.08,
           "directLow": null
         }
@@ -1109,10 +1094,10 @@
       "numeroNormalizado": "78",
       "variantes": {
         "1st Edition": {
-          "low": 5.49,
-          "mid": 5.5,
-          "high": 5.5,
-          "market": 5.0,
+          "low": 5.63,
+          "mid": 5.63,
+          "high": 5.63,
+          "market": 5.12,
           "directLow": null
         }
       },
@@ -1320,8 +1305,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 19.99,
-          "mid": 21.49,
-          "high": 22.99,
+          "mid": 21.29,
+          "high": 22.59,
           "market": null,
           "directLow": null
         }
@@ -1479,6 +1464,21 @@
       "nombreProducto": "Bronzong (Mirror Holofoil)"
     },
     {
+      "productId": 608521,
+      "numero": "064/080",
+      "numeroNormalizado": "64",
+      "variantes": {
+        "1st Edition Holofoil": {
+          "low": 100.0,
+          "mid": 100.0,
+          "high": 100.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Ditto (Mirror Holofoil)"
+    },
+    {
       "productId": 608533,
       "numero": "076/080",
       "numeroNormalizado": "76",
@@ -1492,21 +1492,6 @@
         }
       },
       "nombreProducto": "Junk Arm (Mirror Holofoil)"
-    },
-    {
-      "productId": 608535,
-      "numero": "078/080",
-      "numeroNormalizado": "78",
-      "variantes": {
-        "1st Edition Holofoil": {
-          "low": 999.0,
-          "mid": 999.0,
-          "high": 999.0,
-          "market": null,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Twins (Mirror Holofoil)"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "WAK",
   "tcgplayerGroupId": 23939,
-  "actualizado": "2026-12-23T01:42:09Z",
+  "actualizado": "2026-12-24T01:49:21Z",
   "cartas": [
     {
       "productId": 604741,
@@ -52,8 +52,8 @@
       "variantes": {
         "Normal": {
           "low": 10.0,
-          "mid": 10.0,
-          "high": 10.0,
+          "mid": 17.5,
+          "high": 25.0,
           "market": 12.0,
           "directLow": null
         }
@@ -209,6 +209,20 @@
           "mid": 25.0,
           "high": 30.0,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604769,
+      "numero": "033/047",
+      "numeroNormalizado": "33",
+      "variantes": {
+        "Normal": {
+          "low": 60.0,
+          "mid": 60.0,
+          "high": 60.0,
+          "market": 39.0,
           "directLow": null
         }
       }

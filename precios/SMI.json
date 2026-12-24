@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMI",
   "tcgplayerGroupId": 23875,
-  "actualizado": "2026-12-23T01:41:32Z",
+  "actualizado": "2026-12-24T01:48:41Z",
   "cartas": [
     {
       "productId": 596671,
@@ -10,9 +10,9 @@
       "variantes": {
         "Holofoil": {
           "low": 11.0,
-          "mid": 11.39,
+          "mid": 11.59,
           "high": 16.91,
-          "market": 11.6,
+          "market": 11.58,
           "directLow": null
         }
       },
@@ -57,7 +57,7 @@
           "low": 4.42,
           "mid": 5.0,
           "high": 6.0,
-          "market": 4.42,
+          "market": 4.73,
           "directLow": null
         }
       },
@@ -99,8 +99,8 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Holofoil": {
-          "low": 19.5,
-          "mid": 20.0,
+          "low": 19.44,
+          "mid": 19.99,
           "high": 20.5,
           "market": 20.0,
           "directLow": null
@@ -177,7 +177,7 @@
           "low": 6.93,
           "mid": 9.79,
           "high": 25.0,
-          "market": 8.9,
+          "market": 9.11,
           "directLow": null
         }
       },
@@ -250,13 +250,28 @@
       "variantes": {
         "Holofoil": {
           "low": 11.95,
-          "mid": 12.48,
+          "mid": 12.62,
           "high": 13.0,
-          "market": 12.62,
+          "market": 12.82,
           "directLow": null
         }
       },
       "nombreProducto": "Eevee GX - 018/038"
+    },
+    {
+      "productId": 596689,
+      "numero": "019/038",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Holofoil": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
+          "market": 11.33,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Eevee GX - 019/038"
     },
     {
       "productId": 596690,

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVI",
   "tcgplayerGroupId": 23822,
-  "actualizado": "2026-12-23T01:42:03Z",
+  "actualizado": "2026-12-24T01:49:15Z",
   "cartas": [
     {
       "productId": 593365,
@@ -208,7 +208,7 @@
           "low": 7.79,
           "mid": 7.89,
           "high": 7.99,
-          "market": null,
+          "market": 7.99,
           "directLow": null
         }
       }
@@ -716,9 +716,9 @@
       "numeroNormalizado": "gra",
       "variantes": {
         "Normal": {
-          "low": 0.5,
-          "mid": 0.5,
-          "high": 0.5,
+          "low": 0.46,
+          "mid": 0.46,
+          "high": 0.46,
           "market": 0.25,
           "directLow": null
         }
