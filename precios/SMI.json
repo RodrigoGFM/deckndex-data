@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMI",
   "tcgplayerGroupId": 23875,
-  "actualizado": "2026-12-24T01:48:41Z",
+  "actualizado": "2026-12-25T01:41:33Z",
   "cartas": [
     {
       "productId": 596671,
@@ -115,7 +115,7 @@
       "variantes": {
         "Normal": {
           "low": 5.0,
-          "mid": 6.0,
+          "mid": 9.5,
           "high": 14.0,
           "market": 2.0,
           "directLow": null
@@ -175,7 +175,7 @@
       "variantes": {
         "Holofoil": {
           "low": 6.93,
-          "mid": 9.79,
+          "mid": 9.46,
           "high": 25.0,
           "market": 9.11,
           "directLow": null
@@ -227,21 +227,6 @@
         }
       },
       "nombreProducto": "Eevee"
-    },
-    {
-      "productId": 596687,
-      "numero": "017/038",
-      "numeroNormalizado": "17",
-      "variantes": {
-        "Holofoil": {
-          "low": 11.0,
-          "mid": 11.0,
-          "high": 11.0,
-          "market": 11.76,
-          "directLow": null
-        }
-      },
-      "nombreProducto": "Eevee GX - 017/038"
     },
     {
       "productId": 596688,
