@@ -43,7 +43,7 @@ jobs:
       RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
       ID_R2: ${{ secrets.R2_ACCESS_KEY_ID }}
       CLAVE_R2: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-      LIMITE: ${{ inputs.limite || (github.event_name == 'push' && '50') || '0' }}
+      LIMITE: ${{ inputs.limite || '0' }}
     steps:
       - uses: actions/checkout@v4
         with:

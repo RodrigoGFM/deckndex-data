@@ -8,7 +8,7 @@ La ruta es la misma que en TCGdex, así que en la app alcanza con una regla de i
 
 Qué se copia: de cada carta con imagen de TCGdex en tcgdex/{en,ja}/detalles/, la grande (high.webp) y
 la miniatura (low.webp); y los logos y símbolos de sets y series. Las imágenes en español no: la app
-solo usa los textos. Las imágenes no se guardan en git (son unos 2.5 GB): van directo al bucket.
+solo usa los textos), ni las de Pokémon TCG Pocket. Las imágenes no se guardan en git (son unos 2.5 GB): van directo al bucket.
 
 Solo baja las que no están ya en el bucket (--existentes). Con --revisar-recientes compara además las
 de los sets de los últimos DIAS_RECIENTES días y vuelve a bajar las que TCGdex haya cambiado.
@@ -81,7 +81,8 @@ def rutas_del_catalogo():
                         # La app pide los símbolos "univ" en "en" (TcgUtils.corregirLocaleUniversalDeSimbolo).
                         ruta = url[len(ORIGEN):].replace("univ/", "en/", 1) if url.startswith(ORIGEN + "univ/") else url[len(ORIGEN):]
                         rutas[ruta + ".webp"] = x.get("id") or ""
-    return rutas
+    # Pokémon TCG Pocket (serie "tcgp"): la app no lo muestra.
+    return {r: s for r, s in rutas.items() if r.split("/")[1] != "tcgp"}
 
 
 def sets_recientes():
