@@ -129,6 +129,13 @@ def pedir(metodo, ruta):
     raise RuntimeError(ultimo)
 
 
+def aviso(texto):
+    """Lo imprime y, en GitHub, lo deja a la vista en el resumen de la corrida."""
+    print(texto, flush=True)
+    if os.environ.get("GITHUB_ACTIONS"):
+        print(f"::notice::{texto}", flush=True)
+
+
 def huella(r):
     e = r.headers.get("ETag", "").strip('"').lower()
     return e if len(e) == 32 and all(c in "0123456789abcdef" for c in e) else None
@@ -199,7 +206,8 @@ def main():
                     en_bucket[ruta] = md5.lower()
     faltan = [r for r in rutas if r not in en_bucket
               and not (o.salida and os.path.exists(os.path.join(o.salida, *r.split("/"))))]
-    print(f"{len(rutas)} imágenes en el catálogo, {len(en_bucket)} en el bucket, faltan {len(faltan)}", flush=True)
+    aviso(f"{len(rutas)} imágenes en el catálogo, {len(en_bucket)} en el bucket "
+          f"({sum(1 for m in en_bucket.values() if m)} con MD5), faltan {len(faltan)}")
     if o.contar:
         return
     if not o.salida:
@@ -234,6 +242,7 @@ def main():
             if _fallos >= MAX_FALLOS_SEGUIDOS:
                 print("TCGdex está fallando: se sigue en la próxima corrida.")
                 break
+    aviso(f"{bajadas} copiadas ({total / 1e6:.0f} MB), {len(no_existen)} no existen en TCGdex, {len(errores)} errores")
     for r in no_existen[:30]:
         print("  no existe en TCGdex:", r)
     for r, e in errores[:30]:
