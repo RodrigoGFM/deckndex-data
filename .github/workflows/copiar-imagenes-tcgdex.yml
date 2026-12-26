@@ -1,0 +1,82 @@
+name: Copiar imágenes de TCGdex
+
+# Copia al bucket deckndex-media (https://cdn.deckndex.app/tcgdex/) las imágenes de TCGdex que usa la
+# app y que todavía no están (ver scripts/copiar_imagenes_tcgdex.py). La primera corrida baja unas
+# 48,000 (cerca de 2 horas); las diarias, solo las nuevas. Los lunes revisa además si TCGdex cambió
+# alguna de los sets recientes. No borra nada del bucket ni guarda imágenes en git.
+#
+# La carpeta tcgdex/ del bucket no la toca nadie más: "Publicar imágenes en Cloudflare R2" (repositorio
+# PokemonTCG-images) solo sincroniza data/, Pokedex/, trainers/ y externas/.
+#
+on:
+  # También cuando cambia el script o este workflow, sin esperar al horario.
+  push:
+    branches: [main]
+    paths:
+      - "scripts/copiar_imagenes_tcgdex.py"
+      - ".github/workflows/copiar-imagenes-tcgdex.yml"
+  schedule:
+    # 07:30 UTC, después de "Actualizar copia de TCGdex" (06:00).
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Cuántas imágenes como mucho (0 = todas las que falten)"
+        type: string
+        default: "50"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: imagenes-tcgdex
+  cancel-in-progress: false
+
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      RCLONE_CONFIG_R2_TYPE: s3
+      RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+      RCLONE_CONFIG_R2_ENDPOINT: https://d8f3ef8776712c0beafee5f1d0e73e71.r2.cloudflarestorage.com
+      RCLONE_CONFIG_R2_NO_CHECK_BUCKET: "true"
+      ID_R2: ${{ secrets.R2_ACCESS_KEY_ID }}
+      CLAVE_R2: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      LIMITE: ${{ inputs.limite || (github.event_name == 'push' && '50') || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            tcgdex
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar lo necesario
+        run: |
+          pip install requests
+          sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+
+      - name: Copiar las que faltan
+        run: |
+          # Sin espacios ni saltos de línea que se hayan colado al pegar los secrets.
+          export RCLONE_CONFIG_R2_ACCESS_KEY_ID="$(printf '%s' "$ID_R2" | tr -d '[:space:]')"
+          export RCLONE_CONFIG_R2_SECRET_ACCESS_KEY="$(printf '%s' "$CLAVE_R2" | tr -d '[:space:]')"
+          if [ -z "$RCLONE_CONFIG_R2_ACCESS_KEY_ID" ]; then
+            echo "Faltan los secrets de R2; no se copia nada."
+            exit 0
+          fi
+          case "$LIMITE" in ''|*[!0-9]*) echo "El límite tiene que ser un número."; exit 1;; esac
+          set -o pipefail
+          # Si no se puede leer el bucket, se corta acá: sin la lista se volvería a bajar todo.
+          rclone lsf r2:deckndex-media -R --files-only --include "/tcgdex/**" --format ph --hash MD5 --separator ";" \
+            | sed 's#^tcgdex/##' > "$RUNNER_TEMP/existentes.txt"
+          revisar=""
+          [ "$(date -u +%u)" = 1 ] && revisar="--revisar-recientes"
+          python scripts/copiar_imagenes_tcgdex.py --salida "$RUNNER_TEMP/imagenes" \
+            --existentes "$RUNNER_TEMP/existentes.txt" --subir r2:deckndex-media/tcgdex \
+            --limite "$LIMITE" $revisar
