@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMA",
   "tcgplayerGroupId": 23879,
-  "actualizado": "2026-12-26T01:35:37Z",
+  "actualizado": "2026-12-27T01:04:37Z",
   "cartas": [
     {
       "productId": 597558,
@@ -24,8 +24,8 @@
       "variantes": {
         "Holofoil": {
           "low": 5.0,
-          "mid": 7.66,
-          "high": 8.5,
+          "mid": 8.08,
+          "high": 9.43,
           "market": 7.25,
           "directLow": null
         }
@@ -80,8 +80,8 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.48,
-          "high": 2.95,
+          "mid": 2.0,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -124,6 +124,20 @@
           "low": 3.0,
           "mid": 3.0,
           "high": 3.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 597576,
+      "numero": "019/059",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
           "market": null,
           "directLow": null
         }
@@ -192,8 +206,8 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 4.0,
-          "high": 5.0,
+          "mid": 3.0,
+          "high": 3.0,
           "market": null,
           "directLow": null
         }
@@ -206,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 1.75,
-          "mid": 1.9,
+          "mid": 1.83,
           "high": 1.9,
           "market": null,
           "directLow": null
@@ -261,8 +275,8 @@
       "numeroNormalizado": "34",
       "variantes": {
         "Normal": {
-          "low": 4.65,
-          "mid": 6.33,
+          "low": 8.0,
+          "mid": 8.0,
           "high": 8.0,
           "market": 8.0,
           "directLow": null
@@ -306,20 +320,6 @@
           "low": 0.25,
           "mid": 1.59,
           "high": 2.38,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 597597,
-      "numero": "040/059",
-      "numeroNormalizado": "40",
-      "variantes": {
-        "Normal": {
-          "low": 2.95,
-          "mid": 2.95,
-          "high": 2.95,
           "market": null,
           "directLow": null
         }
@@ -432,20 +432,6 @@
           "low": 0.5,
           "mid": 3.5,
           "high": 23.99,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 597607,
-      "numero": "050/059",
-      "numeroNormalizado": "50",
-      "variantes": {
-        "Normal": {
-          "low": 5.95,
-          "mid": 5.95,
-          "high": 5.95,
           "market": null,
           "directLow": null
         }

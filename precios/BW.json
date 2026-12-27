@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "BW",
   "tcgplayerGroupId": 24514,
-  "actualizado": "2026-12-26T01:34:24Z",
+  "actualizado": "2026-12-27T01:03:24Z",
   "cartas": [
     {
       "productId": 660440,
@@ -111,6 +111,20 @@
           "mid": 100.0,
           "high": 100.0,
           "market": 19.99,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 660455,
+      "numero": "016/048",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 36.99,
+          "mid": 38.49,
+          "high": 39.99,
+          "market": 30.0,
           "directLow": null
         }
       }

@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2026-12-26T01:34:31Z",
+  "actualizado": "2026-12-27T01:03:31Z",
   "cartas": [
     {
       "productId": 608377,
@@ -55,7 +55,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 2.0,
+          "mid": 1.52,
           "high": 2.25,
           "market": 2.5,
           "directLow": null
@@ -115,7 +115,7 @@
       "variantes": {
         "1st Edition": {
           "low": 3.0,
-          "mid": 4.23,
+          "mid": 3.75,
           "high": 5.5,
           "market": 5.33,
           "directLow": null
@@ -130,8 +130,8 @@
       "variantes": {
         "1st Edition": {
           "low": 4.99,
-          "mid": 7.5,
-          "high": 10.0,
+          "mid": 10.0,
+          "high": 11.14,
           "market": 5.99,
           "directLow": null
         }
@@ -235,7 +235,7 @@
       "variantes": {
         "1st Edition": {
           "low": 4.0,
-          "mid": 7.0,
+          "mid": 5.52,
           "high": 7.5,
           "market": 7.33,
           "directLow": null
@@ -437,7 +437,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.5,
-          "mid": 2.97,
+          "mid": 1.95,
           "high": 5.0,
           "market": 3.0,
           "directLow": null
@@ -529,7 +529,7 @@
           "low": 1.99,
           "mid": 2.99,
           "high": 4.95,
-          "market": 5.0,
+          "market": 2.0,
           "directLow": null
         }
       },
@@ -587,7 +587,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 1.9,
+          "mid": 1.8,
           "high": 2.99,
           "market": 1.4,
           "directLow": null
@@ -666,6 +666,13 @@
           "high": 4.99,
           "market": 4.0,
           "directLow": null
+        },
+        "Unlimited": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 3.0,
+          "directLow": null
         }
       },
       "nombreProducto": "Marowak"
@@ -740,6 +747,13 @@
           "mid": 24.0,
           "high": 25.0,
           "market": 0.99,
+          "directLow": null
+        },
+        "Unlimited Holofoil": {
+          "low": 8.0,
+          "mid": 8.0,
+          "high": 8.0,
+          "market": null,
           "directLow": null
         }
       },
@@ -902,8 +916,8 @@
       "variantes": {
         "1st Edition": {
           "low": 20.0,
-          "mid": 31.56,
-          "high": 43.11,
+          "mid": 20.0,
+          "high": 20.0,
           "market": 25.99,
           "directLow": null
         }
@@ -1013,8 +1027,8 @@
           "directLow": null
         },
         "1st Edition Holofoil": {
-          "low": 100.0,
-          "mid": 100.0,
+          "low": 90.0,
+          "mid": 95.0,
           "high": 100.0,
           "market": 100.0,
           "directLow": null
@@ -1313,8 +1327,8 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 19.99,
-          "mid": 21.29,
-          "high": 22.59,
+          "mid": 20.49,
+          "high": 20.99,
           "market": null,
           "directLow": null
         }
@@ -1390,7 +1404,7 @@
           "low": 15.0,
           "mid": 15.0,
           "high": 15.0,
-          "market": 0.35,
+          "market": null,
           "directLow": null
         }
       },

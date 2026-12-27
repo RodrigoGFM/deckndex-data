@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "CP3",
   "tcgplayerGroupId": 23970,
-  "actualizado": "2026-12-26T01:34:26Z",
+  "actualizado": "2026-12-27T01:03:26Z",
   "cartas": [
     {
       "productId": 605452,
@@ -9,8 +9,8 @@
       "numeroNormalizado": "29",
       "variantes": {
         "1st Edition": {
-          "low": 69.0,
-          "mid": 80.0,
+          "low": 49.99,
+          "mid": 69.5,
           "high": 148.78,
           "market": 56.73,
           "directLow": null
@@ -38,9 +38,9 @@
       "variantes": {
         "1st Edition": {
           "low": 37.79,
-          "mid": 46.64,
+          "mid": 46.27,
           "high": 90.0,
-          "market": 54.33,
+          "market": 53.86,
           "directLow": null
         }
       }
@@ -51,7 +51,7 @@
       "numeroNormalizado": "4",
       "variantes": {
         "1st Edition": {
-          "low": 24.04,
+          "low": 24.03,
           "mid": 25.76,
           "high": 40.0,
           "market": 26.71,
@@ -102,13 +102,27 @@
       }
     },
     {
+      "productId": 605459,
+      "numero": "016/032",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "1st Edition": {
+          "low": 67.04,
+          "mid": 67.04,
+          "high": 67.04,
+          "market": 65.85,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 605460,
       "numero": "021/032",
       "numeroNormalizado": "21",
       "variantes": {
         "1st Edition": {
           "low": 14.0,
-          "mid": 16.99,
+          "mid": 16.94,
           "high": 20.0,
           "market": 16.68,
           "directLow": null
@@ -150,7 +164,7 @@
       "variantes": {
         "1st Edition": {
           "low": 20.0,
-          "mid": 22.58,
+          "mid": 23.17,
           "high": 25.0,
           "market": 22.36,
           "directLow": null
@@ -163,8 +177,8 @@
       "numeroNormalizado": "22",
       "variantes": {
         "1st Edition": {
-          "low": 17.39,
-          "mid": 17.49,
+          "low": 17.4,
+          "mid": 18.59,
           "high": 18.99,
           "market": 17.88,
           "directLow": null
@@ -192,7 +206,7 @@
       "variantes": {
         "1st Edition": {
           "low": 16.0,
-          "mid": 19.99,
+          "mid": 20.48,
           "high": 22.99,
           "market": 20.38,
           "directLow": null
@@ -209,6 +223,34 @@
           "mid": 600.0,
           "high": 600.0,
           "market": 500.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605468,
+      "numero": "019/032",
+      "numeroNormalizado": "19",
+      "variantes": {
+        "1st Edition Holofoil": {
+          "low": 349.98,
+          "mid": 349.98,
+          "high": 349.98,
+          "market": 299.97,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605469,
+      "numero": "014/032",
+      "numeroNormalizado": "14",
+      "variantes": {
+        "1st Edition": {
+          "low": 40.0,
+          "mid": 40.0,
+          "high": 40.0,
+          "market": 34.59,
           "directLow": null
         }
       }
@@ -236,7 +278,7 @@
           "low": 40.0,
           "mid": 49.99,
           "high": 69.0,
-          "market": 30.88,
+          "market": 30.96,
           "directLow": null
         }
       }
@@ -262,9 +304,9 @@
       "variantes": {
         "1st Edition": {
           "low": 14.0,
-          "mid": 15.06,
+          "mid": 15.61,
           "high": 19.98,
-          "market": 15.91,
+          "market": 15.99,
           "directLow": null
         }
       }
@@ -289,9 +331,9 @@
       "numeroNormalizado": "8",
       "variantes": {
         "1st Edition": {
-          "low": 18.7,
+          "low": 18.69,
           "mid": 19.2,
-          "high": 23.03,
+          "high": 23.19,
           "market": 19.82,
           "directLow": null
         }
@@ -318,9 +360,9 @@
       "variantes": {
         "1st Edition": {
           "low": 30.0,
-          "mid": 30.0,
-          "high": 30.0,
-          "market": 28.19,
+          "mid": 30.57,
+          "high": 31.14,
+          "market": 28.66,
           "directLow": null
         }
       }
@@ -346,7 +388,7 @@
       "variantes": {
         "1st Edition": {
           "low": 19.0,
-          "mid": 23.8,
+          "mid": 23.3,
           "high": 40.0,
           "market": 24.76,
           "directLow": null
@@ -360,7 +402,7 @@
       "variantes": {
         "1st Edition": {
           "low": 19.99,
-          "mid": 23.48,
+          "mid": 23.41,
           "high": 35.0,
           "market": 21.97,
           "directLow": null
@@ -374,7 +416,7 @@
       "variantes": {
         "1st Edition": {
           "low": 25.71,
-          "mid": 25.78,
+          "mid": 26.38,
           "high": 29.99,
           "market": 26.79,
           "directLow": null

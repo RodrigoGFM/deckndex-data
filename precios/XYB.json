@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "XYB",
   "tcgplayerGroupId": 23959,
-  "actualizado": "2026-12-26T01:36:28Z",
+  "actualizado": "2026-12-27T01:05:29Z",
   "cartas": [
     {
       "productId": 605105,
@@ -93,10 +93,10 @@
       "numeroNormalizado": "7",
       "variantes": {
         "Normal": {
-          "low": 2.5,
-          "mid": 2.99,
+          "low": 2.99,
+          "mid": 5.5,
           "high": 8.0,
-          "market": null,
+          "market": 2.5,
           "directLow": null
         }
       }
