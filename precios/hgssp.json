@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "hgssp",
   "tcgplayerGroupId": 1453,
-  "actualizado": "2026-12-27T01:01:20Z",
+  "actualizado": "2026-12-28T01:32:14Z",
   "cartas": [
     {
       "productId": 84368,
@@ -25,7 +25,7 @@
         "Holofoil": {
           "low": 49.96,
           "mid": 101.25,
-          "high": 987.98,
+          "high": 987.94,
           "market": 98.02,
           "directLow": 63.6
         }
@@ -38,8 +38,8 @@
       "variantes": {
         "Holofoil": {
           "low": 75.0,
-          "mid": 129.99,
-          "high": 506.71,
+          "mid": 114.99,
+          "high": 506.67,
           "market": 89.86,
           "directLow": 98.4
         }
@@ -51,8 +51,8 @@
       "numeroNormalizado": "hgss24",
       "variantes": {
         "Holofoil": {
-          "low": 6.63,
-          "mid": 13.99,
+          "low": 4.99,
+          "mid": 17.73,
           "high": 206.82,
           "market": 21.11,
           "directLow": null
@@ -93,8 +93,8 @@
       "numeroNormalizado": "hgss05",
       "variantes": {
         "Holofoil": {
-          "low": 4.29,
-          "mid": 15.0,
+          "low": 6.78,
+          "mid": 17.6,
           "high": 199.99,
           "market": 17.3,
           "directLow": null
@@ -109,7 +109,7 @@
         "Holofoil": {
           "low": 30.0,
           "mid": 67.0,
-          "high": 985.39,
+          "high": 985.35,
           "market": 39.86,
           "directLow": 640.0
         }
@@ -166,7 +166,7 @@
       "variantes": {
         "Holofoil": {
           "low": 46.19,
-          "mid": 80.74,
+          "mid": 81.48,
           "high": 749.99,
           "market": 75.0,
           "directLow": 79.99
@@ -181,7 +181,7 @@
         "Holofoil": {
           "low": 109.99,
           "mid": 143.49,
-          "high": 733.97,
+          "high": 733.93,
           "market": 103.29,
           "directLow": 121.99
         }
@@ -194,9 +194,9 @@
       "variantes": {
         "Holofoil": {
           "low": 6.95,
-          "mid": 13.5,
+          "mid": 13.95,
           "high": 139.22,
-          "market": 14.52,
+          "market": 14.85,
           "directLow": null
         }
       }
@@ -207,8 +207,8 @@
       "numeroNormalizado": "hgss03",
       "variantes": {
         "Holofoil": {
-          "low": 24.94,
-          "mid": 40.47,
+          "low": 24.99,
+          "mid": 39.99,
           "high": 291.64,
           "market": 51.76,
           "directLow": null
@@ -235,8 +235,8 @@
       "numeroNormalizado": "hgss22",
       "variantes": {
         "Holofoil": {
-          "low": 13.99,
-          "mid": 22.55,
+          "low": 15.87,
+          "mid": 23.64,
           "high": 190.57,
           "market": 22.55,
           "directLow": null
@@ -250,9 +250,9 @@
       "variantes": {
         "Holofoil": {
           "low": 11.99,
-          "mid": 24.51,
+          "mid": 24.99,
           "high": 145.49,
-          "market": 23.57,
+          "market": 24.33,
           "directLow": null
         }
       }
@@ -278,7 +278,7 @@
       "variantes": {
         "Holofoil": {
           "low": 17.49,
-          "mid": 38.99,
+          "mid": 48.0,
           "high": 677.1,
           "market": 43.47,
           "directLow": null
@@ -306,7 +306,7 @@
       "variantes": {
         "Holofoil": {
           "low": 45.97,
-          "mid": 116.11,
+          "mid": 150.0,
           "high": 970.22,
           "market": 73.08,
           "directLow": null
@@ -319,8 +319,8 @@
       "numeroNormalizado": "hgss09",
       "variantes": {
         "Holofoil": {
-          "low": 59.74,
-          "mid": 97.5,
+          "low": 60.0,
+          "mid": 116.06,
           "high": 649.35,
           "market": 90.99,
           "directLow": 649.35
@@ -340,6 +340,21 @@
           "directLow": null
         }
       }
+    },
+    {
+      "productId": 97703,
+      "numero": "HGSS18",
+      "numeroNormalizado": "hgss18",
+      "variantes": {
+        "Normal": {
+          "low": 1000.0,
+          "mid": 1000.0,
+          "high": 1000.0,
+          "market": 1400.0,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Tropical Tidal Wave - HGSS18 (Worlds 10) [Staff]"
     },
     {
       "productId": 97705,
@@ -372,6 +387,21 @@
       "nombreProducto": "Latios - HGSS11 (Cracked Ice Holo)"
     },
     {
+      "productId": 211518,
+      "numero": "13/95",
+      "numeroNormalizado": "13",
+      "variantes": {
+        "Holofoil": {
+          "low": 950.0,
+          "mid": 950.0,
+          "high": 950.0,
+          "market": null,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Blastoise - 13/95 (Prerelease) [Staff]"
+    },
+    {
       "productId": 221177,
       "numero": "17/90",
       "numeroNormalizado": "17",
@@ -391,7 +421,7 @@
       "numeroNormalizado": "20",
       "variantes": {
         "Holofoil": {
-          "low": 62.23,
+          "low": 49.0,
           "mid": 75.78,
           "high": 449.94,
           "market": 57.62,

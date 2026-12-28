@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "LL",
   "tcgplayerGroupId": 24022,
-  "actualizado": "2026-12-27T01:03:31Z",
+  "actualizado": "2026-12-28T01:34:21Z",
   "cartas": [
     {
       "productId": 608620,
@@ -122,9 +122,9 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.49,
-          "high": 1.99,
-          "market": 1.75,
+          "mid": 1.36,
+          "high": 1.78,
+          "market": 1.83,
           "directLow": null
         }
       }
@@ -150,8 +150,8 @@
       "variantes": {
         "Holofoil": {
           "low": 14.99,
-          "mid": 20.0,
-          "high": 25.0,
+          "mid": 25.0,
+          "high": 49.0,
           "market": 9.99,
           "directLow": null
         }
@@ -233,8 +233,8 @@
       "numeroNormalizado": "20",
       "variantes": {
         "Normal": {
-          "low": 1.95,
-          "mid": 2.0,
+          "low": 1.75,
+          "mid": 1.99,
           "high": 2.0,
           "market": 1.98,
           "directLow": null
@@ -303,24 +303,10 @@
       "numeroNormalizado": "26",
       "variantes": {
         "Holofoil": {
-          "low": 28.5,
-          "mid": 28.5,
-          "high": 28.5,
+          "low": 49.0,
+          "mid": 49.0,
+          "high": 49.0,
           "market": 15.0,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 608647,
-      "numero": "028/040",
-      "numeroNormalizado": "28",
-      "variantes": {
-        "Holofoil": {
-          "low": 259.0,
-          "mid": 259.0,
-          "high": 259.0,
-          "market": 70.0,
           "directLow": null
         }
       }
@@ -349,6 +335,20 @@
           "mid": 9.0,
           "high": 15.95,
           "market": 10.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 608650,
+      "numero": "031/040",
+      "numeroNormalizado": "31",
+      "variantes": {
+        "Normal": {
+          "low": 69.0,
+          "mid": 69.0,
+          "high": 69.0,
+          "market": 33.33,
           "directLow": null
         }
       }
@@ -446,7 +446,7 @@
           "low": 4.11,
           "mid": 4.11,
           "high": 4.11,
-          "market": 4.11,
+          "market": 4.05,
           "directLow": null
         }
       }

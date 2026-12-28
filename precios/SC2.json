@@ -1,8 +1,22 @@
 {
   "tcgdexSetId": "SC2",
   "tcgplayerGroupId": 23843,
-  "actualizado": "2026-12-27T01:04:08Z",
+  "actualizado": "2026-12-28T01:34:58Z",
   "cartas": [
+    {
+      "productId": 594274,
+      "numero": "015/021",
+      "numeroNormalizado": "15",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
     {
       "productId": 594279,
       "numero": "017/021",
@@ -12,6 +26,20 @@
           "low": 2.59,
           "mid": 2.59,
           "high": 2.59,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 594280,
+      "numero": "018/021",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 15.0,
+          "mid": 15.0,
+          "high": 15.0,
           "market": null,
           "directLow": null
         }
@@ -121,8 +149,8 @@
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
-          "low": 1.8,
-          "mid": 2.0,
+          "low": 2.0,
+          "mid": 2.13,
           "high": 2.26,
           "market": null,
           "directLow": null
@@ -135,8 +163,8 @@
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
-          "low": 1.94,
-          "mid": 2.05,
+          "low": 2.05,
+          "mid": 2.37,
           "high": 2.69,
           "market": 2.06,
           "directLow": null
