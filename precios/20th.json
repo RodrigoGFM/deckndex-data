@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "20th",
   "tcgplayerGroupId": 23963,
-  "actualizado": "2026-12-28T01:34:10Z",
+  "actualizado": "2026-12-29T03:58:53Z",
   "cartas": [
     {
       "productId": 605193,
@@ -321,6 +321,20 @@
           "mid": 0.5,
           "high": 1.0,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 605246,
+      "numero": "012/072",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 5.0,
           "directLow": null
         }
       }

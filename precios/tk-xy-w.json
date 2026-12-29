@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "tk-xy-w",
   "tcgplayerGroupId": 1533,
-  "actualizado": "2026-12-28T01:36:25Z",
+  "actualizado": "2026-12-29T04:01:08Z",
   "cartas": [
     {
       "productId": 98147,
@@ -17,6 +17,21 @@
         }
       },
       "nombreProducto": "Fletchling"
+    },
+    {
+      "productId": 98148,
+      "numero": "2/30",
+      "numeroNormalizado": "2",
+      "variantes": {
+        "Normal": {
+          "low": 1.77,
+          "mid": 1.77,
+          "high": 1.77,
+          "market": 4.99,
+          "directLow": null
+        }
+      },
+      "nombreProducto": "Metal Energy (#2)"
     },
     {
       "productId": 98150,
@@ -205,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.39,
+          "mid": 0.4,
           "high": 19.62,
           "market": 0.4,
           "directLow": null
@@ -565,7 +580,7 @@
       "variantes": {
         "Normal": {
           "low": 5.61,
-          "mid": 32.36,
+          "mid": 16.73,
           "high": 49.49,
           "market": 6.87,
           "directLow": null

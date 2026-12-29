@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVLN",
   "tcgplayerGroupId": 23798,
-  "actualizado": "2026-12-28T01:36:08Z",
+  "actualizado": "2026-12-29T04:00:51Z",
   "cartas": [
     {
       "productId": 588539,
@@ -24,8 +24,8 @@
       "variantes": {
         "Normal": {
           "low": 3.49,
-          "mid": 4.25,
-          "high": 5.0,
+          "mid": 5.0,
+          "high": 5.16,
           "market": 2.47,
           "directLow": null
         }
@@ -116,15 +116,15 @@
       }
     },
     {
-      "productId": 588551,
-      "numero": "015/022",
-      "numeroNormalizado": "15",
+      "productId": 588550,
+      "numero": "014/022",
+      "numeroNormalizado": "14",
       "variantes": {
         "Normal": {
-          "low": 4.02,
-          "mid": 4.02,
-          "high": 4.02,
-          "market": 4.23,
+          "low": 0.5,
+          "mid": 0.5,
+          "high": 0.5,
+          "market": null,
           "directLow": null
         }
       }
@@ -135,9 +135,37 @@
       "numeroNormalizado": "17",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.0,
+          "low": 0.05,
+          "mid": 0.53,
           "high": 1.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588553,
+      "numero": "016/022",
+      "numeroNormalizado": "16",
+      "variantes": {
+        "Normal": {
+          "low": 0.1,
+          "mid": 0.4,
+          "high": 0.69,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 588554,
+      "numero": "018/022",
+      "numeroNormalizado": "18",
+      "variantes": {
+        "Normal": {
+          "low": 0.06,
+          "mid": 0.06,
+          "high": 0.06,
           "market": null,
           "directLow": null
         }
@@ -163,8 +191,8 @@
       "numeroNormalizado": "20",
       "variantes": {
         "Normal": {
-          "low": 0.25,
-          "mid": 0.57,
+          "low": 0.23,
+          "mid": 0.25,
           "high": 0.88,
           "market": null,
           "directLow": null
@@ -178,7 +206,7 @@
       "variantes": {
         "Normal": {
           "low": 0.22,
-          "mid": 0.55,
+          "mid": 0.23,
           "high": 0.88,
           "market": null,
           "directLow": null

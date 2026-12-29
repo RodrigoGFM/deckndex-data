@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVD",
   "tcgplayerGroupId": 23803,
-  "actualizado": "2026-12-28T01:36:01Z",
+  "actualizado": "2026-12-29T04:00:44Z",
   "cartas": [
     {
       "productId": 588800,
@@ -486,8 +486,8 @@
       "variantes": {
         "Normal": {
           "low": 2.75,
-          "mid": 2.88,
-          "high": 3.0,
+          "mid": 2.75,
+          "high": 2.75,
           "market": 1.37,
           "directLow": null
         }
@@ -894,7 +894,7 @@
           "low": 2.0,
           "mid": 4.99,
           "high": 5.25,
-          "market": 3.5,
+          "market": 2.0,
           "directLow": null
         }
       }
@@ -1110,20 +1110,6 @@
       }
     },
     {
-      "productId": 588886,
-      "numero": "048/139",
-      "numeroNormalizado": "48",
-      "variantes": {
-        "Holofoil": {
-          "low": 2.3,
-          "mid": 2.3,
-          "high": 2.3,
-          "market": 2.49,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 588887,
       "numero": "006/139",
       "numeroNormalizado": "6",
@@ -1132,7 +1118,7 @@
           "low": 2.68,
           "mid": 2.99,
           "high": 3.34,
-          "market": 2.64,
+          "market": 2.6,
           "directLow": null
         }
       }
