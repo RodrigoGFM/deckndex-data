@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SVHK",
   "tcgplayerGroupId": 23810,
-  "actualizado": "2026-12-30T02:11:03Z",
+  "actualizado": "2026-12-31T01:57:38Z",
   "cartas": [
     {
       "productId": 588699,
@@ -108,7 +108,7 @@
       "variantes": {
         "Holofoil": {
           "low": 3.0,
-          "mid": 3.99,
+          "mid": 3.5,
           "high": 4.0,
           "market": 3.0,
           "directLow": null
@@ -471,8 +471,8 @@
       "numeroNormalizado": "43",
       "variantes": {
         "Normal": {
-          "low": 0.15,
-          "mid": 1.15,
+          "low": 1.0,
+          "mid": 1.29,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -485,8 +485,8 @@
       "numeroNormalizado": "44",
       "variantes": {
         "Normal": {
-          "low": 0.15,
-          "mid": 1.0,
+          "low": 1.0,
+          "mid": 12.5,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -502,7 +502,7 @@
           "low": 0.99,
           "mid": 1.0,
           "high": 1.0,
-          "market": 0.99,
+          "market": null,
           "directLow": null
         }
       }

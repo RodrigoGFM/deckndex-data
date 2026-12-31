@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMH",
   "tcgplayerGroupId": 23888,
-  "actualizado": "2026-12-30T02:10:30Z",
+  "actualizado": "2026-12-31T01:57:05Z",
   "cartas": [
     {
       "productId": 599215,
@@ -10,8 +10,8 @@
       "variantes": {
         "Normal": {
           "low": 1.31,
-          "mid": 1.31,
-          "high": 1.31,
+          "mid": 1.35,
+          "high": 1.39,
           "market": 1.7,
           "directLow": null
         }
@@ -24,8 +24,8 @@
       "variantes": {
         "Normal": {
           "low": 1.12,
-          "mid": 1.89,
-          "high": 2.37,
+          "mid": 1.99,
+          "high": 2.49,
           "market": 2.15,
           "directLow": null
         }
@@ -38,8 +38,8 @@
       "variantes": {
         "Normal": {
           "low": 1.59,
-          "mid": 2.59,
-          "high": 3.0,
+          "mid": 2.24,
+          "high": 2.59,
           "market": null,
           "directLow": null
         }
@@ -52,7 +52,7 @@
       "variantes": {
         "Normal": {
           "low": 2.1,
-          "mid": 2.25,
+          "mid": 2.19,
           "high": 2.39,
           "market": 2.17,
           "directLow": null
@@ -66,8 +66,8 @@
       "variantes": {
         "Normal": {
           "low": 1.69,
-          "mid": 1.69,
-          "high": 3.0,
+          "mid": 1.84,
+          "high": 2.99,
           "market": null,
           "directLow": null
         }
@@ -88,13 +88,27 @@
       }
     },
     {
+      "productId": 599221,
+      "numero": "007/131",
+      "numeroNormalizado": "7",
+      "variantes": {
+        "Normal": {
+          "low": 3.0,
+          "mid": 3.0,
+          "high": 3.0,
+          "market": 2.83,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 599222,
       "numero": "008/131",
       "numeroNormalizado": "8",
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.89,
+          "mid": 1.94,
           "high": 2.0,
           "market": 1.45,
           "directLow": null
@@ -122,8 +136,8 @@
       "variantes": {
         "Normal": {
           "low": 1.99,
-          "mid": 1.99,
-          "high": 1.99,
+          "mid": 2.5,
+          "high": 3.5,
           "market": null,
           "directLow": null
         }
@@ -164,7 +178,7 @@
       "variantes": {
         "Normal": {
           "low": 12.49,
-          "mid": 15.0,
+          "mid": 15.46,
           "high": 32.04,
           "market": 16.02,
           "directLow": null
@@ -206,7 +220,7 @@
       "variantes": {
         "Normal": {
           "low": 1.75,
-          "mid": 3.38,
+          "mid": 1.99,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -219,7 +233,7 @@
       "numeroNormalizado": "18",
       "variantes": {
         "Normal": {
-          "low": 3.0,
+          "low": 2.25,
           "mid": 3.0,
           "high": 5.0,
           "market": null,
@@ -262,7 +276,7 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 3.87,
+          "mid": 3.0,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -332,7 +346,7 @@
       "variantes": {
         "Normal": {
           "low": 2.5,
-          "mid": 3.34,
+          "mid": 3.25,
           "high": 3.5,
           "market": 2.9,
           "directLow": null
@@ -415,10 +429,10 @@
       "numeroNormalizado": "33",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 2.0,
+          "low": 2.46,
+          "mid": 2.46,
           "high": 2.46,
-          "market": 1.0,
+          "market": 1.5,
           "directLow": null
         }
       }
@@ -457,8 +471,8 @@
       "numeroNormalizado": "36",
       "variantes": {
         "Normal": {
-          "low": 2.25,
-          "mid": 2.75,
+          "low": 1.99,
+          "mid": 2.5,
           "high": 3.5,
           "market": 2.43,
           "directLow": null
@@ -486,8 +500,8 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.0,
-          "high": 2.5,
+          "mid": 2.25,
+          "high": 4.49,
           "market": 2.0,
           "directLow": null
         }
@@ -514,7 +528,7 @@
       "variantes": {
         "Normal": {
           "low": 0.73,
-          "mid": 2.12,
+          "mid": 0.8,
           "high": 3.5,
           "market": 0.73,
           "directLow": null
@@ -528,7 +542,7 @@
       "variantes": {
         "Normal": {
           "low": 0.45,
-          "mid": 0.5,
+          "mid": 0.63,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -542,7 +556,7 @@
       "variantes": {
         "Normal": {
           "low": 6.0,
-          "mid": 9.99,
+          "mid": 9.0,
           "high": 14.95,
           "market": 10.0,
           "directLow": null
@@ -724,7 +738,7 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 4.5,
+          "mid": 4.0,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -752,8 +766,8 @@
       "variantes": {
         "Normal": {
           "low": 2.0,
-          "mid": 2.28,
-          "high": 2.55,
+          "mid": 2.0,
+          "high": 2.0,
           "market": 2.6,
           "directLow": null
         }
@@ -766,7 +780,7 @@
       "variantes": {
         "Normal": {
           "low": 1.75,
-          "mid": 2.45,
+          "mid": 2.0,
           "high": 2.99,
           "market": null,
           "directLow": null
@@ -836,7 +850,7 @@
       "variantes": {
         "Normal": {
           "low": 0.4,
-          "mid": 2.99,
+          "mid": 2.15,
           "high": 5.0,
           "market": null,
           "directLow": null
@@ -1241,9 +1255,9 @@
       "numeroNormalizado": "97",
       "variantes": {
         "Normal": {
-          "low": 2.0,
-          "mid": 2.43,
-          "high": 2.85,
+          "low": 2.19,
+          "mid": 2.85,
+          "high": 2.89,
           "market": 2.19,
           "directLow": null
         }
@@ -1256,8 +1270,8 @@
       "variantes": {
         "Normal": {
           "low": 1.49,
-          "mid": 1.49,
-          "high": 1.49,
+          "mid": 1.5,
+          "high": 1.5,
           "market": 1.0,
           "directLow": null
         }
@@ -1306,6 +1320,20 @@
       }
     },
     {
+      "productId": 599318,
+      "numero": "102/131",
+      "numeroNormalizado": "102",
+      "variantes": {
+        "Normal": {
+          "low": 1.25,
+          "mid": 1.25,
+          "high": 1.25,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 599319,
       "numero": "103/131",
       "numeroNormalizado": "103",
@@ -1326,8 +1354,8 @@
       "variantes": {
         "Normal": {
           "low": 3.99,
-          "mid": 4.87,
-          "high": 5.75,
+          "mid": 5.75,
+          "high": 5.99,
           "market": null,
           "directLow": null
         }
@@ -1634,7 +1662,7 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 1.0,
+          "mid": 1.25,
           "high": 6.0,
           "market": 0.25,
           "directLow": null

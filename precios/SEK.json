@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SEK",
   "tcgplayerGroupId": 23842,
-  "actualizado": "2026-12-30T02:09:58Z",
+  "actualizado": "2026-12-31T01:56:33Z",
   "cartas": [
     {
       "productId": 594249,
@@ -26,7 +26,7 @@
           "low": 0.19,
           "mid": 0.88,
           "high": 1.39,
-          "market": 0.79,
+          "market": null,
           "directLow": null
         }
       }
@@ -205,9 +205,9 @@
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
-          "low": 0.78,
-          "mid": 1.34,
-          "high": 8.0,
+          "low": 0.75,
+          "mid": 0.97,
+          "high": 3.0,
           "market": 0.6,
           "directLow": null
         }
@@ -219,8 +219,8 @@
       "numeroNormalizado": "5",
       "variantes": {
         "Normal": {
-          "low": 1.0,
-          "mid": 1.54,
+          "low": 0.95,
+          "mid": 1.08,
           "high": 8.0,
           "market": 1.08,
           "directLow": null
@@ -278,7 +278,7 @@
           "low": 5.0,
           "mid": 6.5,
           "high": 8.0,
-          "market": 5.31,
+          "market": 5.47,
           "directLow": null
         }
       }
