@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SMF",
   "tcgplayerGroupId": 23885,
-  "actualizado": "2026-12-31T01:57:03Z",
+  "actualizado": "2027-01-01T02:05:46Z",
   "cartas": [
     {
       "productId": 599065,
@@ -23,8 +23,8 @@
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
-          "low": 12.0,
-          "mid": 18.0,
+          "low": 23.99,
+          "mid": 23.99,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -54,7 +54,7 @@
           "low": 10.0,
           "mid": 10.0,
           "high": 10.0,
-          "market": null,
+          "market": 10.0,
           "directLow": null
         }
       }

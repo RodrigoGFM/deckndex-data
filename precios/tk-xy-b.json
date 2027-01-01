@@ -67,54 +67,6 @@
       }
     },
     {
-      "productId": 98158,
-      "numero": "24",
-      "numeroNormalizado": "24",
-      "nombreProducto": "Metal Energy (#24)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 2.5,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 98152,
-      "numero": "7",
-      "numeroNormalizado": "7",
-      "nombreProducto": "Metal Energy (#7)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 1.0,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 98154,
-      "numero": "9",
-      "numeroNormalizado": "9",
-      "nombreProducto": "Metal Energy (#9)",
-      "manual": true,
-      "variantes": {
-        "Normal": {
-          "low": 4.99,
-          "mid": 4.99,
-          "high": 4.99,
-          "market": 1.0,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 98147,
       "numero": "1",
       "numeroNormalizado": "1",
@@ -138,8 +90,8 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 0.35,
-          "mid": 14.0,
+          "low": 0.34,
+          "mid": 7.28,
           "high": 20.97,
           "market": 0.55,
           "directLow": null
@@ -154,8 +106,8 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 198.88,
-          "mid": 198.88,
+          "low": 8.66,
+          "mid": 103.77,
           "high": 198.88,
           "market": 7.65,
           "directLow": null
@@ -202,9 +154,9 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 2.75,
-          "mid": 2.89,
-          "high": 11.2,
+          "low": 11.2,
+          "mid": 20.6,
+          "high": 29.99,
           "market": 9.15,
           "directLow": null
         }
@@ -219,7 +171,7 @@
       "variantes": {
         "Normal": {
           "low": 0.79,
-          "mid": 7.93,
+          "mid": 14.99,
           "high": 19.56,
           "market": 0.85,
           "directLow": null
@@ -315,9 +267,25 @@
       "variantes": {
         "Normal": {
           "low": 0.49,
-          "mid": 9.5,
+          "mid": 3.99,
           "high": 79.2,
           "market": 0.23,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 98158,
+      "numero": "24",
+      "numeroNormalizado": "24",
+      "nombreProducto": "Metal Energy (#24)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 2.5,
           "directLow": null
         }
       }
@@ -330,7 +298,7 @@
       "manual": true,
       "variantes": {
         "Normal": {
-          "low": 0.4,
+          "low": 0.39,
           "mid": 1.99,
           "high": 32.54,
           "market": 1.99,
@@ -347,7 +315,7 @@
       "variantes": {
         "Normal": {
           "low": 5.56,
-          "mid": 14.98,
+          "mid": 11.45,
           "high": 60.46,
           "market": 5.56,
           "directLow": null
@@ -379,7 +347,7 @@
       "variantes": {
         "Normal": {
           "low": 0.94,
-          "mid": 1.46,
+          "mid": 1.49,
           "high": 27.66,
           "market": 1.5,
           "directLow": null
@@ -444,7 +412,7 @@
         "Normal": {
           "low": 0.75,
           "mid": 0.75,
-          "high": 0.75,
+          "high": 4.99,
           "market": null,
           "directLow": null
         }
@@ -467,6 +435,22 @@
       }
     },
     {
+      "productId": 98152,
+      "numero": "7",
+      "numeroNormalizado": "7",
+      "nombreProducto": "Metal Energy (#7)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 1.0,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 98153,
       "numero": "8",
       "numeroNormalizado": "8",
@@ -475,13 +459,29 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.0,
-          "high": 1.0,
+          "mid": 3.0,
+          "high": 4.99,
           "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 98154,
+      "numero": "9",
+      "numeroNormalizado": "9",
+      "nombreProducto": "Metal Energy (#9)",
+      "manual": true,
+      "variantes": {
+        "Normal": {
+          "low": 4.99,
+          "mid": 4.99,
+          "high": 4.99,
+          "market": 1.0,
           "directLow": null
         }
       }
     }
   ],
-  "actualizado": "2026-12-31T01:57:59Z"
+  "actualizado": "2027-01-01T02:06:40Z"
 }

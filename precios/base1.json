@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "base1",
   "tcgplayerGroupId": 604,
-  "actualizado": "2026-12-31T01:57:58Z",
+  "actualizado": "2027-01-01T02:06:39Z",
   "cartas": [
     {
       "productId": 42346,
@@ -9,10 +9,10 @@
       "numeroNormalizado": "1",
       "variantes": {
         "Holofoil": {
-          "low": 45.7,
-          "mid": 71.0,
-          "high": 4321.0,
-          "market": 76.34,
+          "low": 45.94,
+          "mid": 72.59,
+          "high": 9999.0,
+          "market": 72.84,
           "directLow": null
         }
       },
@@ -24,10 +24,10 @@
       "numeroNormalizado": "10",
       "variantes": {
         "Holofoil": {
-          "low": 39.77,
-          "mid": 80.0,
+          "low": 35.0,
+          "mid": 70.0,
           "high": 4321.0,
-          "market": 91.28,
+          "market": 82.5,
           "directLow": 199.99
         }
       },
@@ -57,7 +57,7 @@
           "low": 0.15,
           "mid": 0.4,
           "high": 19.99,
-          "market": 0.54,
+          "market": 0.55,
           "directLow": null
         }
       },
@@ -73,7 +73,7 @@
           "mid": 0.36,
           "high": 9.99,
           "market": 0.4,
-          "directLow": 0.38
+          "directLow": 0.25
         }
       },
       "nombreProducto": "Water Energy"
@@ -85,9 +85,9 @@
       "variantes": {
         "Holofoil": {
           "low": 21.67,
-          "mid": 37.37,
+          "mid": 36.64,
           "high": 4321.0,
-          "market": 51.06,
+          "market": 45.97,
           "directLow": 62.94
         }
       },
@@ -100,10 +100,10 @@
       "variantes": {
         "Holofoil": {
           "low": 15.0,
-          "mid": 29.29,
+          "mid": 28.45,
           "high": 4321.0,
-          "market": 39.17,
-          "directLow": 37.99
+          "market": 29.49,
+          "directLow": 279.99
         }
       },
       "nombreProducto": "Ninetales"
@@ -130,9 +130,9 @@
       "variantes": {
         "Holofoil": {
           "low": 41.71,
-          "mid": 51.86,
+          "mid": 52.21,
           "high": 387.49,
-          "market": 72.84,
+          "market": 72.05,
           "directLow": 99.98
         }
       },
@@ -145,9 +145,9 @@
       "variantes": {
         "Holofoil": {
           "low": 99.7,
-          "mid": 145.06,
+          "mid": 144.48,
           "high": 4321.0,
-          "market": 143.96,
+          "market": 142.61,
           "directLow": null
         }
       },
@@ -159,8 +159,8 @@
       "numeroNormalizado": "16",
       "variantes": {
         "Holofoil": {
-          "low": 30.0,
-          "mid": 46.99,
+          "low": 29.74,
+          "mid": 41.99,
           "high": 119.99,
           "market": 54.81,
           "directLow": null
@@ -175,9 +175,9 @@
       "variantes": {
         "Normal": {
           "low": 1.28,
-          "mid": 4.0,
+          "mid": 3.99,
           "high": 50.85,
-          "market": 4.79,
+          "market": 4.78,
           "directLow": null
         }
       },
@@ -190,10 +190,10 @@
       "variantes": {
         "Normal": {
           "low": 8.03,
-          "mid": 11.59,
+          "mid": 11.99,
           "high": 4321.0,
-          "market": 18.88,
-          "directLow": 8.06
+          "market": 18.55,
+          "directLow": 89.98
         }
       },
       "nombreProducto": "Dragonair"
@@ -204,10 +204,10 @@
       "numeroNormalizado": "19",
       "variantes": {
         "Normal": {
-          "low": 3.44,
-          "mid": 7.77,
+          "low": 3.86,
+          "mid": 7.74,
           "high": 4321.0,
-          "market": 11.22,
+          "market": 11.3,
           "directLow": 46.0
         }
       },
@@ -221,8 +221,8 @@
         "Holofoil": {
           "low": 135.0,
           "mid": 199.48,
-          "high": 1574.86,
-          "market": 249.42,
+          "high": 1574.84,
+          "market": 233.71,
           "directLow": 167.99
         }
       },
@@ -235,9 +235,9 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 7.22,
+          "mid": 7.1,
           "high": 4321.0,
-          "market": 12.86,
+          "market": 11.63,
           "directLow": 96.91
         }
       },
@@ -249,11 +249,11 @@
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
-          "low": 2.96,
+          "low": 2.95,
           "mid": 6.0,
           "high": 96.95,
-          "market": 8.69,
-          "directLow": 12.31
+          "market": 8.95,
+          "directLow": 12.32
         }
       },
       "nombreProducto": "Electrode"
@@ -264,11 +264,11 @@
       "numeroNormalizado": "22",
       "variantes": {
         "Normal": {
-          "low": 3.5,
-          "mid": 8.24,
+          "low": 4.39,
+          "mid": 8.33,
           "high": 101.53,
-          "market": 12.07,
-          "directLow": null
+          "market": 12.05,
+          "directLow": 14.05
         }
       },
       "nombreProducto": "Pidgeotto"
@@ -282,7 +282,7 @@
           "low": 0.99,
           "mid": 2.99,
           "high": 4321.0,
-          "market": 5.02,
+          "market": 5.09,
           "directLow": null
         }
       },
@@ -295,9 +295,9 @@
       "variantes": {
         "Normal": {
           "low": 0.34,
-          "mid": 1.56,
-          "high": 8000.0,
-          "market": 3.81,
+          "mid": 1.66,
+          "high": 22.99,
+          "market": 3.35,
           "directLow": null
         }
       },
@@ -310,7 +310,7 @@
       "variantes": {
         "Normal": {
           "low": 0.5,
-          "mid": 2.22,
+          "mid": 2.29,
           "high": 96.95,
           "market": 2.86,
           "directLow": null
@@ -324,10 +324,10 @@
       "numeroNormalizado": "26",
       "variantes": {
         "Normal": {
-          "low": 0.39,
+          "low": 0.47,
           "mid": 1.5,
-          "high": 69.94,
-          "market": 2.19,
+          "high": 69.45,
+          "market": 2.16,
           "directLow": null
         }
       },
@@ -339,11 +339,11 @@
       "numeroNormalizado": "27",
       "variantes": {
         "Normal": {
-          "low": 0.28,
+          "low": 0.3,
           "mid": 0.99,
           "high": 96.51,
-          "market": 1.41,
-          "directLow": 1.48
+          "market": 1.31,
+          "directLow": 1.6
         }
       },
       "nombreProducto": "Farfetch'd"
@@ -355,10 +355,10 @@
       "variantes": {
         "Normal": {
           "low": 0.3,
-          "mid": 0.84,
+          "mid": 0.82,
           "high": 19.99,
           "market": 1.21,
-          "directLow": 0.62
+          "directLow": 1.29
         }
       },
       "nombreProducto": "Growlithe"
@@ -369,9 +369,9 @@
       "numeroNormalizado": "29",
       "variantes": {
         "Normal": {
-          "low": 0.49,
+          "low": 0.5,
           "mid": 1.49,
-          "high": 100.0,
+          "high": 96.95,
           "market": 1.55,
           "directLow": null
         }
@@ -387,7 +387,7 @@
           "low": 22.0,
           "mid": 34.99,
           "high": 255.73,
-          "market": 46.05,
+          "market": 45.19,
           "directLow": 78.99
         }
       },
@@ -400,10 +400,10 @@
       "variantes": {
         "Normal": {
           "low": 0.85,
-          "mid": 3.22,
+          "mid": 3.23,
           "high": 4321.0,
-          "market": 4.7,
-          "directLow": null
+          "market": 4.72,
+          "directLow": 6.36
         }
       },
       "nombreProducto": "Ivysaur"
@@ -417,7 +417,7 @@
           "low": 0.25,
           "mid": 0.76,
           "high": 4321.0,
-          "market": 0.87,
+          "market": 0.85,
           "directLow": null
         }
       },
@@ -429,10 +429,10 @@
       "numeroNormalizado": "32",
       "variantes": {
         "Normal": {
-          "low": 0.41,
+          "low": 0.43,
           "mid": 1.07,
           "high": 4321.0,
-          "market": 1.99,
+          "market": 2.05,
           "directLow": null
         }
       },
@@ -444,11 +444,11 @@
       "numeroNormalizado": "33",
       "variantes": {
         "Normal": {
-          "low": 0.3,
+          "low": 0.29,
           "mid": 0.99,
           "high": 15.88,
-          "market": 1.21,
-          "directLow": 1.27
+          "market": 1.22,
+          "directLow": null
         }
       },
       "nombreProducto": "Kakuna"
@@ -462,8 +462,8 @@
           "low": 0.15,
           "mid": 0.75,
           "high": 200.0,
-          "market": 0.91,
-          "directLow": null
+          "market": 0.95,
+          "directLow": 0.99
         }
       },
       "nombreProducto": "Machoke"
@@ -474,11 +474,11 @@
       "numeroNormalizado": "35",
       "variantes": {
         "Normal": {
-          "low": 0.4,
-          "mid": 1.5,
+          "low": 0.2,
+          "mid": 1.52,
           "high": 96.95,
-          "market": 2.9,
-          "directLow": null
+          "market": 2.95,
+          "directLow": 1.24
         }
       },
       "nombreProducto": "Magikarp"
@@ -492,7 +492,7 @@
           "low": 0.64,
           "mid": 1.5,
           "high": 19.99,
-          "market": 2.54,
+          "market": 2.57,
           "directLow": null
         }
       },
@@ -504,11 +504,11 @@
       "numeroNormalizado": "37",
       "variantes": {
         "Normal": {
-          "low": 0.57,
-          "mid": 1.99,
+          "low": 0.6,
+          "mid": 2.0,
           "high": 96.95,
-          "market": 2.81,
-          "directLow": null
+          "market": 2.8,
+          "directLow": 0.85
         }
       },
       "nombreProducto": "Nidorino"
@@ -520,10 +520,10 @@
       "variantes": {
         "Normal": {
           "low": 0.34,
-          "mid": 1.02,
-          "high": 112.0,
-          "market": 1.74,
-          "directLow": null
+          "mid": 1.0,
+          "high": 100.0,
+          "market": 1.64,
+          "directLow": 0.63
         }
       },
       "nombreProducto": "Poliwhirl"
@@ -534,10 +534,10 @@
       "numeroNormalizado": "39",
       "variantes": {
         "Normal": {
-          "low": 0.72,
-          "mid": 2.12,
+          "low": 0.7,
+          "mid": 2.15,
           "high": 96.95,
-          "market": 2.59,
+          "market": 2.61,
           "directLow": null
         }
       },
@@ -552,7 +552,7 @@
           "low": 490.0,
           "mid": 600.0,
           "high": 3499.1,
-          "market": 1047.87,
+          "market": 1019.67,
           "directLow": null
         }
       },
@@ -567,7 +567,7 @@
           "low": 0.7,
           "mid": 1.59,
           "high": 96.95,
-          "market": 2.11,
+          "market": 2.18,
           "directLow": null
         }
       },
@@ -579,11 +579,11 @@
       "numeroNormalizado": "41",
       "variantes": {
         "Normal": {
-          "low": 0.25,
-          "mid": 0.94,
+          "low": 0.24,
+          "mid": 0.98,
           "high": 40.0,
           "market": 1.4,
-          "directLow": null
+          "directLow": 1.47
         }
       },
       "nombreProducto": "Seel"
@@ -595,9 +595,9 @@
       "variantes": {
         "Normal": {
           "low": 0.7,
-          "mid": 2.86,
+          "mid": 2.99,
           "high": 59.98,
-          "market": 5.31,
+          "market": 5.3,
           "directLow": null
         }
       },
@@ -611,9 +611,9 @@
         "Normal": {
           "low": 0.15,
           "mid": 0.75,
-          "high": 100.0,
-          "market": 1.07,
-          "directLow": 0.32
+          "high": 8000.0,
+          "market": 1.05,
+          "directLow": 1.12
         }
       },
       "nombreProducto": "Abra"
@@ -625,10 +625,10 @@
       "variantes": {
         "Normal": {
           "low": 0.45,
-          "mid": 2.49,
-          "high": 8000.0,
-          "market": 4.48,
-          "directLow": 1.31
+          "mid": 2.48,
+          "high": 96.95,
+          "market": 4.29,
+          "directLow": 1.29
         }
       },
       "nombreProducto": "Bulbasaur"
@@ -640,9 +640,9 @@
       "variantes": {
         "Normal": {
           "low": 0.37,
-          "mid": 0.85,
+          "mid": 0.84,
           "high": 40.0,
-          "market": 1.13,
+          "market": 1.11,
           "directLow": null
         }
       },
@@ -655,9 +655,9 @@
       "variantes": {
         "Normal": {
           "low": 0.1,
-          "mid": 1.69,
+          "mid": 1.65,
           "high": 4321.0,
-          "market": 2.68,
+          "market": 2.49,
           "directLow": null
         }
       },
@@ -669,11 +669,11 @@
       "numeroNormalizado": "47",
       "variantes": {
         "Normal": {
-          "low": 0.19,
+          "low": 0.2,
           "mid": 0.6,
           "high": 19.0,
-          "market": 0.76,
-          "directLow": 0.24
+          "market": 0.72,
+          "directLow": null
         }
       },
       "nombreProducto": "Diglett"
@@ -684,11 +684,11 @@
       "numeroNormalizado": "48",
       "variantes": {
         "Normal": {
-          "low": 0.25,
-          "mid": 0.87,
+          "low": 0.23,
+          "mid": 0.88,
           "high": 44.99,
-          "market": 1.39,
-          "directLow": 0.46
+          "market": 1.31,
+          "directLow": 1.44
         }
       },
       "nombreProducto": "Doduo"
@@ -700,10 +700,10 @@
       "variantes": {
         "Normal": {
           "low": 0.24,
-          "mid": 0.69,
-          "high": 15.81,
-          "market": 0.77,
-          "directLow": null
+          "mid": 0.68,
+          "high": 15.79,
+          "market": 0.74,
+          "directLow": 0.36
         }
       },
       "nombreProducto": "Drowzee"
@@ -715,9 +715,9 @@
       "variantes": {
         "Holofoil": {
           "low": 21.98,
-          "mid": 36.33,
+          "mid": 37.05,
           "high": 210.69,
-          "market": 53.54,
+          "market": 52.89,
           "directLow": 199.99
         }
       },
@@ -729,11 +729,11 @@
       "numeroNormalizado": "50",
       "variantes": {
         "Normal": {
-          "low": 0.25,
+          "low": 0.2,
           "mid": 0.75,
-          "high": 17.56,
-          "market": 0.91,
-          "directLow": null
+          "high": 17.53,
+          "market": 0.94,
+          "directLow": 0.46
         }
       },
       "nombreProducto": "Gastly"
@@ -747,7 +747,7 @@
           "low": 0.15,
           "mid": 0.6,
           "high": 15.47,
-          "market": 0.77,
+          "market": 0.72,
           "directLow": null
         }
       },
@@ -762,8 +762,8 @@
           "low": 0.1,
           "mid": 0.5,
           "high": 16.85,
-          "market": 0.49,
-          "directLow": null
+          "market": 0.51,
+          "directLow": 0.51
         }
       },
       "nombreProducto": "Machop"
@@ -777,8 +777,8 @@
           "low": 0.24,
           "mid": 0.56,
           "high": 18.01,
-          "market": 0.6,
-          "directLow": null
+          "market": 0.62,
+          "directLow": 0.64
         }
       },
       "nombreProducto": "Magnemite"
@@ -790,10 +790,10 @@
       "variantes": {
         "Normal": {
           "low": 0.3,
-          "mid": 0.85,
+          "mid": 0.81,
           "high": 1000.0,
-          "market": 1.06,
-          "directLow": 1.11
+          "market": 1.07,
+          "directLow": null
         }
       },
       "nombreProducto": "Metapod"
@@ -805,10 +805,10 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.65,
+          "mid": 0.64,
           "high": 4321.0,
-          "market": 0.74,
-          "directLow": 0.76
+          "market": 0.72,
+          "directLow": 0.77
         }
       },
       "nombreProducto": "Nidoran M"
@@ -822,8 +822,8 @@
           "low": 0.19,
           "mid": 0.68,
           "high": 19.97,
-          "market": 0.92,
-          "directLow": 0.68
+          "market": 0.94,
+          "directLow": null
         }
       },
       "nombreProducto": "Onix"
@@ -837,8 +837,8 @@
           "low": 0.24,
           "mid": 0.99,
           "high": 59.99,
-          "market": 1.77,
-          "directLow": 1.86
+          "market": 1.66,
+          "directLow": 1.76
         }
       },
       "nombreProducto": "Pidgey"
@@ -849,10 +849,10 @@
       "numeroNormalizado": "58",
       "variantes": {
         "Normal": {
-          "low": 1.88,
-          "mid": 6.0,
+          "low": 1.69,
+          "mid": 5.87,
           "high": 1000.0,
-          "market": 6.33,
+          "market": 5.54,
           "directLow": null
         }
       },
@@ -865,9 +865,9 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.63,
+          "mid": 0.62,
           "high": 1500.0,
-          "market": 0.85,
+          "market": 0.76,
           "directLow": null
         }
       },
@@ -880,9 +880,9 @@
       "variantes": {
         "Holofoil": {
           "low": 23.3,
-          "mid": 49.99,
+          "mid": 50.96,
           "high": 150.0,
-          "market": 56.2,
+          "market": 52.9,
           "directLow": null
         }
       },
@@ -894,11 +894,11 @@
       "numeroNormalizado": "60",
       "variantes": {
         "Normal": {
-          "low": 0.09,
-          "mid": 0.81,
+          "low": 0.14,
+          "mid": 0.8,
           "high": 4321.0,
-          "market": 0.75,
-          "directLow": null
+          "market": 0.77,
+          "directLow": 1.49
         }
       },
       "nombreProducto": "Ponyta"
@@ -909,11 +909,11 @@
       "numeroNormalizado": "61",
       "variantes": {
         "Normal": {
-          "low": 0.19,
+          "low": 0.2,
           "mid": 0.7,
           "high": 15.4,
-          "market": 0.79,
-          "directLow": null
+          "market": 0.76,
+          "directLow": 0.75
         }
       },
       "nombreProducto": "Rattata"
@@ -925,10 +925,10 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.67,
+          "mid": 0.65,
           "high": 4321.0,
-          "market": 1.26,
-          "directLow": 0.4
+          "market": 1.25,
+          "directLow": 1.34
         }
       },
       "nombreProducto": "Sandshrew"
@@ -940,10 +940,10 @@
       "variantes": {
         "Normal": {
           "low": 0.99,
-          "mid": 4.72,
+          "mid": 4.59,
           "high": 100.0,
-          "market": 7.28,
-          "directLow": 14.95
+          "market": 6.22,
+          "directLow": 2.1
         }
       },
       "nombreProducto": "Squirtle"
@@ -955,9 +955,9 @@
       "variantes": {
         "Normal": {
           "low": 0.23,
-          "mid": 0.64,
+          "mid": 0.63,
           "high": 25.0,
-          "market": 0.64,
+          "market": 0.63,
           "directLow": null
         }
       },
@@ -970,9 +970,9 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.6,
-          "high": 100.0,
-          "market": 0.65,
+          "mid": 0.58,
+          "high": 19.0,
+          "market": 0.64,
           "directLow": 0.3
         }
       },
@@ -987,8 +987,8 @@
           "low": 0.25,
           "mid": 0.75,
           "high": 15.56,
-          "market": 1.22,
-          "directLow": null
+          "market": 1.11,
+          "directLow": 1.23
         }
       },
       "nombreProducto": "Tangela"
@@ -1000,9 +1000,9 @@
       "variantes": {
         "Normal": {
           "low": 0.45,
-          "mid": 1.89,
-          "high": 8000.0,
-          "market": 2.21,
+          "mid": 1.92,
+          "high": 22.99,
+          "market": 2.19,
           "directLow": null
         }
       },
@@ -1015,9 +1015,9 @@
       "variantes": {
         "Normal": {
           "low": 0.25,
-          "mid": 0.74,
+          "mid": 0.71,
           "high": 49.99,
-          "market": 0.9,
+          "market": 0.88,
           "directLow": null
         }
       },
@@ -1033,7 +1033,7 @@
           "mid": 0.5,
           "high": 20.0,
           "market": 0.65,
-          "directLow": 0.33
+          "directLow": 0.67
         }
       },
       "nombreProducto": "Weedle"
@@ -1047,7 +1047,7 @@
           "low": 11.0,
           "mid": 15.0,
           "high": 4321.0,
-          "market": 31.04,
+          "market": 27.88,
           "directLow": null
         }
       },
@@ -1062,8 +1062,8 @@
           "low": 3.5,
           "mid": 6.0,
           "high": 107.2,
-          "market": 9.47,
-          "directLow": 96.37
+          "market": 9.83,
+          "directLow": 96.35
         }
       },
       "nombreProducto": "Clefairy Doll"
@@ -1075,10 +1075,10 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 3.18,
+          "mid": 3.15,
           "high": 96.95,
-          "market": 3.72,
-          "directLow": 3.87
+          "market": 3.75,
+          "directLow": 3.88
         }
       },
       "nombreProducto": "Computer Search"
@@ -1090,9 +1090,9 @@
       "variantes": {
         "Normal": {
           "low": 1.5,
-          "mid": 4.82,
+          "mid": 4.56,
           "high": 1000.0,
-          "market": 5.83,
+          "market": 5.82,
           "directLow": null
         }
       },
@@ -1105,10 +1105,10 @@
       "variantes": {
         "Normal": {
           "low": 3.82,
-          "mid": 8.45,
+          "mid": 8.49,
           "high": 4321.0,
-          "market": 8.89,
-          "directLow": 11.1
+          "market": 8.88,
+          "directLow": 11.25
         }
       },
       "nombreProducto": "Item Finder"
@@ -1120,10 +1120,10 @@
       "variantes": {
         "Normal": {
           "low": 0.99,
-          "mid": 2.7,
+          "mid": 2.63,
           "high": 31.0,
-          "market": 2.97,
-          "directLow": 4.18
+          "market": 3.11,
+          "directLow": null
         }
       },
       "nombreProducto": "Lass"
@@ -1135,9 +1135,9 @@
       "variantes": {
         "Normal": {
           "low": 2.49,
-          "mid": 5.59,
+          "mid": 5.22,
           "high": 96.95,
-          "market": 8.06,
+          "market": 8.07,
           "directLow": 9.97
         }
       },
@@ -1150,10 +1150,10 @@
       "variantes": {
         "Normal": {
           "low": 4.0,
-          "mid": 7.49,
+          "mid": 7.43,
           "high": 4321.0,
-          "market": 9.39,
-          "directLow": 11.78
+          "market": 9.38,
+          "directLow": 11.77
         }
       },
       "nombreProducto": "Scoop Up"
@@ -1165,9 +1165,9 @@
       "variantes": {
         "Normal": {
           "low": 1.2,
-          "mid": 3.17,
+          "mid": 3.06,
           "high": 96.95,
-          "market": 3.52,
+          "market": 3.33,
           "directLow": null
         }
       },
@@ -1179,11 +1179,11 @@
       "numeroNormalizado": "80",
       "variantes": {
         "Normal": {
-          "low": 0.3,
+          "low": 0.25,
           "mid": 0.95,
           "high": 17.27,
-          "market": 1.19,
-          "directLow": 0.6
+          "market": 1.18,
+          "directLow": null
         }
       },
       "nombreProducto": "Defender"
@@ -1197,7 +1197,7 @@
           "low": 0.1,
           "mid": 0.5,
           "high": 16.67,
-          "market": 0.53,
+          "market": 0.51,
           "directLow": null
         }
       },
@@ -1212,7 +1212,7 @@
           "low": 0.25,
           "mid": 1.0,
           "high": 4321.0,
-          "market": 1.6,
+          "market": 1.62,
           "directLow": 3.24
         }
       },
@@ -1225,10 +1225,10 @@
       "variantes": {
         "Normal": {
           "low": 0.4,
-          "mid": 1.99,
+          "mid": 1.96,
           "high": 25.0,
-          "market": 2.35,
-          "directLow": 2.4
+          "market": 2.24,
+          "directLow": 1.02
         }
       },
       "nombreProducto": "Maintenance"
@@ -1240,10 +1240,10 @@
       "variantes": {
         "Normal": {
           "low": 0.2,
-          "mid": 0.53,
-          "high": 9.99,
-          "market": 0.59,
-          "directLow": null
+          "mid": 0.52,
+          "high": 6.99,
+          "market": 0.55,
+          "directLow": 0.8
         }
       },
       "nombreProducto": "PlusPower"
@@ -1257,8 +1257,8 @@
           "low": 0.2,
           "mid": 0.69,
           "high": 17.99,
-          "market": 0.54,
-          "directLow": null
+          "market": 0.48,
+          "directLow": 0.51
         }
       },
       "nombreProducto": "Professor Oak"
@@ -1270,10 +1270,10 @@
       "variantes": {
         "Normal": {
           "low": 0.73,
-          "mid": 1.69,
+          "mid": 1.63,
           "high": 16.44,
-          "market": 2.23,
-          "directLow": 2.96
+          "market": 2.2,
+          "directLow": 1.11
         }
       },
       "nombreProducto": "Revive"
@@ -1287,8 +1287,8 @@
           "low": 15.0,
           "mid": 29.73,
           "high": 137.7,
-          "market": 31.24,
-          "directLow": 79.97
+          "market": 30.02,
+          "directLow": 36.02
         }
       },
       "nombreProducto": "Magneton"
@@ -1300,10 +1300,10 @@
       "variantes": {
         "Normal": {
           "low": 0.06,
-          "mid": 0.34,
+          "mid": 0.33,
           "high": 4321.0,
-          "market": 0.33,
-          "directLow": null
+          "market": 0.32,
+          "directLow": 0.33
         }
       },
       "nombreProducto": "Super Potion"
@@ -1317,8 +1317,8 @@
           "low": 0.11,
           "mid": 0.38,
           "high": 40.0,
-          "market": 0.41,
-          "directLow": null
+          "market": 0.38,
+          "directLow": 0.28
         }
       },
       "nombreProducto": "Bill"
@@ -1332,7 +1332,7 @@
           "low": 0.13,
           "mid": 0.4,
           "high": 501.0,
-          "market": 0.47,
+          "market": 0.46,
           "directLow": null
         }
       },
@@ -1347,8 +1347,8 @@
           "low": 0.1,
           "mid": 0.35,
           "high": 40.0,
-          "market": 0.36,
-          "directLow": null
+          "market": 0.35,
+          "directLow": 0.35
         }
       },
       "nombreProducto": "Gust of Wind"
@@ -1360,7 +1360,7 @@
       "variantes": {
         "Normal": {
           "low": 0.05,
-          "mid": 0.3,
+          "mid": 0.29,
           "high": 4321.0,
           "market": 0.29,
           "directLow": 0.15
@@ -1374,11 +1374,11 @@
       "numeroNormalizado": "95",
       "variantes": {
         "Normal": {
-          "low": 0.09,
+          "low": 0.08,
           "mid": 0.32,
           "high": 15.27,
           "market": 0.31,
-          "directLow": 0.29
+          "directLow": null
         }
       },
       "nombreProducto": "Switch"
@@ -1407,7 +1407,7 @@
           "low": 0.08,
           "mid": 0.35,
           "high": 13.06,
-          "market": 0.4,
+          "market": 0.41,
           "directLow": 0.4
         }
       },
@@ -1422,7 +1422,7 @@
           "low": 0.06,
           "mid": 0.38,
           "high": 17.27,
-          "market": 0.47,
+          "market": 0.46,
           "directLow": 0.49
         }
       },
@@ -1435,10 +1435,10 @@
       "variantes": {
         "Normal": {
           "low": 0.11,
-          "mid": 0.36,
+          "mid": 0.35,
           "high": 8.44,
           "market": 0.41,
-          "directLow": 0.4
+          "directLow": 0.26
         }
       },
       "nombreProducto": "Grass Energy"
@@ -1450,9 +1450,9 @@
       "variantes": {
         "Normal": {
           "low": 2.95,
-          "mid": 6.27,
+          "mid": 6.0,
           "high": 4321.0,
-          "market": 7.66,
+          "market": 7.69,
           "directLow": null
         }
       },
@@ -1482,7 +1482,7 @@
           "low": 0.3,
           "mid": 1.0,
           "high": 4321.0,
-          "market": 1.02,
+          "market": 0.97,
           "directLow": null
         }
       },
@@ -1495,9 +1495,9 @@
       "variantes": {
         "Normal": {
           "low": 0.59,
-          "mid": 2.0,
+          "mid": 1.99,
           "high": 24.98,
-          "market": 3.29,
+          "market": 3.17,
           "directLow": 1.28
         }
       },
@@ -1509,11 +1509,11 @@
       "numeroNormalizado": "77",
       "variantes": {
         "Normal": {
-          "low": 2.32,
-          "mid": 4.4,
+          "low": 2.31,
+          "mid": 4.21,
           "high": 4321.0,
-          "market": 6.15,
-          "directLow": 6.57
+          "market": 6.07,
+          "directLow": 8.97
         }
       },
       "nombreProducto": "Pokemon Trader"
@@ -1547,7 +1547,7 @@
         },
         "Unlimited Holofoil": {
           "low": 180.0,
-          "mid": 488.88,
+          "mid": 494.44,
           "high": 1999.99,
           "market": 490.98,
           "directLow": 469.98
@@ -1591,7 +1591,7 @@
         },
         "Unlimited Holofoil": {
           "low": 49.99,
-          "mid": 80.0,
+          "mid": 81.74,
           "high": 1499.99,
           "market": 93.88,
           "directLow": null
@@ -1635,10 +1635,10 @@
         },
         "Unlimited Holofoil": {
           "low": 89.95,
-          "mid": 116.51,
-          "high": 1184.56,
+          "mid": 118.55,
+          "high": 1184.26,
           "market": 116.59,
-          "directLow": null
+          "directLow": 1184.26
         }
       },
       "nombreProducto": "Gyarados (Shadowless)"
@@ -1656,8 +1656,8 @@
           "directLow": null
         },
         "Unlimited Holofoil": {
-          "low": 106.74,
-          "mid": 155.97,
+          "low": 106.69,
+          "mid": 159.09,
           "high": 1371.89,
           "market": 155.97,
           "directLow": null
@@ -1737,8 +1737,8 @@
           "directLow": 3599.6
         },
         "Unlimited Holofoil": {
-          "low": 117.45,
-          "mid": 228.48,
+          "low": 117.44,
+          "mid": 219.23,
           "high": 1494.33,
           "market": 179.99,
           "directLow": 399.95
@@ -1803,9 +1803,9 @@
           "directLow": null
         },
         "Unlimited Holofoil": {
-          "low": 160.06,
-          "mid": 879.99,
-          "high": 1497.43,
+          "low": 389.99,
+          "mid": 898.98,
+          "high": 1497.41,
           "market": 244.83,
           "directLow": 898.98
         }
@@ -1826,8 +1826,8 @@
         },
         "Unlimited Holofoil": {
           "low": 250.0,
-          "mid": 421.0,
-          "high": 456.0,
+          "mid": 440.98,
+          "high": 490.0,
           "market": 480.0,
           "directLow": null
         }
@@ -1870,10 +1870,10 @@
         },
         "Unlimited": {
           "low": 13.0,
-          "mid": 21.94,
+          "mid": 20.51,
           "high": 137.93,
           "market": 20.36,
-          "directLow": 79.65
+          "directLow": 18.32
         }
       },
       "nombreProducto": "Beedrill (Shadowless)"
@@ -1886,7 +1886,7 @@
         "1st Edition": {
           "low": 167.28,
           "mid": 249.95,
-          "high": 1777.77,
+          "high": 1777.75,
           "market": 122.75,
           "directLow": 249.95
         },
@@ -1894,7 +1894,7 @@
           "low": 55.0,
           "mid": 80.35,
           "high": 199.5,
-          "market": 76.0,
+          "market": 77.6,
           "directLow": null
         }
       },
@@ -1907,15 +1907,15 @@
       "variantes": {
         "1st Edition": {
           "low": 105.76,
-          "mid": 170.0,
+          "mid": 140.0,
           "high": 249.99,
           "market": 121.12,
-          "directLow": 218.91
+          "directLow": 218.9
         },
         "Unlimited": {
           "low": 16.0,
           "mid": 31.64,
-          "high": 149.2,
+          "high": 149.18,
           "market": 30.28,
           "directLow": 145.75
         }
@@ -1929,7 +1929,7 @@
       "variantes": {
         "1st Edition": {
           "low": 122.0,
-          "mid": 150.35,
+          "mid": 149.17,
           "high": 747.39,
           "market": 145.15,
           "directLow": null
@@ -1973,16 +1973,16 @@
       "variantes": {
         "1st Edition": {
           "low": 109.99,
-          "mid": 498.98,
-          "high": 987.64,
+          "mid": 343.46,
+          "high": 987.62,
           "market": 119.55,
           "directLow": 498.98
         },
         "Unlimited": {
           "low": 19.99,
-          "mid": 25.75,
+          "mid": 26.21,
           "high": 149.25,
-          "market": 31.79,
+          "market": 30.9,
           "directLow": null
         }
       },
@@ -2024,10 +2024,10 @@
         },
         "Unlimited": {
           "low": 3.79,
-          "mid": 18.2,
+          "mid": 18.55,
           "high": 4321.0,
-          "market": 23.66,
-          "directLow": 22.2
+          "market": 23.48,
+          "directLow": 7.43
         }
       },
       "nombreProducto": "Charmeleon (Shadowless)"
@@ -2039,17 +2039,17 @@
       "variantes": {
         "1st Edition": {
           "low": 15.45,
-          "mid": 35.99,
+          "mid": 34.56,
           "high": 499.99,
           "market": 31.54,
           "directLow": 25.49
         },
         "Unlimited": {
           "low": 3.74,
-          "mid": 6.85,
-          "high": 96.08,
+          "mid": 6.92,
+          "high": 95.98,
           "market": 8.06,
-          "directLow": null
+          "directLow": 95.98
         }
       },
       "nombreProducto": "Dewgong (Shadowless)"
@@ -2063,7 +2063,7 @@
           "low": 53.0,
           "mid": 170.68,
           "high": 499.99,
-          "market": 90.83,
+          "market": 92.42,
           "directLow": null
         },
         "Unlimited": {
@@ -2071,7 +2071,7 @@
           "mid": 14.9,
           "high": 96.67,
           "market": 16.55,
-          "directLow": 12.81
+          "directLow": 8.99
         }
       },
       "nombreProducto": "Dratini (Shadowless)"
@@ -2090,7 +2090,7 @@
         },
         "Unlimited": {
           "low": 3.18,
-          "mid": 5.1,
+          "mid": 5.22,
           "high": 141.0,
           "market": 5.8,
           "directLow": null
@@ -2112,7 +2112,7 @@
         },
         "Unlimited": {
           "low": 3.0,
-          "mid": 8.49,
+          "mid": 8.99,
           "high": 73.48,
           "market": 11.16,
           "directLow": 24.99
@@ -2127,14 +2127,14 @@
       "variantes": {
         "1st Edition": {
           "low": 70.0,
-          "mid": 74.99,
+          "mid": 73.67,
           "high": 701.17,
           "market": 62.64,
           "directLow": null
         },
         "Unlimited": {
           "low": 6.0,
-          "mid": 24.4,
+          "mid": 23.77,
           "high": 4321.0,
           "market": 27.07,
           "directLow": 50.85
@@ -2149,15 +2149,15 @@
       "variantes": {
         "1st Edition": {
           "low": 79.91,
-          "mid": 168.65,
+          "mid": 137.33,
           "high": 999.25,
           "market": 87.43,
           "directLow": null
         },
         "Unlimited": {
           "low": 9.72,
-          "mid": 14.99,
-          "high": 110.87,
+          "mid": 14.84,
+          "high": 110.85,
           "market": 21.46,
           "directLow": 92.09
         }
@@ -2171,17 +2171,17 @@
       "variantes": {
         "1st Edition": {
           "low": 21.99,
-          "mid": 53.56,
+          "mid": 43.64,
           "high": 423.99,
           "market": 45.02,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.42,
-          "mid": 6.04,
-          "high": 107.43,
+          "mid": 5.99,
+          "high": 107.41,
           "market": 7.89,
-          "directLow": 4.15
+          "directLow": 4.22
         }
       },
       "nombreProducto": "Jynx (Shadowless)"
@@ -2214,8 +2214,8 @@
       "numeroNormalizado": "33",
       "variantes": {
         "1st Edition": {
-          "low": 13.99,
-          "mid": 18.12,
+          "low": 14.5,
+          "mid": 18.31,
           "high": 249.99,
           "market": 22.56,
           "directLow": null
@@ -2225,7 +2225,7 @@
           "mid": 3.07,
           "high": 39.97,
           "market": 3.04,
-          "directLow": 3.13
+          "directLow": 2.7
         }
       },
       "nombreProducto": "Kakuna (Shadowless)"
@@ -2239,15 +2239,15 @@
           "low": 34.4,
           "mid": 43.59,
           "high": 2318.15,
-          "market": 52.67,
+          "market": 52.41,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.95,
           "mid": 4.08,
           "high": 96.95,
-          "market": 5.12,
-          "directLow": 8.33
+          "market": 5.11,
+          "directLow": 8.02
         }
       },
       "nombreProducto": "Machoke (Shadowless)"
@@ -2258,7 +2258,7 @@
       "numeroNormalizado": "35",
       "variantes": {
         "1st Edition": {
-          "low": 116.72,
+          "low": 115.6,
           "mid": 161.3,
           "high": 1973.69,
           "market": 164.99,
@@ -2281,14 +2281,14 @@
       "variantes": {
         "1st Edition": {
           "low": 23.7,
-          "mid": 32.5,
+          "mid": 30.0,
           "high": 276.79,
           "market": 33.58,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.65,
-          "mid": 5.0,
+          "mid": 4.71,
           "high": 4321.0,
           "market": 8.73,
           "directLow": null
@@ -2302,16 +2302,16 @@
       "numeroNormalizado": "37",
       "variantes": {
         "1st Edition": {
-          "low": 15.14,
+          "low": 15.29,
           "mid": 28.49,
           "high": 499.99,
-          "market": 34.63,
+          "market": 34.68,
           "directLow": 162.76
         },
         "Unlimited": {
           "low": 3.6,
-          "mid": 6.5,
-          "high": 94.05,
+          "mid": 6.54,
+          "high": 94.03,
           "market": 8.02,
           "directLow": 89.98
         }
@@ -2332,7 +2332,7 @@
         },
         "Unlimited": {
           "low": 2.79,
-          "mid": 4.75,
+          "mid": 4.72,
           "high": 102.33,
           "market": 7.87,
           "directLow": null
@@ -2347,14 +2347,14 @@
       "variantes": {
         "1st Edition": {
           "low": 20.28,
-          "mid": 38.99,
+          "mid": 40.0,
           "high": 499.99,
-          "market": 46.23,
+          "market": 48.15,
           "directLow": 199.99
         },
         "Unlimited": {
           "low": 4.22,
-          "mid": 7.21,
+          "mid": 7.0,
           "high": 96.95,
           "market": 7.9,
           "directLow": 93.65
@@ -2369,14 +2369,14 @@
       "variantes": {
         "1st Edition": {
           "low": 12.0,
-          "mid": 24.08,
-          "high": 605.76,
+          "mid": 27.37,
+          "high": 605.74,
           "market": 27.2,
-          "directLow": 96.36
+          "directLow": 96.35
         },
         "Unlimited": {
           "low": 1.75,
-          "mid": 6.26,
+          "mid": 6.38,
           "high": 96.95,
           "market": 8.75,
           "directLow": 5.94
@@ -2390,11 +2390,11 @@
       "numeroNormalizado": "41",
       "variantes": {
         "1st Edition": {
-          "low": 13.0,
-          "mid": 22.0,
-          "high": 199.0,
-          "market": 24.13,
-          "directLow": 13.57
+          "low": 13.99,
+          "mid": 22.14,
+          "high": 198.98,
+          "market": 23.36,
+          "directLow": 14.95
         },
         "Unlimited": {
           "low": 2.0,
@@ -2413,15 +2413,15 @@
       "variantes": {
         "1st Edition": {
           "low": 64.0,
-          "mid": 92.83,
+          "mid": 103.66,
           "high": 846.99,
           "market": 116.52,
           "directLow": null
         },
         "Unlimited": {
           "low": 14.16,
-          "mid": 33.44,
-          "high": 500.0,
+          "mid": 31.0,
+          "high": 184.29,
           "market": 38.99,
           "directLow": 49.99
         }
@@ -2442,10 +2442,10 @@
         },
         "Unlimited": {
           "low": 2.39,
-          "mid": 8.0,
+          "mid": 7.34,
           "high": 96.95,
           "market": 10.04,
-          "directLow": 5.19
+          "directLow": 11.04
         }
       },
       "nombreProducto": "Abra (Shadowless)"
@@ -2464,9 +2464,9 @@
         },
         "Unlimited": {
           "low": 10.24,
-          "mid": 20.0,
+          "mid": 19.99,
           "high": 4321.0,
-          "market": 23.14,
+          "market": 22.66,
           "directLow": 96.94
         }
       },
@@ -2482,11 +2482,11 @@
           "mid": 53.67,
           "high": 247.99,
           "market": 53.67,
-          "directLow": 245.42
+          "directLow": 245.4
         },
         "Unlimited": {
           "low": 2.0,
-          "mid": 4.54,
+          "mid": 4.56,
           "high": 50.29,
           "market": 4.54,
           "directLow": null
@@ -2501,14 +2501,14 @@
       "variantes": {
         "1st Edition": {
           "low": 180.0,
-          "mid": 245.0,
-          "high": 4394.68,
+          "mid": 249.99,
+          "high": 4394.66,
           "market": 201.42,
           "directLow": 209.99
         },
         "Unlimited": {
           "low": 3.5,
-          "mid": 13.8,
+          "mid": 12.79,
           "high": 4321.0,
           "market": 13.49,
           "directLow": 49.99
@@ -2525,7 +2525,7 @@
           "low": 14.33,
           "mid": 24.99,
           "high": 399.99,
-          "market": 26.1,
+          "market": 25.94,
           "directLow": null
         },
         "Unlimited": {
@@ -2545,14 +2545,14 @@
       "variantes": {
         "1st Edition": {
           "low": 12.49,
-          "mid": 17.4,
+          "mid": 17.49,
           "high": 249.99,
           "market": 19.49,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.98,
-          "mid": 2.0,
+          "mid": 2.18,
           "high": 4321.0,
           "market": 2.2,
           "directLow": 0.98
@@ -2566,10 +2566,10 @@
       "numeroNormalizado": "49",
       "variantes": {
         "1st Edition": {
-          "low": 12.99,
-          "mid": 24.99,
+          "low": 12.0,
+          "mid": 23.69,
           "high": 411.4,
-          "market": 25.61,
+          "market": 25.32,
           "directLow": null
         },
         "Unlimited": {
@@ -2588,17 +2588,17 @@
       "numeroNormalizado": "50",
       "variantes": {
         "1st Edition": {
-          "low": 26.36,
-          "mid": 47.98,
+          "low": 26.72,
+          "mid": 47.96,
           "high": 499.99,
           "market": 45.45,
           "directLow": null
         },
         "Unlimited": {
           "low": 3.49,
-          "mid": 6.98,
+          "mid": 6.75,
           "high": 4321.0,
-          "market": 6.8,
+          "market": 6.75,
           "directLow": 15.99
         }
       },
@@ -2610,15 +2610,15 @@
       "numeroNormalizado": "51",
       "variantes": {
         "1st Edition": {
-          "low": 13.44,
-          "mid": 26.99,
+          "low": 13.11,
+          "mid": 27.78,
           "high": 507.51,
           "market": 32.2,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.49,
-          "mid": 6.7,
+          "mid": 6.79,
           "high": 4321.0,
           "market": 7.23,
           "directLow": null
@@ -2635,12 +2635,12 @@
           "low": 9.95,
           "mid": 19.4,
           "high": 896.94,
-          "market": 23.11,
+          "market": 23.13,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.5,
-          "mid": 1.84,
+          "mid": 1.83,
           "high": 4321.0,
           "market": 1.77,
           "directLow": null
@@ -2655,16 +2655,16 @@
       "variantes": {
         "1st Edition": {
           "low": 10.54,
-          "mid": 17.78,
+          "mid": 18.18,
           "high": 271.12,
-          "market": 21.54,
+          "market": 21.53,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.74,
-          "mid": 2.67,
+          "mid": 2.68,
           "high": 96.95,
-          "market": 2.92,
+          "market": 2.93,
           "directLow": 1.8
         }
       },
@@ -2677,14 +2677,14 @@
       "variantes": {
         "1st Edition": {
           "low": 10.99,
-          "mid": 20.98,
+          "mid": 21.15,
           "high": 996.54,
-          "market": 25.63,
+          "market": 25.88,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.75,
-          "mid": 3.9,
+          "mid": 4.4,
           "high": 96.4,
           "market": 4.81,
           "directLow": 44.24
@@ -2698,15 +2698,15 @@
       "numeroNormalizado": "55",
       "variantes": {
         "1st Edition": {
-          "low": 10.0,
-          "mid": 18.5,
+          "low": 12.0,
+          "mid": 20.0,
           "high": 249.99,
           "market": 29.32,
-          "directLow": 246.84
+          "directLow": 246.82
         },
         "Unlimited": {
           "low": 1.0,
-          "mid": 2.9,
+          "mid": 2.91,
           "high": 4321.0,
           "market": 2.86,
           "directLow": 9.99
@@ -2721,14 +2721,14 @@
       "variantes": {
         "1st Edition": {
           "low": 14.0,
-          "mid": 29.99,
+          "mid": 30.29,
           "high": 660.31,
-          "market": 33.34,
+          "market": 33.26,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.99,
-          "mid": 3.22,
+          "mid": 3.24,
           "high": 4321.0,
           "market": 3.86,
           "directLow": 5.13
@@ -2750,7 +2750,7 @@
         },
         "Unlimited": {
           "low": 2.0,
-          "mid": 4.5,
+          "mid": 4.72,
           "high": 4321.0,
           "market": 5.17,
           "directLow": 6.04
@@ -2771,11 +2771,11 @@
           "directLow": null
         },
         "Unlimited": {
-          "low": 28.88,
-          "mid": 68.16,
-          "high": 290.25,
+          "low": 27.69,
+          "mid": 65.17,
+          "high": 290.23,
           "market": 59.77,
-          "directLow": null
+          "directLow": 192.98
         }
       },
       "nombreProducto": "Pikachu (Shadowless)"
@@ -2786,15 +2786,15 @@
       "numeroNormalizado": "59",
       "variantes": {
         "1st Edition": {
-          "low": 13.01,
-          "mid": 24.99,
+          "low": 14.0,
+          "mid": 27.99,
           "high": 699.96,
           "market": 30.1,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.23,
-          "mid": 4.0,
+          "mid": 4.22,
           "high": 4321.0,
           "market": 6.64,
           "directLow": 3.22
@@ -2809,14 +2809,14 @@
       "variantes": {
         "1st Edition": {
           "low": 12.49,
-          "mid": 27.26,
+          "mid": 27.0,
           "high": 249.99,
-          "market": 34.04,
+          "market": 34.07,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.75,
-          "mid": 3.5,
+          "mid": 3.0,
           "high": 4321.0,
           "market": 7.56,
           "directLow": 89.36
@@ -2860,10 +2860,10 @@
         },
         "Unlimited": {
           "low": 1.09,
-          "mid": 3.07,
+          "mid": 3.03,
           "high": 4321.0,
           "market": 3.09,
-          "directLow": 3.91
+          "directLow": 9.96
         }
       },
       "nombreProducto": "Sandshrew (Shadowless)"
@@ -2876,13 +2876,13 @@
         "1st Edition": {
           "low": 99.99,
           "mid": 248.98,
-          "high": 839.25,
+          "high": 839.23,
           "market": 147.97,
           "directLow": 248.98
         },
         "Unlimited": {
           "low": 13.0,
-          "mid": 29.99,
+          "mid": 29.1,
           "high": 138.22,
           "market": 40.54,
           "directLow": 79.99
@@ -2896,15 +2896,15 @@
       "numeroNormalizado": "64",
       "variantes": {
         "1st Edition": {
-          "low": 49.99,
-          "mid": 70.78,
+          "low": 47.99,
+          "mid": 60.39,
           "high": 99.66,
           "market": 49.66,
           "directLow": null
         },
         "Unlimited": {
           "low": 1.04,
-          "mid": 3.25,
+          "mid": 3.27,
           "high": 4321.0,
           "market": 8.38,
           "directLow": null
@@ -2919,14 +2919,14 @@
       "variantes": {
         "1st Edition": {
           "low": 11.58,
-          "mid": 20.99,
+          "mid": 21.75,
           "high": 178.7,
           "market": 21.2,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.75,
-          "mid": 1.72,
+          "mid": 1.73,
           "high": 4321.0,
           "market": 2.24,
           "directLow": null
@@ -2940,18 +2940,18 @@
       "numeroNormalizado": "66",
       "variantes": {
         "1st Edition": {
-          "low": 10.0,
-          "mid": 27.0,
+          "low": 11.27,
+          "mid": 30.88,
           "high": 4321.0,
-          "market": 27.94,
-          "directLow": 12.19
+          "market": 28.04,
+          "directLow": 121.22
         },
         "Unlimited": {
           "low": 0.95,
-          "mid": 2.6,
+          "mid": 2.87,
           "high": 42.81,
-          "market": 3.83,
-          "directLow": null
+          "market": 3.78,
+          "directLow": 2.54
         }
       },
       "nombreProducto": "Tangela (Shadowless)"
@@ -2962,15 +2962,15 @@
       "numeroNormalizado": "67",
       "variantes": {
         "1st Edition": {
-          "low": 12.94,
-          "mid": 27.81,
+          "low": 12.98,
+          "mid": 29.69,
           "high": 18075.0,
           "market": 30.31,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.4,
-          "mid": 5.57,
+          "mid": 5.62,
           "high": 4321.0,
           "market": 8.55,
           "directLow": 258.4
@@ -2985,14 +2985,14 @@
       "variantes": {
         "1st Edition": {
           "low": 26.48,
-          "mid": 38.5,
+          "mid": 38.61,
           "high": 220.8,
           "market": 44.2,
           "directLow": null
         },
         "Unlimited": {
           "low": 2.74,
-          "mid": 5.42,
+          "mid": 5.51,
           "high": 4321.0,
           "market": 9.33,
           "directLow": 53.09
@@ -3014,9 +3014,9 @@
         },
         "Unlimited": {
           "low": 0.65,
-          "mid": 2.48,
+          "mid": 2.49,
           "high": 96.95,
-          "market": 3.16,
+          "market": 3.15,
           "directLow": 4.31
         }
       },
@@ -3028,18 +3028,18 @@
       "numeroNormalizado": "70",
       "variantes": {
         "1st Edition": {
-          "low": 34.8,
-          "mid": 51.37,
+          "low": 50.0,
+          "mid": 57.5,
           "high": 453.77,
           "market": 84.96,
           "directLow": null
         },
         "Unlimited": {
           "low": 7.99,
-          "mid": 19.99,
+          "mid": 20.0,
           "high": 108.44,
           "market": 13.73,
-          "directLow": 13.71
+          "directLow": 19.99
         }
       },
       "nombreProducto": "Clefairy Doll (Shadowless)"
@@ -3058,9 +3058,9 @@
         },
         "Unlimited": {
           "low": 2.98,
-          "mid": 5.8,
+          "mid": 5.95,
           "high": 96.74,
-          "market": 9.12,
+          "market": 8.88,
           "directLow": 19.98
         }
       },
@@ -3073,14 +3073,14 @@
       "variantes": {
         "1st Edition": {
           "low": 40.0,
-          "mid": 49.99,
+          "mid": 55.0,
           "high": 1009.6,
-          "market": 58.93,
+          "market": 60.28,
           "directLow": null
         },
         "Unlimited": {
           "low": 4.39,
-          "mid": 10.92,
+          "mid": 10.31,
           "high": 61.0,
           "market": 12.12,
           "directLow": 14.96
@@ -3095,7 +3095,7 @@
       "variantes": {
         "1st Edition": {
           "low": 49.98,
-          "mid": 65.0,
+          "mid": 66.1,
           "high": 428.35,
           "market": 63.99,
           "directLow": null
@@ -3117,14 +3117,14 @@
       "variantes": {
         "1st Edition": {
           "low": 74.03,
-          "mid": 172.5,
-          "high": 986.13,
+          "mid": 249.99,
+          "high": 986.11,
           "market": 250.75,
           "directLow": 899.99
         },
         "Unlimited": {
           "low": 4.5,
-          "mid": 8.7,
+          "mid": 7.99,
           "high": 4321.0,
           "market": 10.23,
           "directLow": 44.24
@@ -3139,10 +3139,10 @@
       "variantes": {
         "1st Edition": {
           "low": 62.45,
-          "mid": 70.02,
+          "mid": 70.04,
           "high": 1594.74,
           "market": 65.04,
-          "directLow": 63.43
+          "directLow": 70.42
         },
         "Unlimited": {
           "low": 9.26,
@@ -3161,14 +3161,14 @@
       "variantes": {
         "1st Edition": {
           "low": 45.0,
-          "mid": 52.45,
+          "mid": 54.26,
           "high": 999.99,
           "market": 53.4,
           "directLow": 248.98
         },
         "Unlimited": {
           "low": 7.99,
-          "mid": 12.54,
+          "mid": 12.57,
           "high": 96.94,
           "market": 22.4,
           "directLow": 95.9
@@ -3182,17 +3182,17 @@
       "numeroNormalizado": "76",
       "variantes": {
         "1st Edition": {
-          "low": 39.02,
-          "mid": 55.04,
+          "low": 39.03,
+          "mid": 60.0,
           "high": 999.99,
           "market": 78.13,
-          "directLow": 39.02
+          "directLow": 43.74
         },
         "Unlimited": {
           "low": 6.5,
-          "mid": 15.11,
-          "high": 526.0,
-          "market": 17.28,
+          "mid": 15.0,
+          "high": 525.98,
+          "market": 17.1,
           "directLow": 92.24
         }
       },
@@ -3205,7 +3205,7 @@
       "variantes": {
         "1st Edition": {
           "low": 43.66,
-          "mid": 51.82,
+          "mid": 51.91,
           "high": 697.34,
           "market": 60.23,
           "directLow": null
@@ -3227,17 +3227,17 @@
       "variantes": {
         "1st Edition": {
           "low": 88.69,
-          "mid": 116.08,
+          "mid": 103.87,
           "high": 142.56,
           "market": 135.6,
           "directLow": null
         },
         "Unlimited": {
           "low": 3.0,
-          "mid": 5.27,
-          "high": 585.72,
-          "market": 9.7,
-          "directLow": 10.08
+          "mid": 5.24,
+          "high": 585.7,
+          "market": 9.73,
+          "directLow": 10.86
         }
       },
       "nombreProducto": "Super Energy Removal (Shadowless)"
@@ -3256,8 +3256,8 @@
         },
         "Unlimited": {
           "low": 0.96,
-          "mid": 2.5,
-          "high": 90.94,
+          "mid": 2.4,
+          "high": 90.92,
           "market": 3.09,
           "directLow": 81.53
         }
@@ -3271,17 +3271,17 @@
       "variantes": {
         "1st Edition": {
           "low": 10.0,
-          "mid": 25.12,
+          "mid": 25.76,
           "high": 188.87,
           "market": 36.98,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.24,
-          "mid": 0.9,
+          "mid": 0.93,
           "high": 14.99,
-          "market": 1.04,
-          "directLow": 1.09
+          "market": 1.03,
+          "directLow": 1.08
         }
       },
       "nombreProducto": "Energy Retrieval (Shadowless)"
@@ -3295,12 +3295,12 @@
           "low": 4.45,
           "mid": 7.0,
           "high": 158.28,
-          "market": 15.45,
+          "market": 15.54,
           "directLow": 17.03
         },
         "Unlimited": {
           "low": 0.6,
-          "mid": 1.91,
+          "mid": 1.9,
           "high": 19.99,
           "market": 2.06,
           "directLow": 1.77
@@ -3322,7 +3322,7 @@
         },
         "Unlimited": {
           "low": 1.0,
-          "mid": 2.0,
+          "mid": 2.06,
           "high": 4321.0,
           "market": 2.38,
           "directLow": 2.69
@@ -3347,7 +3347,7 @@
           "mid": 1.99,
           "high": 4321.0,
           "market": 2.16,
-          "directLow": 1.34
+          "directLow": 1.32
         }
       },
       "nombreProducto": "PlusPower (Shadowless)"
@@ -3366,7 +3366,7 @@
         },
         "Unlimited": {
           "low": 1.25,
-          "mid": 2.93,
+          "mid": 2.98,
           "high": 37.47,
           "market": 3.13,
           "directLow": 1.75
@@ -3380,15 +3380,15 @@
       "numeroNormalizado": "86",
       "variantes": {
         "1st Edition": {
-          "low": 18.55,
-          "mid": 35.39,
+          "low": 18.57,
+          "mid": 35.99,
           "high": 499.99,
-          "market": 37.97,
+          "market": 37.78,
           "directLow": 499.98
         },
         "Unlimited": {
           "low": 3.0,
-          "mid": 6.0,
+          "mid": 6.61,
           "high": 40.7,
           "market": 6.81,
           "directLow": 10.01
@@ -3410,7 +3410,7 @@
         },
         "Unlimited": {
           "low": 0.35,
-          "mid": 1.64,
+          "mid": 1.73,
           "high": 11.6,
           "market": 2.03,
           "directLow": null
@@ -3425,7 +3425,7 @@
       "variantes": {
         "1st Edition": {
           "low": 26.0,
-          "mid": 39.19,
+          "mid": 41.38,
           "high": 499.98,
           "market": 60.08,
           "directLow": null
@@ -3434,7 +3434,7 @@
           "low": 1.49,
           "mid": 4.0,
           "high": 35.85,
-          "market": 4.5,
+          "market": 4.43,
           "directLow": null
         }
       },
@@ -3447,7 +3447,7 @@
       "variantes": {
         "1st Edition": {
           "low": 15.0,
-          "mid": 36.47,
+          "mid": 38.29,
           "high": 242.3,
           "market": 36.47,
           "directLow": 228.59
@@ -3469,17 +3469,17 @@
       "variantes": {
         "1st Edition": {
           "low": 12.0,
-          "mid": 28.26,
-          "high": 611.72,
+          "mid": 27.7,
+          "high": 611.7,
           "market": 26.38,
           "directLow": 59.99
         },
         "Unlimited": {
           "low": 0.2,
-          "mid": 1.01,
+          "mid": 1.0,
           "high": 9999.0,
           "market": 1.28,
-          "directLow": 0.79
+          "directLow": 0.69
         }
       },
       "nombreProducto": "Super Potion (Shadowless)"
@@ -3491,7 +3491,7 @@
       "variantes": {
         "1st Edition": {
           "low": 13.0,
-          "mid": 26.25,
+          "mid": 27.5,
           "high": 277.7,
           "market": 29.24,
           "directLow": null
@@ -3512,14 +3512,14 @@
       "numeroNormalizado": "92",
       "variantes": {
         "1st Edition": {
-          "low": 9.99,
-          "mid": 15.49,
+          "low": 11.21,
+          "mid": 15.74,
           "high": 129.05,
           "market": 20.28,
           "directLow": null
         },
         "Unlimited": {
-          "low": 0.17,
+          "low": 0.06,
           "mid": 0.79,
           "high": 4321.0,
           "market": 0.81,
@@ -3535,7 +3535,7 @@
       "variantes": {
         "1st Edition": {
           "low": 9.84,
-          "mid": 22.96,
+          "mid": 25.0,
           "high": 256.85,
           "market": 25.4,
           "directLow": 256.85
@@ -3557,7 +3557,7 @@
       "variantes": {
         "1st Edition": {
           "low": 9.73,
-          "mid": 15.6,
+          "mid": 16.0,
           "high": 186.58,
           "market": 17.31,
           "directLow": null
@@ -3578,8 +3578,8 @@
       "numeroNormalizado": "95",
       "variantes": {
         "1st Edition": {
-          "low": 8.92,
-          "mid": 19.99,
+          "low": 10.47,
+          "mid": 27.98,
           "high": 75.85,
           "market": 27.98,
           "directLow": null
@@ -3603,8 +3603,8 @@
           "low": 2.97,
           "mid": 4.49,
           "high": 184.29,
-          "market": 6.07,
-          "directLow": 3.27
+          "market": 6.25,
+          "directLow": 7.99
         },
         "Unlimited": {
           "low": 0.1,
@@ -3624,7 +3624,7 @@
         "1st Edition": {
           "low": 2.99,
           "mid": 4.71,
-          "high": 192.75,
+          "high": 192.73,
           "market": 10.14,
           "directLow": 4.41
         },
@@ -3674,7 +3674,7 @@
         },
         "Unlimited": {
           "low": 0.3,
-          "mid": 0.9,
+          "mid": 0.87,
           "high": 24.99,
           "market": 1.32,
           "directLow": 0.61
@@ -3689,17 +3689,17 @@
       "variantes": {
         "1st Edition": {
           "low": 2.97,
-          "mid": 3.67,
+          "mid": 4.34,
           "high": 99.04,
-          "market": 8.44,
+          "market": 8.61,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.3,
-          "mid": 0.75,
+          "mid": 0.73,
           "high": 11.2,
           "market": 1.46,
-          "directLow": 0.72
+          "directLow": 10.98
         }
       },
       "nombreProducto": "Lightning Energy (Shadowless)"
@@ -3713,12 +3713,12 @@
           "low": 5.39,
           "mid": 8.1,
           "high": 195.75,
-          "market": 13.3,
+          "market": 13.53,
           "directLow": null
         },
         "Unlimited": {
           "low": 0.3,
-          "mid": 0.86,
+          "mid": 0.83,
           "high": 24.99,
           "market": 1.46,
           "directLow": 0.63
@@ -3733,14 +3733,14 @@
       "variantes": {
         "1st Edition": {
           "low": 13.0,
-          "mid": 25.1,
+          "mid": 25.05,
           "high": 488.07,
-          "market": 46.75,
+          "market": 46.06,
           "directLow": 26.36
         },
         "Unlimited": {
-          "low": 6.34,
-          "mid": 9.13,
+          "low": 5.69,
+          "mid": 8.45,
           "high": 198.87,
           "market": 20.93,
           "directLow": 53.09
@@ -3754,16 +3754,16 @@
       "numeroNormalizado": "58",
       "variantes": {
         "1st Edition": {
-          "low": 684.0,
-          "mid": 1399.99,
-          "high": 3576.57,
+          "low": 683.99,
+          "mid": 799.99,
+          "high": 3576.55,
           "market": 329.5,
-          "directLow": 1999.99
+          "directLow": 683.99
         },
         "Unlimited": {
           "low": 53.84,
-          "mid": 101.1,
-          "high": 791.08,
+          "mid": 105.55,
+          "high": 791.06,
           "market": 112.3,
           "directLow": 699.99
         }
@@ -3779,10 +3779,10 @@
       "variantes": {
         "1st Edition Holofoil": {
           "low": 13.76,
-          "mid": 24.51,
+          "mid": 24.46,
           "high": 4321.0,
           "market": 24.11,
-          "directLow": null
+          "directLow": 16.31
         }
       }
     }

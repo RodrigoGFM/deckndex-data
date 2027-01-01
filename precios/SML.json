@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SML",
   "tcgplayerGroupId": 23870,
-  "actualizado": "2026-12-31T01:57:07Z",
+  "actualizado": "2027-01-01T02:05:49Z",
   "cartas": [
     {
       "productId": 596466,
@@ -24,7 +24,7 @@
       "variantes": {
         "Normal": {
           "low": 11.99,
-          "mid": 15.0,
+          "mid": 17.99,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -51,8 +51,8 @@
       "numeroNormalizado": "41",
       "variantes": {
         "Normal": {
-          "low": 12.0,
-          "mid": 18.0,
+          "low": 23.99,
+          "mid": 23.99,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -136,7 +136,7 @@
       "variantes": {
         "Normal": {
           "low": 2.99,
-          "mid": 11.0,
+          "mid": 9.99,
           "high": 23.99,
           "market": null,
           "directLow": null
@@ -166,7 +166,7 @@
           "low": 5.99,
           "mid": 7.0,
           "high": 15.0,
-          "market": 5.0,
+          "market": 10.0,
           "directLow": null
         }
       }
@@ -200,15 +200,29 @@
       }
     },
     {
+      "productId": 596480,
+      "numero": "009/051",
+      "numeroNormalizado": "9",
+      "variantes": {
+        "Holofoil": {
+          "low": 12.0,
+          "mid": 12.0,
+          "high": 12.0,
+          "market": 8.83,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 596481,
       "numero": "015/051",
       "numeroNormalizado": "15",
       "variantes": {
         "Holofoil": {
-          "low": 15.0,
-          "mid": 15.97,
+          "low": 15.97,
+          "mid": 15.98,
           "high": 15.98,
-          "market": 13.5,
+          "market": 14.25,
           "directLow": null
         }
       }
@@ -354,28 +368,14 @@
       }
     },
     {
-      "productId": 596500,
-      "numero": "020/051",
-      "numeroNormalizado": "20",
-      "variantes": {
-        "Normal": {
-          "low": 10.0,
-          "mid": 10.0,
-          "high": 10.0,
-          "market": null,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 596501,
       "numero": "021/051",
       "numeroNormalizado": "21",
       "variantes": {
         "Normal": {
           "low": 4.0,
-          "mid": 7.0,
-          "high": 10.0,
+          "mid": 4.5,
+          "high": 4.99,
           "market": null,
           "directLow": null
         }
@@ -388,23 +388,9 @@
       "variantes": {
         "Normal": {
           "low": 7.0,
-          "mid": 7.5,
-          "high": 8.0,
+          "mid": 7.0,
+          "high": 7.0,
           "market": 5.0,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596504,
-      "numero": "024/051",
-      "numeroNormalizado": "24",
-      "variantes": {
-        "Normal": {
-          "low": 8.0,
-          "mid": 8.0,
-          "high": 8.0,
-          "market": 10.0,
           "directLow": null
         }
       }
@@ -424,28 +410,14 @@
       }
     },
     {
-      "productId": 596506,
-      "numero": "027/051",
-      "numeroNormalizado": "27",
-      "variantes": {
-        "Normal": {
-          "low": 8.0,
-          "mid": 8.0,
-          "high": 8.0,
-          "market": 10.0,
-          "directLow": null
-        }
-      }
-    },
-    {
       "productId": 596507,
       "numero": "028/051",
       "numeroNormalizado": "28",
       "variantes": {
         "Normal": {
-          "low": 4.0,
-          "mid": 5.0,
-          "high": 8.0,
+          "low": 1.75,
+          "mid": 2.88,
+          "high": 4.0,
           "market": null,
           "directLow": null
         }
@@ -461,20 +433,6 @@
           "mid": 3.5,
           "high": 3.5,
           "market": 3.02,
-          "directLow": null
-        }
-      }
-    },
-    {
-      "productId": 596516,
-      "numero": "051/051",
-      "numeroNormalizado": "51",
-      "variantes": {
-        "Normal": {
-          "low": 8.0,
-          "mid": 10.0,
-          "high": 12.0,
-          "market": null,
           "directLow": null
         }
       }
