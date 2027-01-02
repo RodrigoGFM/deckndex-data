@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "MDB",
   "tcgplayerGroupId": 23940,
-  "actualizado": "2027-01-01T02:04:47Z",
+  "actualizado": "2027-01-02T02:12:30Z",
   "cartas": [
     {
       "productId": 604785,
@@ -102,14 +102,28 @@
       }
     },
     {
+      "productId": 604794,
+      "numero": "012/046",
+      "numeroNormalizado": "12",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": null,
+          "directLow": null
+        }
+      }
+    },
+    {
       "productId": 604795,
       "numero": "004/046",
       "numeroNormalizado": "4",
       "variantes": {
         "Normal": {
           "low": 1.95,
-          "mid": 1.95,
-          "high": 1.95,
+          "mid": 5.97,
+          "high": 9.99,
           "market": null,
           "directLow": null
         }
@@ -136,7 +150,7 @@
       "variantes": {
         "Normal": {
           "low": 3.0,
-          "mid": 6.5,
+          "mid": 9.99,
           "high": 9.99,
           "market": 1.5,
           "directLow": null
@@ -164,8 +178,8 @@
       "variantes": {
         "Normal": {
           "low": 1.0,
-          "mid": 1.5,
-          "high": 4.95,
+          "mid": 2.0,
+          "high": 9.99,
           "market": 1.25,
           "directLow": null
         }
@@ -192,7 +206,7 @@
       "variantes": {
         "Normal": {
           "low": 12.0,
-          "mid": 20.0,
+          "mid": 17.5,
           "high": 100.0,
           "market": 14.99,
           "directLow": null
@@ -363,6 +377,20 @@
           "mid": 2.0,
           "high": 3.0,
           "market": 5.0,
+          "directLow": null
+        }
+      }
+    },
+    {
+      "productId": 604824,
+      "numero": "011/046",
+      "numeroNormalizado": "11",
+      "variantes": {
+        "Normal": {
+          "low": 2.0,
+          "mid": 2.0,
+          "high": 2.0,
+          "market": null,
           "directLow": null
         }
       }

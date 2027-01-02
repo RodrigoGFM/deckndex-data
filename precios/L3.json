@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "L3",
   "tcgplayerGroupId": 24024,
-  "actualizado": "2027-01-01T02:04:36Z",
+  "actualizado": "2027-01-02T02:12:20Z",
   "cartas": [
     {
       "productId": 608377,
@@ -55,8 +55,8 @@
       "variantes": {
         "1st Edition": {
           "low": 1.0,
-          "mid": 2.0,
-          "high": 2.25,
+          "mid": 1.95,
+          "high": 2.0,
           "market": 2.5,
           "directLow": null
         }
@@ -265,7 +265,7 @@
       "variantes": {
         "1st Edition": {
           "low": 1.5,
-          "mid": 2.97,
+          "mid": 2.89,
           "high": 3.3,
           "market": 3.0,
           "directLow": null
@@ -281,7 +281,7 @@
         "1st Edition Holofoil": {
           "low": 4.99,
           "mid": 4.99,
-          "high": 4.99,
+          "high": 8.99,
           "market": 5.99,
           "directLow": null
         }
@@ -409,7 +409,7 @@
           "low": 14.99,
           "mid": 19.99,
           "high": 28.99,
-          "market": 10.08,
+          "market": 10.13,
           "directLow": null
         }
       },
@@ -646,10 +646,10 @@
       "numeroNormalizado": "46",
       "variantes": {
         "1st Edition": {
-          "low": 19.99,
-          "mid": 29.0,
+          "low": 29.0,
+          "mid": 32.0,
           "high": 34.99,
-          "market": 39.0,
+          "market": 29.5,
           "directLow": null
         }
       },
@@ -665,6 +665,13 @@
           "mid": 4.0,
           "high": 4.99,
           "market": 4.0,
+          "directLow": null
+        },
+        "Unlimited": {
+          "low": 5.0,
+          "mid": 5.0,
+          "high": 5.0,
+          "market": 3.0,
           "directLow": null
         }
       },
@@ -740,13 +747,6 @@
           "mid": 24.0,
           "high": 25.0,
           "market": 0.99,
-          "directLow": null
-        },
-        "Unlimited Holofoil": {
-          "low": 10.0,
-          "mid": 10.0,
-          "high": 10.0,
-          "market": null,
           "directLow": null
         }
       },

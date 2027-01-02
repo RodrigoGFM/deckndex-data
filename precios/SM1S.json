@@ -1,7 +1,7 @@
 {
   "tcgdexSetId": "SM1S",
   "tcgplayerGroupId": 23675,
-  "actualizado": "2027-01-01T02:05:28Z",
+  "actualizado": "2027-01-02T02:13:12Z",
   "cartas": [
     {
       "productId": 573216,
@@ -516,7 +516,7 @@
           "low": 0.98,
           "mid": 1.99,
           "high": 3.0,
-          "market": 0.98,
+          "market": null,
           "directLow": null
         }
       }
@@ -530,7 +530,7 @@
           "low": 4.41,
           "mid": 5.42,
           "high": 5.85,
-          "market": 4.41,
+          "market": 4.26,
           "directLow": null
         }
       }
@@ -836,8 +836,8 @@
       "variantes": {
         "Holofoil": {
           "low": 75.0,
-          "mid": 75.0,
-          "high": 75.0,
+          "mid": 102.0,
+          "high": 128.99,
           "market": null,
           "directLow": null
         }
